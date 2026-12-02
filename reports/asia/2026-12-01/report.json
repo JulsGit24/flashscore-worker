@@ -1,0 +1,603 @@
+{
+  "date": "2026-12-01",
+  "region": "asia",
+  "timezone": "America/New_York",
+  "generatedAt": "2026-12-02T01:57:11.779Z",
+  "stats": {
+    "totalFixtures": 575,
+    "inScope": 6,
+    "tablesLoaded": 718,
+    "daysCached": 121,
+    "daysFetched": 0,
+    "daysFailed": 0,
+    "outOfRegion": [
+      "africa",
+      "algeria",
+      "bangladesh",
+      "dr-congo",
+      "egypt",
+      "india",
+      "indonesia",
+      "iran",
+      "kuwait",
+      "liberia",
+      "qatar",
+      "republic-of-the-congo",
+      "saudi-arabia",
+      "south-africa",
+      "sudan",
+      "syria",
+      "uganda",
+      "vietnam",
+      "world"
+    ],
+    "otherDays": 328,
+    "errors": []
+  },
+  "strongPickThreshold": 0.7,
+  "minConfidenceForPicks": "low",
+  "strongPicks": [
+    {
+      "kickoff": "2026-12-01T10:00:00.000Z",
+      "kickoffLocal": "05:00",
+      "country": "asia",
+      "league": "AFC Champions League",
+      "tier": null,
+      "kind": "international",
+      "gender": "M",
+      "home": "Vissel Kobe (Jpn)",
+      "away": "Newcastle Jets (Aus)",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLWWW",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 5,
+          "points": 12,
+          "ppg": 2.4
+        },
+        "away": {
+          "streak": "LLLLL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 15,
+          "points": 0,
+          "ppg": 0
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 1,
+      "awayRank": 40,
+      "goalsIndex": 96.9,
+      "mismatchIndex": 82.5,
+      "rankScore": 117.6,
+      "projected": {
+        "home": 3.2,
+        "away": 0.93,
+        "total": 4.14
+      },
+      "probabilities": {
+        "home": 0.8122764260277472,
+        "draw": 0.11386070659667759,
+        "away": 0.07386286737557521,
+        "btts": 0.5807546867792716,
+        "over15": 0.9174537919253697,
+        "over25": 0.7802235369050813,
+        "over35": 0.5913032191604842,
+        "under15": 0.08254620807463031,
+        "under25": 0.21977646309491872
+      },
+      "pick": {
+        "side": "Vissel Kobe (Jpn)",
+        "where": "H",
+        "probability": 0.8122764260277472
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-01T10:00:00.000Z",
+      "kickoffLocal": "05:00",
+      "country": "asia",
+      "league": "AFC Champions League",
+      "tier": null,
+      "kind": "international",
+      "gender": "M",
+      "home": "Kashiwa Reysol (Jpn)",
+      "away": "Cong An Ha Noi (Vie)",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWWTW",
+          "played": 5,
+          "goalsFor": 14,
+          "goalsAgainst": 2,
+          "points": 13,
+          "ppg": 2.6
+        },
+        "away": {
+          "streak": "LWTWL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 9,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 5,
+      "awayRank": 13,
+      "goalsIndex": 62.5,
+      "mismatchIndex": 34.9,
+      "rankScore": 71.3,
+      "projected": {
+        "home": 2.59,
+        "away": 0.82,
+        "total": 3.41
+      },
+      "probabilities": {
+        "home": 0.7538637620641783,
+        "draw": 0.1505494605320931,
+        "away": 0.09558677740372877,
+        "btts": 0.517585984367126,
+        "over15": 0.8542760849312367,
+        "over25": 0.6621567814379163,
+        "over35": 0.4437811731338422,
+        "under15": 0.14572391506876325,
+        "under25": 0.33784321856208366
+      },
+      "pick": {
+        "side": "Kashiwa Reysol (Jpn)",
+        "where": "H",
+        "probability": 0.7538637620641783
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    }
+  ],
+  "games": [
+    {
+      "kickoff": "2026-12-01T10:00:00.000Z",
+      "kickoffLocal": "05:00",
+      "country": "asia",
+      "league": "AFC Champions League",
+      "tier": null,
+      "kind": "international",
+      "gender": "M",
+      "home": "Kashiwa Reysol (Jpn)",
+      "away": "Cong An Ha Noi (Vie)",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWWTW",
+          "played": 5,
+          "goalsFor": 14,
+          "goalsAgainst": 2,
+          "points": 13,
+          "ppg": 2.6
+        },
+        "away": {
+          "streak": "LWTWL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 9,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 5,
+      "awayRank": 13,
+      "goalsIndex": 62.5,
+      "mismatchIndex": 34.9,
+      "rankScore": 71.3,
+      "projected": {
+        "home": 2.59,
+        "away": 0.82,
+        "total": 3.41
+      },
+      "probabilities": {
+        "home": 0.7538637620641783,
+        "draw": 0.1505494605320931,
+        "away": 0.09558677740372877,
+        "btts": 0.517585984367126,
+        "over15": 0.8542760849312367,
+        "over25": 0.6621567814379163,
+        "over35": 0.4437811731338422,
+        "under15": 0.14572391506876325,
+        "under25": 0.33784321856208366
+      },
+      "pick": {
+        "side": "Kashiwa Reysol (Jpn)",
+        "where": "H",
+        "probability": 0.7538637620641783
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2026-12-01T10:00:00.000Z",
+      "kickoffLocal": "05:00",
+      "country": "asia",
+      "league": "AFC Champions League",
+      "tier": null,
+      "kind": "international",
+      "gender": "M",
+      "home": "Pohang (Kor)",
+      "away": "Shanghai Port (Chn)",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLTLL",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 10,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "away": {
+          "streak": "LWWLT",
+          "played": 5,
+          "goalsFor": 11,
+          "goalsAgainst": 9,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 27,
+      "awayRank": 8,
+      "goalsIndex": 100,
+      "mismatchIndex": 34.8,
+      "rankScore": 108.7,
+      "projected": {
+        "home": 1.65,
+        "away": 2.55,
+        "total": 4.21
+      },
+      "probabilities": {
+        "home": 0.2418927571196994,
+        "draw": 0.18520408102740318,
+        "away": 0.5729031618528971,
+        "btts": 0.7448591371275554,
+        "over15": 0.9220171806626263,
+        "over25": 0.789746321709619,
+        "over35": 0.6045671191754094,
+        "under15": 0.07798281933737372,
+        "under25": 0.210253678290381
+      },
+      "pick": {
+        "side": "Shanghai Port (Chn)",
+        "where": "A",
+        "probability": 0.5729031618528971
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2026-12-01T10:00:00.000Z",
+      "kickoffLocal": "05:00",
+      "country": "asia",
+      "league": "AFC Champions League",
+      "tier": null,
+      "kind": "international",
+      "gender": "M",
+      "home": "Vissel Kobe (Jpn)",
+      "away": "Newcastle Jets (Aus)",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLWWW",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 5,
+          "points": 12,
+          "ppg": 2.4
+        },
+        "away": {
+          "streak": "LLLLL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 15,
+          "points": 0,
+          "ppg": 0
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 1,
+      "awayRank": 40,
+      "goalsIndex": 96.9,
+      "mismatchIndex": 82.5,
+      "rankScore": 117.6,
+      "projected": {
+        "home": 3.2,
+        "away": 0.93,
+        "total": 4.14
+      },
+      "probabilities": {
+        "home": 0.8122764260277472,
+        "draw": 0.11386070659667759,
+        "away": 0.07386286737557521,
+        "btts": 0.5807546867792716,
+        "over15": 0.9174537919253697,
+        "over25": 0.7802235369050813,
+        "over35": 0.5913032191604842,
+        "under15": 0.08254620807463031,
+        "under25": 0.21977646309491872
+      },
+      "pick": {
+        "side": "Vissel Kobe (Jpn)",
+        "where": "H",
+        "probability": 0.8122764260277472
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-01T12:15:00.000Z",
+      "kickoffLocal": "07:15",
+      "country": "asia",
+      "league": "AFC Champions League",
+      "tier": null,
+      "kind": "international",
+      "gender": "M",
+      "home": "Beijing Guoan (Chn)",
+      "away": "Ratchaburi (Tha)",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLLTW",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 13,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "away": {
+          "streak": "WTLTL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 5,
+          "points": 5,
+          "ppg": 1
+        },
+        "homeTrend": "descending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 17,
+      "awayRank": 25,
+      "goalsIndex": 83.5,
+      "mismatchIndex": 13.5,
+      "rankScore": 86.9,
+      "projected": {
+        "home": 2.2,
+        "away": 1.65,
+        "total": 3.85
+      },
+      "probabilities": {
+        "home": 0.504724263003835,
+        "draw": 0.2043508057492304,
+        "away": 0.2909249312469349,
+        "btts": 0.7184246631724606,
+        "over15": 0.8967910940388697,
+        "over25": 0.7390783096462044,
+        "over35": 0.536680236342284,
+        "under15": 0.1032089059611303,
+        "under25": 0.26092169035379564
+      },
+      "pick": {
+        "side": "Beijing Guoan (Chn)",
+        "where": "H",
+        "probability": 0.504724263003835
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2026-12-01T12:15:00.000Z",
+      "kickoffLocal": "07:15",
+      "country": "asia",
+      "league": "AFC Champions League",
+      "tier": null,
+      "kind": "international",
+      "gender": "M",
+      "home": "Buriram (Tha)",
+      "away": "Kyoto (Jpn)",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLTTL",
+          "played": 5,
+          "goalsFor": 3,
+          "goalsAgainst": 5,
+          "points": 5,
+          "ppg": 1
+        },
+        "away": {
+          "streak": "LWTWW",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 3,
+          "points": 10,
+          "ppg": 2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 21,
+      "awayRank": 11,
+      "goalsIndex": 0,
+      "mismatchIndex": 14.9,
+      "rankScore": 14.9,
+      "projected": {
+        "home": 0.74,
+        "away": 0.93,
+        "total": 1.68
+      },
+      "probabilities": {
+        "home": 0.2756876673783959,
+        "draw": 0.34186781637933883,
+        "away": 0.3824445162422653,
+        "btts": 0.31657943861763516,
+        "over15": 0.4973803320885966,
+        "over25": 0.234879210021534,
+        "over35": 0.08875358540420263,
+        "under15": 0.5026196679114034,
+        "under25": 0.765120789978466
+      },
+      "pick": {
+        "side": "Kyoto (Jpn)",
+        "where": "A",
+        "probability": 0.3824445162422653
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-01T12:15:00.000Z",
+      "kickoffLocal": "07:15",
+      "country": "asia",
+      "league": "AFC Champions League",
+      "tier": null,
+      "kind": "international",
+      "gender": "M",
+      "home": "Johor DT (Mys)",
+      "away": "Daejeon (Kor)",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTLWW",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 4,
+          "points": 10,
+          "ppg": 2
+        },
+        "away": {
+          "streak": "LWLLT",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 9,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 7,
+      "awayRank": 19,
+      "goalsIndex": 20.5,
+      "mismatchIndex": 25.9,
+      "rankScore": 31.1,
+      "projected": {
+        "home": 1.74,
+        "away": 0.8,
+        "total": 2.53
+      },
+      "probabilities": {
+        "home": 0.5975451878702319,
+        "draw": 0.23330584994784664,
+        "away": 0.16914896218192155,
+        "btts": 0.45401681511192465,
+        "over15": 0.7208123102458003,
+        "over25": 0.46640449962176184,
+        "over35": 0.2510058866267425,
+        "under15": 0.2791876897541997,
+        "under25": 0.5335955003782382
+      },
+      "pick": {
+        "side": "Johor DT (Mys)",
+        "where": "H",
+        "probability": 0.5975451878702319
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    }
+  ],
+  "needsReview": [],
+  "outOfRegionCountries": [
+    "africa",
+    "algeria",
+    "bangladesh",
+    "dr-congo",
+    "egypt",
+    "india",
+    "indonesia",
+    "iran",
+    "kuwait",
+    "liberia",
+    "qatar",
+    "republic-of-the-congo",
+    "saudi-arabia",
+    "south-africa",
+    "sudan",
+    "syria",
+    "uganda",
+    "vietnam",
+    "world"
+  ]
+}
