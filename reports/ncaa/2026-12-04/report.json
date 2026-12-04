@@ -1,0 +1,823 @@
+{
+  "date": "2026-12-04",
+  "sport": "american-football",
+  "competition": "NCAA Football",
+  "competitionKey": "ncaa",
+  "timezone": "America/New_York",
+  "generatedAt": "2026-12-04T19:01:06.565Z",
+  "stats": {
+    "totalGames": 10,
+    "otherDays": 5,
+    "daysCached": 81,
+    "daysFetched": 0,
+    "daysFailed": 0,
+    "teamsKnown": 178,
+    "errors": []
+  },
+  "model": {
+    "pointsPerTeamGame": 26.16926345609065,
+    "marginSd": 20.2393313358551,
+    "totalSd": 17.174060747664377,
+    "spreadsDerivedFromGames": 917
+  },
+  "notCovered": {
+    "quarterback": "feed exposes no depth chart or injury data",
+    "injuries": "no injury or news feed responded",
+    "weather": "not carried by the feed",
+    "restAndTravel": "not carried by the feed",
+    "halfData": "feed carries final scores only; the first-half split is proportional"
+  },
+  "coverProbability": 0.7,
+  "games": [
+    {
+      "kickoff": "2026-12-04T23:00:00.000Z",
+      "kickoffLocal": "18:00",
+      "home": "Liberty Flames",
+      "away": "Jacksonville State",
+      "projection": {
+        "competition": "ncaa",
+        "confidence": "high",
+        "points": {
+          "home": 30.1,
+          "away": 16.8,
+          "total": 46.9
+        },
+        "margin": 13.3,
+        "spread": {
+          "favourite": "Liberty Flames",
+          "line": -13.3,
+          "where": "H"
+        },
+        "winProbability": {
+          "home": 0.7445833098342899,
+          "away": 0.2554166901657101,
+          "tie": 0
+        },
+        "regulation": {
+          "tie": 0.015876184425869633
+        },
+        "total": {
+          "projected": 46.9,
+          "range": [
+            24.9,
+            68.9
+          ],
+          "overUnder": [
+            {
+              "line": 42.5,
+              "over": 0.6020053777812
+            },
+            {
+              "line": 45.5,
+              "over": 0.5334159257586741
+            },
+            {
+              "line": 48.5,
+              "over": 0.46381666735360083
+            },
+            {
+              "line": 51.5,
+              "over": 0.39531038321444967
+            },
+            {
+              "line": 54.5,
+              "over": 0.3299009398891424
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 15.1,
+            "away": 8.4,
+            "total": 23.5
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.03155484338357473
+          },
+          {
+            "margin": 7,
+            "probability": 0.03068619815676432
+          },
+          {
+            "margin": 10,
+            "probability": 0.029601061184301558
+          },
+          {
+            "margin": 14,
+            "probability": 0.027628655307872174
+          },
+          {
+            "margin": 6,
+            "probability": 0.030966837915692935
+          },
+          {
+            "margin": 4,
+            "probability": 0.03140173656653694
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 10,
+            "rank": 1,
+            "pointsFor": 35.885214643713226,
+            "pointsAgainst": 17.192906951405536,
+            "offence": 1.3712733911645985,
+            "defence": 0.6569885690613141,
+            "pointDifferential": 18.69230769230769
+          },
+          "away": {
+            "played": 9,
+            "rank": 11,
+            "pointsFor": 27.875649197355997,
+            "pointsAgainst": 20.875649197355997,
+            "offence": 1.0652057228942835,
+            "defence": 0.7977163450695968,
+            "pointDifferential": 7
+          }
+        },
+        "strengthGap": 11.7
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 37.5,
+        "totalUnder": 56.5,
+        "spread": {
+          "side": "Liberty Flames",
+          "where": "H",
+          "line": -2.5
+        },
+        "moneylineCovers": true
+      },
+      "form": {
+        "home": {
+          "streak": "WWWWW",
+          "played": 5,
+          "pointsFor": 204,
+          "pointsAgainst": 90,
+          "winRate": 1,
+          "pointsForAvg": 40.8,
+          "pointsAgainstAvg": 18
+        },
+        "away": {
+          "streak": "WWLWW",
+          "played": 5,
+          "pointsFor": 171,
+          "pointsAgainst": 96,
+          "winRate": 0.8,
+          "pointsForAvg": 34.2,
+          "pointsAgainstAvg": 19.2
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    },
+    {
+      "kickoff": "2026-12-05T00:00:00.000Z",
+      "kickoffLocal": "19:00",
+      "home": "Georgia Southern",
+      "away": "Louisiana Tech",
+      "projection": {
+        "competition": "ncaa",
+        "confidence": "high",
+        "points": {
+          "home": 27.4,
+          "away": 22.1,
+          "total": 49.5
+        },
+        "margin": 5.3,
+        "spread": {
+          "favourite": "Georgia Southern",
+          "line": -5.3,
+          "where": "H"
+        },
+        "winProbability": {
+          "home": 0.6030618618512644,
+          "away": 0.3969381381487356,
+          "tie": 0
+        },
+        "regulation": {
+          "tie": 0.019047552885315344
+        },
+        "total": {
+          "projected": 49.5,
+          "range": [
+            27.5,
+            71.5
+          ],
+          "overUnder": [
+            {
+              "line": 42.5,
+              "over": 0.6576257317125654
+            },
+            {
+              "line": 45.5,
+              "over": 0.5914629676079397
+            },
+            {
+              "line": 48.5,
+              "over": 0.5225792900301671
+            },
+            {
+              "line": 51.5,
+              "over": 0.4530123604471483
+            },
+            {
+              "line": 54.5,
+              "over": 0.3848619970101371
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 13.7,
+            "away": 11,
+            "total": 24.7
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.03770727429756676
+          },
+          {
+            "margin": 7,
+            "probability": 0.03603055162617369
+          },
+          {
+            "margin": 10,
+            "probability": 0.03400001158806376
+          },
+          {
+            "margin": 14,
+            "probability": 0.03048220431788551
+          },
+          {
+            "margin": 6,
+            "probability": 0.03656724692759156
+          },
+          {
+            "margin": 4,
+            "probability": 0.0374083752276167
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 10,
+            "rank": 33,
+            "pointsFor": 30.731368489867073,
+            "pointsAgainst": 20.039060797559383,
+            "offence": 1.1743306624365324,
+            "defence": 0.7657479864186044,
+            "pointDifferential": 10.69230769230769
+          },
+          "away": {
+            "played": 10,
+            "rank": 18,
+            "pointsFor": 30.808291566790153,
+            "pointsAgainst": 22.039060797559383,
+            "offence": 1.1772701061488917,
+            "defence": 0.8421735229399434,
+            "pointDifferential": 8.76923076923077
+          }
+        },
+        "strengthGap": 1.9
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 39.5,
+        "totalUnder": 59.5,
+        "spread": {
+          "side": "Georgia Southern",
+          "where": "H",
+          "line": 5.5
+        },
+        "moneylineCovers": false
+      },
+      "form": {
+        "home": {
+          "streak": "WWWWW",
+          "played": 5,
+          "pointsFor": 188,
+          "pointsAgainst": 43,
+          "winRate": 1,
+          "pointsForAvg": 37.6,
+          "pointsAgainstAvg": 8.6
+        },
+        "away": {
+          "streak": "LWWWW",
+          "played": 5,
+          "pointsFor": 203,
+          "pointsAgainst": 95,
+          "winRate": 0.8,
+          "pointsForAvg": 40.6,
+          "pointsAgainstAvg": 19
+        }
+      },
+      "headToHead": [
+        {
+          "ts": 1795885200,
+          "home": "Georgia Southern",
+          "away": "Louisiana Tech",
+          "homePoints": 41,
+          "awayPoints": 3,
+          "total": 44,
+          "winner": "Georgia Southern"
+        }
+      ],
+      "headToHeadSummary": {
+        "played": 1,
+        "aWins": 1,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": 44
+      }
+    },
+    {
+      "kickoff": "2026-12-05T01:00:00.000Z",
+      "kickoffLocal": "20:00",
+      "home": "Boise State",
+      "away": "San Diego State",
+      "projection": {
+        "competition": "ncaa",
+        "confidence": "high",
+        "points": {
+          "home": 44.1,
+          "away": 23.2,
+          "total": 67.3
+        },
+        "margin": 20.8,
+        "spread": {
+          "favourite": "Boise State",
+          "line": -20.8,
+          "where": "H"
+        },
+        "winProbability": {
+          "home": 0.8480237452795347,
+          "away": 0.15197625472046528,
+          "tie": 0
+        },
+        "regulation": {
+          "tie": 0.011617173104560119
+        },
+        "total": {
+          "projected": 67.3,
+          "range": [
+            45.3,
+            89.3
+          ],
+          "overUnder": [
+            {
+              "line": 60.5,
+              "over": 0.6539425512238344
+            },
+            {
+              "line": 63.5,
+              "over": 0.5875723720318387
+            },
+            {
+              "line": 66.5,
+              "over": 0.5185930863231214
+            },
+            {
+              "line": 69.5,
+              "over": 0.44905095992473076
+            },
+            {
+              "line": 72.5,
+              "over": 0.381043537820311
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 22,
+            "away": 11.6,
+            "total": 33.7
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.023247920703043323
+          },
+          {
+            "margin": 7,
+            "probability": 0.023283976588953204
+          },
+          {
+            "margin": 10,
+            "probability": 0.02327596660648873
+          },
+          {
+            "margin": 14,
+            "probability": 0.023115339958704073
+          },
+          {
+            "margin": 6,
+            "probability": 0.023276508283878283
+          },
+          {
+            "margin": 4,
+            "probability": 0.023257062806227025
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 10,
+            "rank": 9,
+            "pointsFor": 36.885214643713226,
+            "pointsAgainst": 26.34675310525169,
+            "offence": 1.409486159425268,
+            "defence": 1.0067823708320582,
+            "pointDifferential": 10.538461538461537
+          },
+          "away": {
+            "played": 10,
+            "rank": 84,
+            "pointsFor": 24.57752233602092,
+            "pointsAgainst": 30.192906951405536,
+            "offence": 0.9391751654477968,
+            "defence": 1.153754556450018,
+            "pointDifferential": -5.615384615384617
+          }
+        },
+        "strengthGap": 16.2
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 57.5,
+        "totalUnder": 76.5,
+        "spread": {
+          "side": "Boise State",
+          "where": "H",
+          "line": -9.5
+        },
+        "moneylineCovers": true
+      },
+      "form": {
+        "home": {
+          "streak": "WWLWW",
+          "played": 5,
+          "pointsFor": 210,
+          "pointsAgainst": 160,
+          "winRate": 0.8,
+          "pointsForAvg": 42,
+          "pointsAgainstAvg": 32
+        },
+        "away": {
+          "streak": "LLWWW",
+          "played": 5,
+          "pointsFor": 106,
+          "pointsAgainst": 93,
+          "winRate": 0.6,
+          "pointsForAvg": 21.2,
+          "pointsAgainstAvg": 18.6
+        }
+      },
+      "headToHead": [
+        {
+          "ts": 1795314600,
+          "home": "Boise State",
+          "away": "San Diego State",
+          "homePoints": 20,
+          "awayPoints": 22,
+          "total": 42,
+          "winner": "San Diego State"
+        }
+      ],
+      "headToHeadSummary": {
+        "played": 1,
+        "aWins": 0,
+        "bWins": 1,
+        "ties": 0,
+        "averageTotal": 42
+      }
+    },
+    {
+      "kickoff": "2026-12-05T01:00:00.000Z",
+      "kickoffLocal": "20:00",
+      "home": "Utah",
+      "away": "Texas Tech",
+      "projection": {
+        "competition": "ncaa",
+        "confidence": "high",
+        "points": {
+          "home": 33.8,
+          "away": 28.7,
+          "total": 62.5
+        },
+        "margin": 5,
+        "spread": {
+          "favourite": "Utah",
+          "line": -5,
+          "where": "H"
+        },
+        "winProbability": {
+          "home": 0.5980947426436305,
+          "away": 0.4019052573563695,
+          "tie": 0
+        },
+        "regulation": {
+          "tie": 0.01911011094364279
+        },
+        "total": {
+          "projected": 62.5,
+          "range": [
+            40.5,
+            84.5
+          ],
+          "overUnder": [
+            {
+              "line": 57.5,
+              "over": 0.6149669047258699
+            },
+            {
+              "line": 60.5,
+              "over": 0.5468102982421114
+            },
+            {
+              "line": 63.5,
+              "over": 0.4772424212040818
+            },
+            {
+              "line": 66.5,
+              "over": 0.4083631785905366
+            },
+            {
+              "line": 69.5,
+              "over": 0.34220983323842147
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 16.9,
+            "away": 14.4,
+            "total": 31.3
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.03782840588248737
+          },
+          {
+            "margin": 7,
+            "probability": 0.036134750695808904
+          },
+          {
+            "margin": 10,
+            "probability": 0.03408454489328544
+          },
+          {
+            "margin": 14,
+            "probability": 0.030534879320892716
+          },
+          {
+            "margin": 6,
+            "probability": 0.03667678347891806
+          },
+          {
+            "margin": 4,
+            "probability": 0.03752645904064272
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 10,
+            "rank": 2,
+            "pointsFor": 33.73136848986707,
+            "pointsAgainst": 21.962137720636306,
+            "offence": 1.288968967218541,
+            "defence": 0.8392340792275843,
+            "pointDifferential": 11.769230769230766
+          },
+          "away": {
+            "played": 10,
+            "rank": 8,
+            "pointsFor": 36.03906079755938,
+            "pointsAgainst": 25.039060797559383,
+            "offence": 1.3771522785893169,
+            "defence": 0.9568118277219521,
+            "pointDifferential": 10.999999999999996
+          }
+        },
+        "strengthGap": 0.8
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 52.5,
+        "totalUnder": 72.5,
+        "spread": {
+          "side": "Utah",
+          "where": "H",
+          "line": 6.5
+        },
+        "moneylineCovers": false
+      },
+      "form": {
+        "home": {
+          "streak": "WWWWW",
+          "played": 5,
+          "pointsFor": 207,
+          "pointsAgainst": 129,
+          "winRate": 1,
+          "pointsForAvg": 41.4,
+          "pointsAgainstAvg": 25.8
+        },
+        "away": {
+          "streak": "WWWWW",
+          "played": 5,
+          "pointsFor": 207,
+          "pointsAgainst": 138,
+          "winRate": 1,
+          "pointsForAvg": 41.4,
+          "pointsAgainstAvg": 27.6
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    },
+    {
+      "kickoff": "2026-12-05T02:00:00.000Z",
+      "kickoffLocal": "21:00",
+      "home": "New Mexico",
+      "away": "North Dakota State",
+      "projection": {
+        "competition": "ncaa",
+        "confidence": "high",
+        "points": {
+          "home": 20.7,
+          "away": 15.3,
+          "total": 36
+        },
+        "margin": 5.4,
+        "spread": {
+          "favourite": "New Mexico",
+          "line": -5.4,
+          "where": "H"
+        },
+        "winProbability": {
+          "home": 0.6058984143010107,
+          "away": 0.3941015856989894,
+          "tie": 0
+        },
+        "regulation": {
+          "tie": 0.019010410100734787
+        },
+        "total": {
+          "projected": 36,
+          "range": [
+            14,
+            58.1
+          ],
+          "overUnder": [
+            {
+              "line": 30.5,
+              "over": 0.6266134320479917
+            },
+            {
+              "line": 33.5,
+              "over": 0.5589135853301038
+            },
+            {
+              "line": 36.5,
+              "over": 0.4894424762316947
+            },
+            {
+              "line": 39.5,
+              "over": 0.42029113970104315
+            },
+            {
+              "line": 42.5,
+              "over": 0.3535213884627946
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 10.4,
+            "away": 7.7,
+            "total": 18
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.037635351301985254
+          },
+          {
+            "margin": 7,
+            "probability": 0.03596866529350373
+          },
+          {
+            "margin": 10,
+            "probability": 0.033949783055039706
+          },
+          {
+            "margin": 14,
+            "probability": 0.030450867538808102
+          },
+          {
+            "margin": 6,
+            "probability": 0.036502197141049963
+          },
+          {
+            "margin": 4,
+            "probability": 0.03733825952192166
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 10,
+            "rank": 13,
+            "pointsFor": 28.039060797559383,
+            "pointsAgainst": 16.88521464371323,
+            "offence": 1.0714501325039607,
+            "defence": 0.6452307942118773,
+            "pointDifferential": 11.153846153846153
+          },
+          "away": {
+            "played": 9,
+            "rank": 25,
+            "pointsFor": 26.042315864022665,
+            "pointsAgainst": 17.95898253068933,
+            "offence": 0.995148981083056,
+            "defence": 0.6862624376426439,
+            "pointDifferential": 8.083333333333336
+          }
+        },
+        "strengthGap": 3.1
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 26.5,
+        "totalUnder": 45.5,
+        "spread": {
+          "side": "New Mexico",
+          "where": "H",
+          "line": 5.5
+        },
+        "moneylineCovers": false
+      },
+      "form": {
+        "home": {
+          "streak": "WWLLW",
+          "played": 5,
+          "pointsFor": 131,
+          "pointsAgainst": 81,
+          "winRate": 0.6,
+          "pointsForAvg": 26.2,
+          "pointsAgainstAvg": 16.2
+        },
+        "away": {
+          "streak": "WWWWL",
+          "played": 5,
+          "pointsFor": 137,
+          "pointsAgainst": 97,
+          "winRate": 0.8,
+          "pointsForAvg": 27.4,
+          "pointsAgainstAvg": 19.4
+        }
+      },
+      "headToHead": [
+        {
+          "ts": 1792893600,
+          "home": "New Mexico",
+          "away": "North Dakota State",
+          "homePoints": 21,
+          "awayPoints": 16,
+          "total": 37,
+          "winner": "New Mexico"
+        }
+      ],
+      "headToHeadSummary": {
+        "played": 1,
+        "aWins": 1,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": 37
+      }
+    }
+  ]
+}
