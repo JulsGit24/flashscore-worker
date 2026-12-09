@@ -1,0 +1,167 @@
+{
+  "date": "2026-12-09",
+  "region": "asia",
+  "timezone": "America/New_York",
+  "generatedAt": "2026-12-09T20:30:45.049Z",
+  "stats": {
+    "totalFixtures": 381,
+    "inScope": 1,
+    "tablesLoaded": 720,
+    "daysCached": 128,
+    "daysFetched": 0,
+    "daysFailed": 0,
+    "outOfRegion": [
+      "angola",
+      "bermuda",
+      "botswana",
+      "dr-congo",
+      "egypt",
+      "hong-kong",
+      "india",
+      "indonesia",
+      "kenya",
+      "lebanon",
+      "libya",
+      "mali",
+      "morocco",
+      "myanmar",
+      "nigeria",
+      "republic-of-the-congo",
+      "rwanda",
+      "saudi-arabia",
+      "sierra-leone",
+      "singapore",
+      "south-africa",
+      "sudan",
+      "taiwan",
+      "tanzania",
+      "thailand",
+      "tunisia",
+      "uganda",
+      "uzbekistan",
+      "world",
+      "zambia"
+    ],
+    "otherDays": 147,
+    "errors": []
+  },
+  "strongPickThreshold": 0.7,
+  "minConfidenceForPicks": "low",
+  "strongPicks": [],
+  "games": [
+    {
+      "kickoff": "2026-12-09T10:00:00.000Z",
+      "kickoffLocal": "05:00",
+      "country": "south-korea",
+      "league": "K League 1",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Seoul E-Land",
+      "away": "Gwangju FC",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TWWLL",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 5,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "away": {
+          "streak": "LWWTT",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 7,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "homeTrend": "descending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 2,
+      "awayRank": 10,
+      "goalsIndex": 68.2,
+      "mismatchIndex": 55.7,
+      "rankScore": 82.1,
+      "projected": {
+        "home": 2.39,
+        "away": 1.14,
+        "total": 3.53
+      },
+      "probabilities": {
+        "home": 0.6503513293267259,
+        "draw": 0.18314067213533475,
+        "away": 0.16650799853793966,
+        "btts": 0.6178536142091019,
+        "over15": 0.8672432199093126,
+        "over25": 0.684652826859418,
+        "over35": 0.46980479770404254,
+        "under15": 0.13275678009068737,
+        "under25": 0.315347173140582
+      },
+      "pick": {
+        "side": "Seoul E-Land",
+        "where": "H",
+        "probability": 0.6503513293267259
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    }
+  ],
+  "needsReview": [
+    {
+      "country": "asia",
+      "slug": "asean-club-championship",
+      "name": "ASIA: ASEAN Club Championship"
+    },
+    {
+      "country": "asia",
+      "slug": "gulf-club-champions-league",
+      "name": "ASIA: Gulf Club Champions League"
+    }
+  ],
+  "outOfRegionCountries": [
+    "angola",
+    "bermuda",
+    "botswana",
+    "dr-congo",
+    "egypt",
+    "hong-kong",
+    "india",
+    "indonesia",
+    "kenya",
+    "lebanon",
+    "libya",
+    "mali",
+    "morocco",
+    "myanmar",
+    "nigeria",
+    "republic-of-the-congo",
+    "rwanda",
+    "saudi-arabia",
+    "sierra-leone",
+    "singapore",
+    "south-africa",
+    "sudan",
+    "taiwan",
+    "tanzania",
+    "thailand",
+    "tunisia",
+    "uganda",
+    "uzbekistan",
+    "world",
+    "zambia"
+  ]
+}
