@@ -1,0 +1,4203 @@
+{
+  "date": "2026-12-11",
+  "region": "europe",
+  "timezone": "America/New_York",
+  "generatedAt": "2026-12-11T23:12:44.902Z",
+  "stats": {
+    "totalFixtures": 1224,
+    "inScope": 54,
+    "tablesLoaded": 720,
+    "daysCached": 130,
+    "daysFetched": 1,
+    "daysFailed": 0,
+    "outOfRegion": [
+      "algeria",
+      "angola",
+      "antigua-barbuda",
+      "aruba",
+      "australia",
+      "bahrain",
+      "bangladesh",
+      "botswana",
+      "burkina-faso",
+      "cameroon",
+      "dr-congo",
+      "egypt",
+      "eswatini",
+      "ethiopia",
+      "ghana",
+      "india",
+      "indonesia",
+      "iraq",
+      "jordan",
+      "kenya",
+      "libya",
+      "malaysia",
+      "mali",
+      "martinique",
+      "mauritius",
+      "morocco",
+      "oman",
+      "qatar",
+      "republic-of-the-congo",
+      "saudi-arabia",
+      "seychelles",
+      "sierra-leone",
+      "south-africa",
+      "sudan",
+      "syria",
+      "tanzania",
+      "uganda",
+      "united-arab-emirates",
+      "vietnam",
+      "world"
+    ],
+    "otherDays": 930,
+    "errors": []
+  },
+  "strongPickThreshold": 0.7,
+  "minConfidenceForPicks": "low",
+  "strongPicks": [
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "england",
+      "league": "Women’s Super League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "W",
+      "home": "Tottenham W",
+      "away": "Charlton W",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTWWL",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 5,
+          "points": 10,
+          "ppg": 2
+        },
+        "away": {
+          "streak": "TLLLL",
+          "played": 5,
+          "goalsFor": 3,
+          "goalsAgainst": 13,
+          "points": 1,
+          "ppg": 0.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 5,
+      "awayRank": 14,
+      "goalsIndex": 100,
+      "mismatchIndex": 71.4,
+      "rankScore": 117.9,
+      "projected": {
+        "home": 4.04,
+        "away": 0.8,
+        "total": 4.84
+      },
+      "probabilities": {
+        "home": 0.904312911641176,
+        "draw": 0.06343092088420733,
+        "away": 0.03225616747461678,
+        "btts": 0.5409508937589063,
+        "over15": 0.9536811655384861,
+        "over25": 0.8607833497369759,
+        "over35": 0.7109082069105394,
+        "under15": 0.04631883446151386,
+        "under25": 0.1392166502630241
+      },
+      "pick": {
+        "side": "Tottenham W",
+        "where": "H",
+        "probability": 0.904312911641176
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH",
+        "ATK_VS_LEAKY",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:15:00.000Z",
+      "kickoffLocal": "14:15",
+      "country": "switzerland",
+      "league": "Challenge League",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Lausanne Ouchy",
+      "away": "Aarau",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LWWWW",
+          "played": 5,
+          "goalsFor": 13,
+          "goalsAgainst": 6,
+          "points": 12,
+          "ppg": 2.4
+        },
+        "away": {
+          "streak": "LWLLW",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 7,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 1,
+      "awayRank": 7,
+      "goalsIndex": 46.2,
+      "mismatchIndex": 64.8,
+      "rankScore": 76.4,
+      "projected": {
+        "home": 2.37,
+        "away": 0.7,
+        "total": 3.07
+      },
+      "probabilities": {
+        "home": 0.7462379095302619,
+        "draw": 0.16192182911984745,
+        "away": 0.09184026134989044,
+        "btts": 0.45635331274630014,
+        "over15": 0.8110586251937105,
+        "over25": 0.5922928311627769,
+        "over35": 0.36842250193778847,
+        "under15": 0.18894137480628947,
+        "under25": 0.40770716883722313
+      },
+      "pick": {
+        "side": "Lausanne Ouchy",
+        "where": "H",
+        "probability": 0.7462379095302619
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "MISMATCH",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:30:00.000Z",
+      "kickoffLocal": "14:30",
+      "country": "austria",
+      "league": "2. Liga",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "ASK Voitsberg",
+      "away": "BW Linz",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LWWWL",
+          "played": 5,
+          "goalsFor": 11,
+          "goalsAgainst": 9,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "away": {
+          "streak": "WWWWW",
+          "played": 5,
+          "goalsFor": 20,
+          "goalsAgainst": 2,
+          "points": 15,
+          "ppg": 3
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 5,
+      "awayRank": 1,
+      "goalsIndex": 89,
+      "mismatchIndex": 48.6,
+      "rankScore": 101.1,
+      "projected": {
+        "home": 1.09,
+        "away": 2.88,
+        "total": 3.97
+      },
+      "probabilities": {
+        "home": 0.11459071308311215,
+        "draw": 0.14448544006646924,
+        "away": 0.7409238468504189,
+        "btts": 0.6265144260883021,
+        "over15": 0.906179543184316,
+        "over25": 0.7574174870649686,
+        "over35": 0.5605556994670321,
+        "under15": 0.09382045681568396,
+        "under25": 0.2425825129350314
+      },
+      "pick": {
+        "side": "BW Linz",
+        "where": "A",
+        "probability": 0.7409238468504189
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "netherlands",
+      "league": "Eerste Divisie",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Heracles",
+      "away": "FC Volendam",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTWWW",
+          "played": 5,
+          "goalsFor": 20,
+          "goalsAgainst": 7,
+          "points": 13,
+          "ppg": 2.6
+        },
+        "away": {
+          "streak": "WLLWL",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 9,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 1,
+      "awayRank": 8,
+      "goalsIndex": 100,
+      "mismatchIndex": 56.8,
+      "rankScore": 114.2,
+      "projected": {
+        "home": 3.2,
+        "away": 1.33,
+        "total": 4.53
+      },
+      "probabilities": {
+        "home": 0.74000149040684,
+        "draw": 0.13595724649316218,
+        "away": 0.12404126309999769,
+        "btts": 0.7055262540364083,
+        "over15": 0.9403531966265543,
+        "over25": 0.8296835684759081,
+        "over35": 0.6625724299684325,
+        "under15": 0.059646803373445745,
+        "under25": 0.17031643152409193
+      },
+      "pick": {
+        "side": "Heracles",
+        "where": "H",
+        "probability": 0.74000149040684
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T17:30:00.000Z",
+      "kickoffLocal": "12:30",
+      "country": "austria",
+      "league": "2. Liga",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "First Vienna",
+      "away": "SK Rapid II",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWWTL",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 9,
+          "points": 10,
+          "ppg": 2
+        },
+        "away": {
+          "streak": "WLLTL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 11,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 2,
+      "awayRank": 15,
+      "goalsIndex": 65.1,
+      "mismatchIndex": 76.8,
+      "rankScore": 93.1,
+      "projected": {
+        "home": 2.56,
+        "away": 0.91,
+        "total": 3.47
+      },
+      "probabilities": {
+        "home": 0.72981199713684,
+        "draw": 0.15851501606492194,
+        "away": 0.11167298679823814,
+        "btts": 0.5512845637115125,
+        "over15": 0.8608963291218549,
+        "over25": 0.6735436008582467,
+        "over35": 0.45683894516667334,
+        "under15": 0.13910367087814512,
+        "under25": 0.3264563991417533
+      },
+      "pick": {
+        "side": "First Vienna",
+        "where": "H",
+        "probability": 0.72981199713684
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "romania",
+      "league": "Liga 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "CS Din. Bucuresti",
+      "away": "Cetatea Suceava",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTLLT",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 11,
+          "points": 5,
+          "ppg": 1
+        },
+        "away": {
+          "streak": "WWLLT",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 8,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 18,
+      "awayRank": 6,
+      "goalsIndex": 98.3,
+      "mismatchIndex": 59.1,
+      "rankScore": 113.1,
+      "projected": {
+        "home": 1.23,
+        "away": 2.94,
+        "total": 4.17
+      },
+      "probabilities": {
+        "home": 0.1303415029497079,
+        "draw": 0.1475047723801112,
+        "away": 0.7221537246701812,
+        "btts": 0.6702846880498962,
+        "over15": 0.9200920710259644,
+        "over25": 0.7857099640495033,
+        "over35": 0.5989188353522231,
+        "under15": 0.07990792897403565,
+        "under25": 0.21429003595049667
+      },
+      "pick": {
+        "side": "Cetatea Suceava",
+        "where": "A",
+        "probability": 0.7221537246701812
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH",
+        "ATK_VS_LEAKY",
+        "TOP_VS_BOTTOM"
+      ]
+    }
+  ],
+  "games": [
+    {
+      "kickoff": "2026-12-11T10:00:00.000Z",
+      "kickoffLocal": "05:00",
+      "country": "ukraine",
+      "league": "Persha Liha",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "FC Chernihiv",
+      "away": "Lokomotyv Kyiv",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWLLL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 12,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "TWLWL",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 8,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 13,
+      "awayRank": 9,
+      "goalsIndex": 35.7,
+      "mismatchIndex": 22.5,
+      "rankScore": 41.4,
+      "projected": {
+        "home": 1.23,
+        "away": 1.62,
+        "total": 2.85
+      },
+      "probabilities": {
+        "home": 0.2903104079370456,
+        "draw": 0.24495101729501328,
+        "away": 0.4647385747679411,
+        "btts": 0.5676528638748014,
+        "over15": 0.7772990899660559,
+        "over25": 0.5423785520763528,
+        "over35": 0.3192040410811349,
+        "under15": 0.2227009100339441,
+        "under25": 0.45762144792364723
+      },
+      "pick": {
+        "side": "Lokomotyv Kyiv",
+        "where": "A",
+        "probability": 0.4647385747679411
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T12:00:00.000Z",
+      "kickoffLocal": "07:00",
+      "country": "kosovo",
+      "league": "Superliga",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Feronikeli",
+      "away": "Drenica",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTLWT",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 6,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "away": {
+          "streak": "TWLTL",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 10,
+          "points": 5,
+          "ppg": 1
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 7,
+      "awayRank": 8,
+      "goalsIndex": 25.5,
+      "mismatchIndex": 10.1,
+      "rankScore": 28,
+      "projected": {
+        "home": 1.6,
+        "away": 1.04,
+        "total": 2.64
+      },
+      "probabilities": {
+        "home": 0.5037886359699145,
+        "draw": 0.2496538957045507,
+        "away": 0.24655746832553538,
+        "btts": 0.5160099316085792,
+        "over15": 0.7402447087148474,
+        "over25": 0.4915646979811945,
+        "over35": 0.272726288535579,
+        "under15": 0.2597552912851526,
+        "under25": 0.5084353020188055
+      },
+      "pick": {
+        "side": "Feronikeli",
+        "where": "H",
+        "probability": 0.5037886359699145
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "romania",
+      "league": "Liga 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "CS Din. Bucuresti",
+      "away": "Cetatea Suceava",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTLLT",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 11,
+          "points": 5,
+          "ppg": 1
+        },
+        "away": {
+          "streak": "WWLLT",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 8,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 18,
+      "awayRank": 6,
+      "goalsIndex": 98.3,
+      "mismatchIndex": 59.1,
+      "rankScore": 113.1,
+      "projected": {
+        "home": 1.23,
+        "away": 2.94,
+        "total": 4.17
+      },
+      "probabilities": {
+        "home": 0.1303415029497079,
+        "draw": 0.1475047723801112,
+        "away": 0.7221537246701812,
+        "btts": 0.6702846880498962,
+        "over15": 0.9200920710259644,
+        "over25": 0.7857099640495033,
+        "over35": 0.5989188353522231,
+        "under15": 0.07990792897403565,
+        "under25": 0.21429003595049667
+      },
+      "pick": {
+        "side": "Cetatea Suceava",
+        "where": "A",
+        "probability": 0.7221537246701812
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH",
+        "ATK_VS_LEAKY",
+        "TOP_VS_BOTTOM"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T17:00:00.000Z",
+      "kickoffLocal": "12:00",
+      "country": "malta",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Mosta",
+      "away": "Gzira",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LTWTL",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 11,
+          "points": 5,
+          "ppg": 1
+        },
+        "away": {
+          "streak": "TLLLL",
+          "played": 5,
+          "goalsFor": 0,
+          "goalsAgainst": 12,
+          "points": 1,
+          "ppg": 0.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 9,
+      "awayRank": 12,
+      "goalsIndex": 43.5,
+      "mismatchIndex": 40.5,
+      "rankScore": 53.7,
+      "projected": {
+        "home": 2.18,
+        "away": 0.83,
+        "total": 3.01
+      },
+      "probabilities": {
+        "home": 0.6824196772221482,
+        "draw": 0.18792593653466505,
+        "away": 0.1296543862431871,
+        "btts": 0.5001996994419937,
+        "over15": 0.8023367657386193,
+        "over25": 0.5790389267446621,
+        "over35": 0.354996761620725,
+        "under15": 0.19766323426138066,
+        "under25": 0.42096107325533794
+      },
+      "pick": {
+        "side": "Mosta",
+        "where": "H",
+        "probability": 0.6824196772221482
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T17:00:00.000Z",
+      "kickoffLocal": "12:00",
+      "country": "poland",
+      "league": "Ekstraklasa",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Wisla Plock",
+      "away": "Rakow",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLLLT",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 9,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "away": {
+          "streak": "WLWWW",
+          "played": 5,
+          "goalsFor": 16,
+          "goalsAgainst": 6,
+          "points": 12,
+          "ppg": 2.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 15,
+      "awayRank": 13,
+      "goalsIndex": 69.9,
+      "mismatchIndex": 8,
+      "rankScore": 71.9,
+      "projected": {
+        "home": 1.64,
+        "away": 1.93,
+        "total": 3.57
+      },
+      "probabilities": {
+        "home": 0.332139099236039,
+        "draw": 0.2181829285493692,
+        "away": 0.44967797221459127,
+        "btts": 0.6890266981036205,
+        "over15": 0.8713268122012008,
+        "over25": 0.6919037365800939,
+        "over35": 0.47839027659097666,
+        "under15": 0.12867318779879922,
+        "under25": 0.30809626341990615
+      },
+      "pick": {
+        "side": "Rakow",
+        "where": "A",
+        "probability": 0.44967797221459127
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T17:00:00.000Z",
+      "kickoffLocal": "12:00",
+      "country": "poland",
+      "league": "I liga",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Podbeskidzie",
+      "away": "Legnica",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TWTLT",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 6,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "WWTTT",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 4,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 15,
+      "awayRank": 5,
+      "goalsIndex": 4.8,
+      "mismatchIndex": 35.1,
+      "rankScore": 36.3,
+      "projected": {
+        "home": 1,
+        "away": 1.21,
+        "total": 2.2
+      },
+      "probabilities": {
+        "home": 0.30314244529077194,
+        "draw": 0.2884186995590698,
+        "away": 0.40843885515015793,
+        "btts": 0.4436239125837404,
+        "over15": 0.6478608909336997,
+        "over25": 0.3799664014335874,
+        "over35": 0.18261746083517172,
+        "under15": 0.3521391090663003,
+        "under25": 0.6200335985664126
+      },
+      "pick": {
+        "side": "Legnica",
+        "where": "A",
+        "probability": 0.40843885515015793
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "TOP_VS_BOTTOM"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T17:00:00.000Z",
+      "kickoffLocal": "12:00",
+      "country": "turkey",
+      "league": "Süper Lig",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Corum",
+      "away": "Amedspor",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLLLW",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 14,
+          "points": 3,
+          "ppg": 0.6
+        },
+        "away": {
+          "streak": "TWLLW",
+          "played": 5,
+          "goalsFor": 11,
+          "goalsAgainst": 9,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "descending",
+        "awayTrend": "descending"
+      },
+      "homeRank": 11,
+      "awayRank": 4,
+      "goalsIndex": 90.8,
+      "mismatchIndex": 32.2,
+      "rankScore": 98.8,
+      "projected": {
+        "home": 1.63,
+        "away": 2.38,
+        "total": 4.01
+      },
+      "probabilities": {
+        "home": 0.26084378255873175,
+        "draw": 0.1944883274150668,
+        "away": 0.5446678900262016,
+        "btts": 0.7296500518593406,
+        "over15": 0.9091479478081073,
+        "over25": 0.7633485381822738,
+        "over35": 0.5684633273157429,
+        "under15": 0.09085205219189274,
+        "under25": 0.23665146181772623
+      },
+      "pick": {
+        "side": "Amedspor",
+        "where": "A",
+        "probability": 0.5446678900262016
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "ATK_VS_LEAKY"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T17:00:00.000Z",
+      "kickoffLocal": "12:00",
+      "country": "turkey",
+      "league": "1. Lig",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Antalyaspor",
+      "away": "Manisa FK",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TWLTT",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 5,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "TTWLW",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 4,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "homeTrend": "steady",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 9,
+      "awayRank": 15,
+      "goalsIndex": 46.7,
+      "mismatchIndex": 18.9,
+      "rankScore": 51.4,
+      "projected": {
+        "home": 1.74,
+        "away": 1.34,
+        "total": 3.08
+      },
+      "probabilities": {
+        "home": 0.46922363432343245,
+        "draw": 0.23435620059843865,
+        "away": 0.29642016507812907,
+        "btts": 0.6085928533109134,
+        "over15": 0.8124857723191155,
+        "over25": 0.5944912907661812,
+        "over35": 0.37068362303850266,
+        "under15": 0.18751422768088455,
+        "under25": 0.40550870923381876
+      },
+      "pick": {
+        "side": "Antalyaspor",
+        "where": "H",
+        "probability": 0.46922363432343245
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T17:30:00.000Z",
+      "kickoffLocal": "12:30",
+      "country": "austria",
+      "league": "2. Liga",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Admira",
+      "away": "Floridsdorfer AC",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TWWTL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 5,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "away": {
+          "streak": "WWWLT",
+          "played": 5,
+          "goalsFor": 12,
+          "goalsAgainst": 8,
+          "points": 10,
+          "ppg": 2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 3,
+      "awayRank": 6,
+      "goalsIndex": 31.6,
+      "mismatchIndex": 16.4,
+      "rankScore": 35.7,
+      "projected": {
+        "home": 1.65,
+        "away": 1.12,
+        "total": 2.76
+      },
+      "probabilities": {
+        "home": 0.49722570829782,
+        "draw": 0.24431382161757834,
+        "away": 0.2584604700846013,
+        "btts": 0.5443321154476837,
+        "over15": 0.7637639101113911,
+        "over25": 0.5233639241556473,
+        "over35": 0.3013946037898439,
+        "under15": 0.2362360898886089,
+        "under25": 0.47663607584435275
+      },
+      "pick": {
+        "side": "Admira",
+        "where": "H",
+        "probability": 0.49722570829782
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T17:30:00.000Z",
+      "kickoffLocal": "12:30",
+      "country": "austria",
+      "league": "2. Liga",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Amstetten",
+      "away": "Kapfenberg",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLTLL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 8,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "away": {
+          "streak": "LWWLT",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 10,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "descending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 8,
+      "awayRank": 14,
+      "goalsIndex": 42.9,
+      "mismatchIndex": 26.5,
+      "rankScore": 49.6,
+      "projected": {
+        "home": 1.84,
+        "away": 1.17,
+        "total": 3
+      },
+      "probabilities": {
+        "home": 0.5304889552310444,
+        "draw": 0.2281861047642159,
+        "away": 0.24132494000473945,
+        "btts": 0.5801068785008896,
+        "over15": 0.8023396001851236,
+        "over25": 0.5790449632321606,
+        "over35": 0.35500601082268746,
+        "under15": 0.19766039981487638,
+        "under25": 0.4209550367678394
+      },
+      "pick": {
+        "side": "Amstetten",
+        "where": "H",
+        "probability": 0.5304889552310444
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T17:30:00.000Z",
+      "kickoffLocal": "12:30",
+      "country": "austria",
+      "league": "2. Liga",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "First Vienna",
+      "away": "SK Rapid II",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWWTL",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 9,
+          "points": 10,
+          "ppg": 2
+        },
+        "away": {
+          "streak": "WLLTL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 11,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 2,
+      "awayRank": 15,
+      "goalsIndex": 65.1,
+      "mismatchIndex": 76.8,
+      "rankScore": 93.1,
+      "projected": {
+        "home": 2.56,
+        "away": 0.91,
+        "total": 3.47
+      },
+      "probabilities": {
+        "home": 0.72981199713684,
+        "draw": 0.15851501606492194,
+        "away": 0.11167298679823814,
+        "btts": 0.5512845637115125,
+        "over15": 0.8608963291218549,
+        "over25": 0.6735436008582467,
+        "over35": 0.45683894516667334,
+        "under15": 0.13910367087814512,
+        "under25": 0.3264563991417533
+      },
+      "pick": {
+        "side": "First Vienna",
+        "where": "H",
+        "probability": 0.72981199713684
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T17:30:00.000Z",
+      "kickoffLocal": "12:30",
+      "country": "germany",
+      "league": "2. Bundesliga",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Arminia Bielefeld",
+      "away": "Kaiserslautern",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TTLWW",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 4,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "away": {
+          "streak": "WLTWL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 10,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 7,
+      "awayRank": 3,
+      "goalsIndex": 0,
+      "mismatchIndex": 15.7,
+      "rankScore": 15.7,
+      "projected": {
+        "home": 1.14,
+        "away": 0.94,
+        "total": 2.09
+      },
+      "probabilities": {
+        "home": 0.4018168710346685,
+        "draw": 0.29923959571260056,
+        "away": 0.2989435332527318,
+        "btts": 0.4144833463103025,
+        "over15": 0.615214929975816,
+        "over25": 0.34496588339259754,
+        "over35": 0.15759321109489846,
+        "under15": 0.38478507002418405,
+        "under25": 0.6550341166074025
+      },
+      "pick": {
+        "side": "Arminia Bielefeld",
+        "where": "H",
+        "probability": 0.4018168710346685
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T17:30:00.000Z",
+      "kickoffLocal": "12:30",
+      "country": "germany",
+      "league": "2. Bundesliga",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Magdeburg",
+      "away": "Nurnberg",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWWWT",
+          "played": 5,
+          "goalsFor": 12,
+          "goalsAgainst": 4,
+          "points": 13,
+          "ppg": 2.6
+        },
+        "away": {
+          "streak": "LLLWW",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 9,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "descending"
+      },
+      "homeRank": 2,
+      "awayRank": 4,
+      "goalsIndex": 80.8,
+      "mismatchIndex": 18.4,
+      "rankScore": 85.4,
+      "projected": {
+        "home": 2.35,
+        "away": 1.44,
+        "total": 3.8
+      },
+      "probabilities": {
+        "home": 0.5780768421169009,
+        "draw": 0.1939878028511773,
+        "away": 0.22793535503192158,
+        "btts": 0.6902960022817016,
+        "over15": 0.8917631615470968,
+        "over25": 0.7294745632985219,
+        "over35": 0.5244499675111554,
+        "under15": 0.10823683845290322,
+        "under25": 0.2705254367014781
+      },
+      "pick": {
+        "side": "Magdeburg",
+        "where": "H",
+        "probability": 0.5780768421169009
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T18:00:00.000Z",
+      "kickoffLocal": "13:00",
+      "country": "romania",
+      "league": "SuperLiga",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "U. Cluj",
+      "away": "CFR Cluj",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLWTW",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 4,
+          "points": 10,
+          "ppg": 2
+        },
+        "away": {
+          "streak": "LTWTT",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 4,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 4,
+      "awayRank": 10,
+      "goalsIndex": 41.9,
+      "mismatchIndex": 30.9,
+      "rankScore": 49.6,
+      "projected": {
+        "home": 1.94,
+        "away": 1.04,
+        "total": 2.98
+      },
+      "probabilities": {
+        "home": 0.5832796635753228,
+        "draw": 0.21813851270492748,
+        "away": 0.1985818237197498,
+        "btts": 0.5536336146885178,
+        "over15": 0.7978432498760982,
+        "over25": 0.5723114906047042,
+        "over35": 0.34828327639511936,
+        "under15": 0.20215675012390177,
+        "under25": 0.4276885093952958
+      },
+      "pick": {
+        "side": "U. Cluj",
+        "where": "H",
+        "probability": 0.5832796635753228
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T18:30:00.000Z",
+      "kickoffLocal": "13:30",
+      "country": "austria",
+      "league": "Bundesliga",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "A. Lustenau",
+      "away": "Hartberg",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLWWL",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 14,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "LTLWW",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 4,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 10,
+      "awayRank": 6,
+      "goalsIndex": 78,
+      "mismatchIndex": 29.6,
+      "rankScore": 85.4,
+      "projected": {
+        "home": 1.44,
+        "away": 2.3,
+        "total": 3.74
+      },
+      "probabilities": {
+        "home": 0.2344691084960452,
+        "draw": 0.19723189417959305,
+        "away": 0.5682989973243614,
+        "btts": 0.6865651654751813,
+        "over15": 0.8874021890869013,
+        "over25": 0.7212657819214946,
+        "over35": 0.514149060988621,
+        "under15": 0.11259781091309873,
+        "under25": 0.2787342180785054
+      },
+      "pick": {
+        "side": "Hartberg",
+        "where": "A",
+        "probability": 0.5682989973243614
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "belgium",
+      "league": "Challenger Pro League",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Eupen",
+      "away": "Gent U23",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTTWL",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 9,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "away": {
+          "streak": "LLWTW",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 11,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 3,
+      "awayRank": 8,
+      "goalsIndex": 69.1,
+      "mismatchIndex": 38.4,
+      "rankScore": 78.7,
+      "projected": {
+        "home": 2.46,
+        "away": 1.09,
+        "total": 3.55
+      },
+      "probabilities": {
+        "home": 0.6738773496602989,
+        "draw": 0.17564725534356945,
+        "away": 0.15047539499613163,
+        "btts": 0.6070701535313334,
+        "over15": 0.8692958939210184,
+        "over25": 0.6882850700902087,
+        "over35": 0.4740889285570835,
+        "under15": 0.13070410607898164,
+        "under25": 0.3117149299097913
+      },
+      "pick": {
+        "side": "Eupen",
+        "where": "H",
+        "probability": 0.6738773496602989
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "belgium",
+      "league": "Challenger Pro League",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Virton",
+      "away": "RFC Liege",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLTLW",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 9,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "away": {
+          "streak": "WLWLL",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 10,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 7,
+      "awayRank": 12,
+      "goalsIndex": 76.8,
+      "mismatchIndex": 32.5,
+      "rankScore": 84.9,
+      "projected": {
+        "home": 2.42,
+        "away": 1.3,
+        "total": 3.71
+      },
+      "probabilities": {
+        "home": 0.621145696505328,
+        "draw": 0.1860941505964655,
+        "away": 0.19276015289820664,
+        "btts": 0.6627775275804688,
+        "over15": 0.8856103588592663,
+        "over25": 0.7179229001768588,
+        "over35": 0.5099904514106738,
+        "under15": 0.11438964114073369,
+        "under25": 0.2820770998231412
+      },
+      "pick": {
+        "side": "Virton",
+        "where": "H",
+        "probability": 0.621145696505328
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "belgium",
+      "league": "Super League Women",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "W",
+      "home": "Genk W",
+      "away": "Waregem W",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWLTW",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 5,
+          "points": 10,
+          "ppg": 2
+        },
+        "away": {
+          "streak": "LLLLL",
+          "played": 5,
+          "goalsFor": 2,
+          "goalsAgainst": 11,
+          "points": 0,
+          "ppg": 0
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 3,
+      "awayRank": 7,
+      "goalsIndex": 22.4,
+      "mismatchIndex": 48.9,
+      "rankScore": 54.5,
+      "projected": {
+        "home": 1.83,
+        "away": 0.74,
+        "total": 2.57
+      },
+      "probabilities": {
+        "home": 0.633501830477291,
+        "draw": 0.2210213113614652,
+        "away": 0.1454768581612435,
+        "btts": 0.4390077560749421,
+        "over15": 0.7267671063512211,
+        "over25": 0.4740113725611904,
+        "over35": 0.2574839606143976,
+        "under15": 0.2732328936487789,
+        "under25": 0.5259886274388096
+      },
+      "pick": {
+        "side": "Genk W",
+        "where": "H",
+        "probability": 0.633501830477291
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "england",
+      "league": "Women’s Super League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "W",
+      "home": "Everton W",
+      "away": "Arsenal W",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LTTTL",
+          "played": 5,
+          "goalsFor": 3,
+          "goalsAgainst": 5,
+          "points": 3,
+          "ppg": 0.6
+        },
+        "away": {
+          "streak": "TTWTW",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 4,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "homeTrend": "descending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 11,
+      "awayRank": 6,
+      "goalsIndex": 0,
+      "mismatchIndex": 18.3,
+      "rankScore": 18.3,
+      "projected": {
+        "home": 0.77,
+        "away": 0.77,
+        "total": 1.54
+      },
+      "probabilities": {
+        "home": 0.3191918552578989,
+        "draw": 0.36161628948420277,
+        "away": 0.31919185525789884,
+        "btts": 0.2883549644569299,
+        "over15": 0.45547200161421586,
+        "over25": 0.2012588911867105,
+        "over35": 0.07076282783392436,
+        "under15": 0.5445279983857841,
+        "under25": 0.7987411088132895
+      },
+      "pick": {
+        "side": "Draw",
+        "where": "D",
+        "probability": 0.36161628948420277
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "england",
+      "league": "Women’s Super League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "W",
+      "home": "Tottenham W",
+      "away": "Charlton W",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTWWL",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 5,
+          "points": 10,
+          "ppg": 2
+        },
+        "away": {
+          "streak": "TLLLL",
+          "played": 5,
+          "goalsFor": 3,
+          "goalsAgainst": 13,
+          "points": 1,
+          "ppg": 0.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 5,
+      "awayRank": 14,
+      "goalsIndex": 100,
+      "mismatchIndex": 71.4,
+      "rankScore": 117.9,
+      "projected": {
+        "home": 4.04,
+        "away": 0.8,
+        "total": 4.84
+      },
+      "probabilities": {
+        "home": 0.904312911641176,
+        "draw": 0.06343092088420733,
+        "away": 0.03225616747461678,
+        "btts": 0.5409508937589063,
+        "over15": 0.9536811655384861,
+        "over25": 0.8607833497369759,
+        "over35": 0.7109082069105394,
+        "under15": 0.04631883446151386,
+        "under25": 0.1392166502630241
+      },
+      "pick": {
+        "side": "Tottenham W",
+        "where": "H",
+        "probability": 0.904312911641176
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH",
+        "ATK_VS_LEAKY",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "france",
+      "league": "Ligue 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Boulogne",
+      "away": "Rodez",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLWLT",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 7,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "away": {
+          "streak": "LWLWW",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 4,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "homeTrend": "steady",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 12,
+      "awayRank": 14,
+      "goalsIndex": 19.9,
+      "mismatchIndex": 8.4,
+      "rankScore": 22,
+      "projected": {
+        "home": 1.56,
+        "away": 0.96,
+        "total": 2.52
+      },
+      "probabilities": {
+        "home": 0.5131321132130726,
+        "draw": 0.25432342349354403,
+        "away": 0.23254446329338338,
+        "btts": 0.4874305432478531,
+        "over15": 0.7167819545318443,
+        "over25": 0.4613064039720467,
+        "over35": 0.24670694150181682,
+        "under15": 0.28321804546815565,
+        "under25": 0.5386935960279533
+      },
+      "pick": {
+        "side": "Boulogne",
+        "where": "H",
+        "probability": 0.5131321132130726
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "france",
+      "league": "Ligue 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Guingamp",
+      "away": "Dijon",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLLWW",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 7,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "away": {
+          "streak": "TLWWL",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 4,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 11,
+      "awayRank": 10,
+      "goalsIndex": 44.9,
+      "mismatchIndex": 4.9,
+      "rankScore": 46.1,
+      "projected": {
+        "home": 1.56,
+        "away": 1.49,
+        "total": 3.04
+      },
+      "probabilities": {
+        "home": 0.39499354419068433,
+        "draw": 0.24056760585625214,
+        "away": 0.36443884995306347,
+        "btts": 0.6118499746259622,
+        "over15": 0.8081961027079909,
+        "over25": 0.5879176144908405,
+        "over35": 0.3639678181367371,
+        "under15": 0.19180389729200908,
+        "under25": 0.41208238550915954
+      },
+      "pick": {
+        "side": "Guingamp",
+        "where": "H",
+        "probability": 0.39499354419068433
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "france",
+      "league": "Ligue 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Laval",
+      "away": "Dunkerque",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TWLWL",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 6,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "away": {
+          "streak": "WWWLT",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 6,
+          "points": 10,
+          "ppg": 2
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 15,
+      "awayRank": 6,
+      "goalsIndex": 61.1,
+      "mismatchIndex": 31.5,
+      "rankScore": 69,
+      "projected": {
+        "home": 1.55,
+        "away": 1.83,
+        "total": 3.38
+      },
+      "probabilities": {
+        "home": 0.3293221949181536,
+        "draw": 0.2249890068511866,
+        "away": 0.4456887982306593,
+        "btts": 0.6613853175557527,
+        "over15": 0.8508714916706783,
+        "over25": 0.6563847644380867,
+        "over35": 0.43726305175603286,
+        "under15": 0.14912850832932167,
+        "under25": 0.3436152355619133
+      },
+      "pick": {
+        "side": "Dunkerque",
+        "where": "A",
+        "probability": 0.4456887982306593
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "france",
+      "league": "Ligue 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Nancy",
+      "away": "Clermont",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TWWWW",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 1,
+          "points": 13,
+          "ppg": 2.6
+        },
+        "away": {
+          "streak": "LLWTL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 10,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 2,
+      "awayRank": 17,
+      "goalsIndex": 2.6,
+      "mismatchIndex": 69.5,
+      "rankScore": 70.1,
+      "projected": {
+        "home": 1.61,
+        "away": 0.54,
+        "total": 2.16
+      },
+      "probabilities": {
+        "home": 0.6366796812016964,
+        "draw": 0.2420130186482677,
+        "away": 0.1213073001500363,
+        "btts": 0.33384820059708725,
+        "over15": 0.633074503897293,
+        "over25": 0.3638502013997119,
+        "over35": 0.17090611794311186,
+        "under15": 0.36692549610270697,
+        "under25": 0.6361497986002881
+      },
+      "pick": {
+        "side": "Nancy",
+        "where": "H",
+        "probability": 0.6366796812016964
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "MISMATCH",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "france",
+      "league": "Ligue 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Nantes",
+      "away": "Annecy",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TWWTL",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 3,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "away": {
+          "streak": "TWLLW",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 12,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 13,
+      "awayRank": 8,
+      "goalsIndex": 35.7,
+      "mismatchIndex": 16.9,
+      "rankScore": 40,
+      "projected": {
+        "home": 1.53,
+        "away": 1.32,
+        "total": 2.85
+      },
+      "probabilities": {
+        "home": 0.42281582727539824,
+        "draw": 0.2487000319895121,
+        "away": 0.3284841407350888,
+        "btts": 0.5741732123229891,
+        "over15": 0.7772991804926511,
+        "over25": 0.5423787380967502,
+        "over35": 0.3192043178206433,
+        "under15": 0.22270081950734888,
+        "under25": 0.4576212619032498
+      },
+      "pick": {
+        "side": "Nantes",
+        "where": "H",
+        "probability": 0.42281582727539824
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "netherlands",
+      "league": "Eerste Divisie",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Almere City",
+      "away": "Venlo",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLLWW",
+          "played": 5,
+          "goalsFor": 11,
+          "goalsAgainst": 11,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "LWLLT",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 9,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "homeTrend": "descending",
+        "awayTrend": "descending"
+      },
+      "homeRank": 4,
+      "awayRank": 3,
+      "goalsIndex": 76.6,
+      "mismatchIndex": 6.5,
+      "rankScore": 78.3,
+      "projected": {
+        "home": 2.14,
+        "away": 1.57,
+        "total": 3.71
+      },
+      "probabilities": {
+        "home": 0.5086808342133933,
+        "draw": 0.20780045209125045,
+        "away": 0.28351871369535675,
+        "btts": 0.6987759049097374,
+        "over15": 0.8847089900233791,
+        "over25": 0.716250710785671,
+        "over35": 0.5079239721283723,
+        "under15": 0.1152910099766209,
+        "under25": 0.28374928921432896
+      },
+      "pick": {
+        "side": "Almere City",
+        "where": "H",
+        "probability": 0.5086808342133933
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "netherlands",
+      "league": "Eerste Divisie",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "De Graafschap",
+      "away": "Dordrecht",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LWWWL",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 6,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "away": {
+          "streak": "WWLLT",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 8,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 11,
+      "awayRank": 19,
+      "goalsIndex": 58.3,
+      "mismatchIndex": 28.5,
+      "rankScore": 65.4,
+      "projected": {
+        "home": 2.02,
+        "away": 1.31,
+        "total": 3.32
+      },
+      "probabilities": {
+        "home": 0.5387654401109765,
+        "draw": 0.21498770366754802,
+        "away": 0.24624685622147538,
+        "btts": 0.633316667245598,
+        "over15": 0.8450144212775575,
+        "over25": 0.6465595039686323,
+        "over35": 0.42627454575572465,
+        "under15": 0.15498557872244245,
+        "under25": 0.35344049603136773
+      },
+      "pick": {
+        "side": "De Graafschap",
+        "where": "H",
+        "probability": 0.5387654401109765
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "netherlands",
+      "league": "Eerste Divisie",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "FC Emmen",
+      "away": "Jong PSV",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLLLL",
+          "played": 5,
+          "goalsFor": 2,
+          "goalsAgainst": 19,
+          "points": 0,
+          "ppg": 0
+        },
+        "away": {
+          "streak": "WLWLT",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 9,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "descending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 9,
+      "awayRank": 14,
+      "goalsIndex": 63.5,
+      "mismatchIndex": 14.1,
+      "rankScore": 67,
+      "projected": {
+        "home": 1.75,
+        "away": 1.69,
+        "total": 3.43
+      },
+      "probabilities": {
+        "home": 0.3999714523874247,
+        "draw": 0.22486048354128602,
+        "away": 0.375168064071289,
+        "btts": 0.6737706151834322,
+        "over15": 0.8576322102630393,
+        "over25": 0.6679110980297845,
+        "over35": 0.4503642226689856,
+        "under15": 0.14236778973696074,
+        "under25": 0.33208890197021546
+      },
+      "pick": {
+        "side": "FC Emmen",
+        "where": "H",
+        "probability": 0.3999714523874247
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "netherlands",
+      "league": "Eerste Divisie",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Heracles",
+      "away": "FC Volendam",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTWWW",
+          "played": 5,
+          "goalsFor": 20,
+          "goalsAgainst": 7,
+          "points": 13,
+          "ppg": 2.6
+        },
+        "away": {
+          "streak": "WLLWL",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 9,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 1,
+      "awayRank": 8,
+      "goalsIndex": 100,
+      "mismatchIndex": 56.8,
+      "rankScore": 114.2,
+      "projected": {
+        "home": 3.2,
+        "away": 1.33,
+        "total": 4.53
+      },
+      "probabilities": {
+        "home": 0.74000149040684,
+        "draw": 0.13595724649316218,
+        "away": 0.12404126309999769,
+        "btts": 0.7055262540364083,
+        "over15": 0.9403531966265543,
+        "over25": 0.8296835684759081,
+        "over35": 0.6625724299684325,
+        "under15": 0.059646803373445745,
+        "under25": 0.17031643152409193
+      },
+      "pick": {
+        "side": "Heracles",
+        "where": "H",
+        "probability": 0.74000149040684
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "netherlands",
+      "league": "Eerste Divisie",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Jong Ajax",
+      "away": "Maastricht",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TTWWW",
+          "played": 5,
+          "goalsFor": 14,
+          "goalsAgainst": 7,
+          "points": 11,
+          "ppg": 2.2
+        },
+        "away": {
+          "streak": "LWLWW",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 8,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 10,
+      "awayRank": 7,
+      "goalsIndex": 76.2,
+      "mismatchIndex": 15.6,
+      "rankScore": 80.1,
+      "projected": {
+        "home": 2.26,
+        "away": 1.44,
+        "total": 3.7
+      },
+      "probabilities": {
+        "home": 0.5603597207023385,
+        "draw": 0.19982467092595593,
+        "away": 0.23981560837170593,
+        "btts": 0.6834431971211712,
+        "over15": 0.8837964535337296,
+        "over25": 0.7145595863929586,
+        "over35": 0.5058341169193411,
+        "under15": 0.1162035464662704,
+        "under25": 0.2854404136070414
+      },
+      "pick": {
+        "side": "Jong Ajax",
+        "where": "H",
+        "probability": 0.5603597207023385
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "netherlands",
+      "league": "Eerste Divisie",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Jong AZ",
+      "away": "NAC Breda",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLLWL",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 10,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "LWWWT",
+          "played": 5,
+          "goalsFor": 14,
+          "goalsAgainst": 6,
+          "points": 10,
+          "ppg": 2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 13,
+      "awayRank": 2,
+      "goalsIndex": 92.7,
+      "mismatchIndex": 34.4,
+      "rankScore": 101.3,
+      "projected": {
+        "home": 1.87,
+        "away": 2.18,
+        "total": 4.05
+      },
+      "probabilities": {
+        "home": 0.33898519818892664,
+        "draw": 0.2035058126242446,
+        "away": 0.45750898918682914,
+        "btts": 0.7502548297550021,
+        "over15": 0.9120150121440683,
+        "over25": 0.7691265207275423,
+        "over35": 0.5762270573152318,
+        "under15": 0.08798498785593167,
+        "under25": 0.23087347927245772
+      },
+      "pick": {
+        "side": "NAC Breda",
+        "where": "A",
+        "probability": 0.45750898918682914
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "netherlands",
+      "league": "Eerste Divisie",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Jong Utrecht",
+      "away": "Waalwijk",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLLWT",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 8,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "away": {
+          "streak": "WWLWT",
+          "played": 5,
+          "goalsFor": 14,
+          "goalsAgainst": 4,
+          "points": 10,
+          "ppg": 2
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 20,
+      "awayRank": 6,
+      "goalsIndex": 71.5,
+      "mismatchIndex": 44.6,
+      "rankScore": 82.6,
+      "projected": {
+        "home": 1.43,
+        "away": 2.17,
+        "total": 3.6
+      },
+      "probabilities": {
+        "home": 0.2501866963681153,
+        "draw": 0.20556587316001143,
+        "away": 0.5442474304718735,
+        "btts": 0.6738355912251148,
+        "over15": 0.8743086357432603,
+        "over25": 0.6972477573989837,
+        "over35": 0.48477470338585193,
+        "under15": 0.12569136425673966,
+        "under25": 0.3027522426010163
+      },
+      "pick": {
+        "side": "Waalwijk",
+        "where": "A",
+        "probability": 0.5442474304718735
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "netherlands",
+      "league": "Eerste Divisie",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Oss",
+      "away": "Eindhoven FC",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LWWWT",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 3,
+          "points": 10,
+          "ppg": 2
+        },
+        "away": {
+          "streak": "WWWLL",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 9,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 12,
+      "awayRank": 16,
+      "goalsIndex": 36.4,
+      "mismatchIndex": 15.2,
+      "rankScore": 40.2,
+      "projected": {
+        "home": 1.77,
+        "away": 1.1,
+        "total": 2.87
+      },
+      "probabilities": {
+        "home": 0.5306177888192106,
+        "draw": 0.23398136765241617,
+        "away": 0.23540084352837312,
+        "btts": 0.5534945436381095,
+        "over15": 0.7805745629400339,
+        "over25": 0.5470622396171355,
+        "over35": 0.32366878363822826,
+        "under15": 0.2194254370599661,
+        "under25": 0.4529377603828645
+      },
+      "pick": {
+        "side": "Oss",
+        "where": "H",
+        "probability": 0.5306177888192106
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "netherlands",
+      "league": "Eerste Divisie",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Roda",
+      "away": "Den Bosch",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLLWL",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 10,
+          "points": 3,
+          "ppg": 0.6
+        },
+        "away": {
+          "streak": "TLWLT",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 13,
+          "points": 5,
+          "ppg": 1
+        },
+        "homeTrend": "descending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 5,
+      "awayRank": 15,
+      "goalsIndex": 25.3,
+      "mismatchIndex": 27.4,
+      "rankScore": 33.7,
+      "projected": {
+        "home": 1.53,
+        "away": 1.1,
+        "total": 2.63
+      },
+      "probabilities": {
+        "home": 0.4719345633935983,
+        "draw": 0.2550464271780247,
+        "away": 0.27301900942837676,
+        "btts": 0.5226716079558441,
+        "over15": 0.7383550005449967,
+        "over25": 0.48907506986589044,
+        "over35": 0.2705396639705406,
+        "under15": 0.2616449994550033,
+        "under25": 0.5109249301341096
+      },
+      "pick": {
+        "side": "Roda",
+        "where": "H",
+        "probability": 0.4719345633935983
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "country": "netherlands",
+      "league": "Eerste Divisie",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Vitesse",
+      "away": "Helmond",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLLLL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 11,
+          "points": 0,
+          "ppg": 0
+        },
+        "away": {
+          "streak": "WWLLW",
+          "played": 5,
+          "goalsFor": 14,
+          "goalsAgainst": 13,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "homeTrend": "descending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 18,
+      "awayRank": 17,
+      "goalsIndex": 60.3,
+      "mismatchIndex": 3.2,
+      "rankScore": 61.1,
+      "projected": {
+        "home": 1.74,
+        "away": 1.63,
+        "total": 3.37
+      },
+      "probabilities": {
+        "home": 0.40933516274552156,
+        "draw": 0.22721622288065438,
+        "away": 0.3634486143738232,
+        "btts": 0.6629391443516959,
+        "over15": 0.849716759544734,
+        "over25": 0.6544362408346186,
+        "over35": 0.4350711248169215,
+        "under15": 0.15028324045526598,
+        "under25": 0.3455637591653814
+      },
+      "pick": {
+        "side": "Vitesse",
+        "where": "H",
+        "probability": 0.40933516274552156
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:15:00.000Z",
+      "kickoffLocal": "14:15",
+      "country": "switzerland",
+      "league": "Challenge League",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Etoile-Carouge",
+      "away": "Stade Nyonnais",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLLTT",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 9,
+          "points": 2,
+          "ppg": 0.4
+        },
+        "away": {
+          "streak": "TLLLW",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 11,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 9,
+      "awayRank": 10,
+      "goalsIndex": 24.7,
+      "mismatchIndex": 5.7,
+      "rankScore": 26.1,
+      "projected": {
+        "home": 1.49,
+        "away": 1.13,
+        "total": 2.62
+      },
+      "probabilities": {
+        "home": 0.4547410307845986,
+        "draw": 0.25771737788049415,
+        "away": 0.28754159133490687,
+        "btts": 0.5243968633754339,
+        "over15": 0.7364534912119487,
+        "over25": 0.4865793676035647,
+        "over35": 0.2683559663189097,
+        "under15": 0.2635465087880513,
+        "under25": 0.5134206323964353
+      },
+      "pick": {
+        "side": "Etoile-Carouge",
+        "where": "H",
+        "probability": 0.4547410307845986
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T19:15:00.000Z",
+      "kickoffLocal": "14:15",
+      "country": "switzerland",
+      "league": "Challenge League",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Lausanne Ouchy",
+      "away": "Aarau",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LWWWW",
+          "played": 5,
+          "goalsFor": 13,
+          "goalsAgainst": 6,
+          "points": 12,
+          "ppg": 2.4
+        },
+        "away": {
+          "streak": "LWLLW",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 7,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 1,
+      "awayRank": 7,
+      "goalsIndex": 46.2,
+      "mismatchIndex": 64.8,
+      "rankScore": 76.4,
+      "projected": {
+        "home": 2.37,
+        "away": 0.7,
+        "total": 3.07
+      },
+      "probabilities": {
+        "home": 0.7462379095302619,
+        "draw": 0.16192182911984745,
+        "away": 0.09184026134989044,
+        "btts": 0.45635331274630014,
+        "over15": 0.8110586251937105,
+        "over25": 0.5922928311627769,
+        "over35": 0.36842250193778847,
+        "under15": 0.18894137480628947,
+        "under25": 0.40770716883722313
+      },
+      "pick": {
+        "side": "Lausanne Ouchy",
+        "where": "H",
+        "probability": 0.7462379095302619
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "MISMATCH",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:30:00.000Z",
+      "kickoffLocal": "14:30",
+      "country": "austria",
+      "league": "2. Liga",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "ASK Voitsberg",
+      "away": "BW Linz",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LWWWL",
+          "played": 5,
+          "goalsFor": 11,
+          "goalsAgainst": 9,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "away": {
+          "streak": "WWWWW",
+          "played": 5,
+          "goalsFor": 20,
+          "goalsAgainst": 2,
+          "points": 15,
+          "ppg": 3
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 5,
+      "awayRank": 1,
+      "goalsIndex": 89,
+      "mismatchIndex": 48.6,
+      "rankScore": 101.1,
+      "projected": {
+        "home": 1.09,
+        "away": 2.88,
+        "total": 3.97
+      },
+      "probabilities": {
+        "home": 0.11459071308311215,
+        "draw": 0.14448544006646924,
+        "away": 0.7409238468504189,
+        "btts": 0.6265144260883021,
+        "over15": 0.906179543184316,
+        "over25": 0.7574174870649686,
+        "over35": 0.5605556994670321,
+        "under15": 0.09382045681568396,
+        "under25": 0.2425825129350314
+      },
+      "pick": {
+        "side": "BW Linz",
+        "where": "A",
+        "probability": 0.7409238468504189
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:30:00.000Z",
+      "kickoffLocal": "14:30",
+      "country": "germany",
+      "league": "Bundesliga",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Hamburger SV",
+      "away": "Schalke",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTLWL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 9,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "away": {
+          "streak": "LLTLL",
+          "played": 5,
+          "goalsFor": 2,
+          "goalsAgainst": 13,
+          "points": 1,
+          "ppg": 0.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 11,
+      "awayRank": 16,
+      "goalsIndex": 0.5,
+      "mismatchIndex": 23.7,
+      "rankScore": 23.8,
+      "projected": {
+        "home": 1.27,
+        "away": 0.84,
+        "total": 2.11
+      },
+      "probabilities": {
+        "home": 0.46445481920979514,
+        "draw": 0.28944204755171776,
+        "away": 0.2461031332384873,
+        "btts": 0.4086958033066175,
+        "over15": 0.622949882665465,
+        "over25": 0.3530680776196312,
+        "over35": 0.1632512080707285,
+        "under15": 0.377050117334535,
+        "under25": 0.6469319223803688
+      },
+      "pick": {
+        "side": "Hamburger SV",
+        "where": "H",
+        "probability": 0.46445481920979514
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T19:30:00.000Z",
+      "kickoffLocal": "14:30",
+      "country": "poland",
+      "league": "Ekstraklasa",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Legia",
+      "away": "Pogon Szczecin",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TWWLT",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 5,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "away": {
+          "streak": "LWLLL",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 10,
+          "points": 3,
+          "ppg": 0.6
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 5,
+      "awayRank": 3,
+      "goalsIndex": 23.5,
+      "mismatchIndex": 8.8,
+      "rankScore": 25.7,
+      "projected": {
+        "home": 1.53,
+        "away": 1.06,
+        "total": 2.59
+      },
+      "probabilities": {
+        "home": 0.48133037047175486,
+        "draw": 0.2558693015118384,
+        "away": 0.26280032801640674,
+        "btts": 0.5120284630580799,
+        "over15": 0.7306778714242388,
+        "over25": 0.4790567334438684,
+        "over35": 0.2618238176541482,
+        "under15": 0.2693221285757612,
+        "under25": 0.5209432665561315
+      },
+      "pick": {
+        "side": "Legia",
+        "where": "H",
+        "probability": 0.48133037047175486
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T19:30:00.000Z",
+      "kickoffLocal": "14:30",
+      "country": "poland",
+      "league": "I liga",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Arka Gdynia",
+      "away": "Odra Opole",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TWWWT",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 6,
+          "points": 11,
+          "ppg": 2.2
+        },
+        "away": {
+          "streak": "WLLLL",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 14,
+          "points": 3,
+          "ppg": 0.6
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 12,
+      "awayRank": 18,
+      "goalsIndex": 33.8,
+      "mismatchIndex": 32.8,
+      "rankScore": 42,
+      "projected": {
+        "home": 1.81,
+        "away": 1,
+        "total": 2.81
+      },
+      "probabilities": {
+        "home": 0.5637860682328947,
+        "draw": 0.22961012901819866,
+        "away": 0.2066038027489069,
+        "btts": 0.5286710709409141,
+        "over15": 0.770618221932046,
+        "over25": 0.5329251172335719,
+        "over35": 0.31028590916600146,
+        "under15": 0.229381778067954,
+        "under25": 0.46707488276642806
+      },
+      "pick": {
+        "side": "Arka Gdynia",
+        "where": "H",
+        "probability": 0.5637860682328947
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T19:30:00.000Z",
+      "kickoffLocal": "14:30",
+      "country": "scotland",
+      "league": "Championship",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Arbroath",
+      "away": "Partick Thistle",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLWWL",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 8,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "away": {
+          "streak": "TWWWL",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 6,
+          "points": 10,
+          "ppg": 2
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 7,
+      "awayRank": 1,
+      "goalsIndex": 5.5,
+      "mismatchIndex": 46.9,
+      "rankScore": 48.3,
+      "projected": {
+        "home": 0.71,
+        "away": 1.51,
+        "total": 2.22
+      },
+      "probabilities": {
+        "home": 0.1751505865739461,
+        "draw": 0.2602356458680318,
+        "away": 0.5646137675580223,
+        "btts": 0.39605486722976707,
+        "over15": 0.6502784637605029,
+        "over25": 0.38264374028181697,
+        "over35": 0.1845940449075891,
+        "under15": 0.3497215362394971,
+        "under25": 0.617356259718183
+      },
+      "pick": {
+        "side": "Partick Thistle",
+        "where": "A",
+        "probability": 0.5646137675580223
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:30:00.000Z",
+      "kickoffLocal": "14:30",
+      "country": "spain",
+      "league": "LaLiga 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Almeria",
+      "away": "Albacete",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LWWWW",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 5,
+          "points": 12,
+          "ppg": 2.4
+        },
+        "away": {
+          "streak": "TWLWW",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 2,
+          "points": 10,
+          "ppg": 2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 2,
+      "awayRank": 17,
+      "goalsIndex": 30.2,
+      "mismatchIndex": 60.2,
+      "rankScore": 67.7,
+      "projected": {
+        "home": 2.01,
+        "away": 0.73,
+        "total": 2.73
+      },
+      "probabilities": {
+        "home": 0.6739534537652089,
+        "draw": 0.20028819266831435,
+        "away": 0.12575835356647666,
+        "btts": 0.44867207817063537,
+        "over15": 0.7585048020338199,
+        "over25": 0.5161185255296896,
+        "over35": 0.2947390596559171,
+        "under15": 0.24149519796618013,
+        "under25": 0.4838814744703104
+      },
+      "pick": {
+        "side": "Almeria",
+        "where": "H",
+        "probability": 0.6739534537652089
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "MISMATCH",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:45:00.000Z",
+      "kickoffLocal": "14:45",
+      "country": "belgium",
+      "league": "Jupiler Pro League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Genk",
+      "away": "Leuven",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TWLLW",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 6,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "away": {
+          "streak": "TLWWT",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 6,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "homeTrend": "steady",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 7,
+      "awayRank": 14,
+      "goalsIndex": 38.6,
+      "mismatchIndex": 31,
+      "rankScore": 46.4,
+      "projected": {
+        "home": 1.93,
+        "away": 0.98,
+        "total": 2.91
+      },
+      "probabilities": {
+        "home": 0.5954684148951697,
+        "draw": 0.21777848736377406,
+        "away": 0.18675309774105658,
+        "btts": 0.5340158875829628,
+        "over15": 0.7869986204881256,
+        "over25": 0.5563442749837135,
+        "over35": 0.3326095598444345,
+        "under15": 0.21300137951187437,
+        "under25": 0.4436557250162865
+      },
+      "pick": {
+        "side": "Genk",
+        "where": "H",
+        "probability": 0.5954684148951697
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T19:45:00.000Z",
+      "kickoffLocal": "14:45",
+      "country": "france",
+      "league": "Ligue 1",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Auxerre",
+      "away": "Toulouse",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TLTLL",
+          "played": 5,
+          "goalsFor": 3,
+          "goalsAgainst": 10,
+          "points": 2,
+          "ppg": 0.4
+        },
+        "away": {
+          "streak": "LWTWL",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 8,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "descending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 15,
+      "awayRank": 12,
+      "goalsIndex": 48.6,
+      "mismatchIndex": 13.4,
+      "rankScore": 52,
+      "projected": {
+        "home": 1.34,
+        "away": 1.78,
+        "total": 3.12
+      },
+      "probabilities": {
+        "home": 0.2897909963479583,
+        "draw": 0.2316651461688436,
+        "away": 0.4785438574831983,
+        "btts": 0.6136729622296976,
+        "over15": 0.8180719207623872,
+        "over25": 0.6031495063776036,
+        "over35": 0.37963019541742893,
+        "under15": 0.18192807923761278,
+        "under25": 0.39685049362239644
+      },
+      "pick": {
+        "side": "Toulouse",
+        "where": "A",
+        "probability": 0.4785438574831983
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T19:45:00.000Z",
+      "kickoffLocal": "14:45",
+      "country": "italy",
+      "league": "Serie A",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Udinese",
+      "away": "Frosinone",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LWTLL",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 12,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "away": {
+          "streak": "TWLLW",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 10,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 19,
+      "awayRank": 6,
+      "goalsIndex": 81.9,
+      "mismatchIndex": 54,
+      "rankScore": 95.4,
+      "projected": {
+        "home": 1.34,
+        "away": 2.48,
+        "total": 3.82
+      },
+      "probabilities": {
+        "home": 0.19326843848288247,
+        "draw": 0.18302517738286544,
+        "away": 0.6237063841342527,
+        "btts": 0.6763353115955939,
+        "over15": 0.8943019089210874,
+        "over25": 0.7343030682302233,
+        "over35": 0.5305712110838566,
+        "under15": 0.10569809107891259,
+        "under25": 0.2656969317697767
+      },
+      "pick": {
+        "side": "Frosinone",
+        "where": "A",
+        "probability": 0.6237063841342527
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "ATK_VS_LEAKY",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:45:00.000Z",
+      "kickoffLocal": "14:45",
+      "country": "malta",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Birkirkara",
+      "away": "Balzan",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TTWTT",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 6,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "away": {
+          "streak": "WLLWL",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 7,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 7,
+      "awayRank": 10,
+      "goalsIndex": 7.1,
+      "mismatchIndex": 16.4,
+      "rankScore": 18.2,
+      "projected": {
+        "home": 1.33,
+        "away": 0.91,
+        "total": 2.25
+      },
+      "probabilities": {
+        "home": 0.46408622191496,
+        "draw": 0.27995024373937466,
+        "away": 0.25596353434566527,
+        "btts": 0.4394569908105161,
+        "over15": 0.6550743853434323,
+        "over25": 0.38799124273528496,
+        "over35": 0.18856916292120166,
+        "under15": 0.3449256146565677,
+        "under25": 0.612008757264715
+      },
+      "pick": {
+        "side": "Birkirkara",
+        "where": "H",
+        "probability": 0.46408622191496
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T19:45:00.000Z",
+      "kickoffLocal": "14:45",
+      "country": "northern-ireland",
+      "league": "NIFL Championship",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Institute",
+      "away": "Rathfriland",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWLWL",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 4,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "away": {
+          "streak": "LTLLW",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 9,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 5,
+      "awayRank": 14,
+      "goalsIndex": 47.3,
+      "mismatchIndex": 50.1,
+      "rankScore": 61.9,
+      "projected": {
+        "home": 2.24,
+        "away": 0.86,
+        "total": 3.09
+      },
+      "probabilities": {
+        "home": 0.6864620740713309,
+        "draw": 0.18374145386539503,
+        "away": 0.12979647206327372,
+        "btts": 0.5154271856953787,
+        "over15": 0.8152939712185245,
+        "over25": 0.5988275155368196,
+        "over35": 0.3751455113323911,
+        "under15": 0.18470602878147546,
+        "under25": 0.40117248446318043
+      },
+      "pick": {
+        "side": "Institute",
+        "where": "H",
+        "probability": 0.6864620740713309
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:45:00.000Z",
+      "kickoffLocal": "14:45",
+      "country": "northern-ireland",
+      "league": "NIFL Championship",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Newry City",
+      "away": "Moyola",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWLWW",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 2,
+          "points": 12,
+          "ppg": 2.4
+        },
+        "away": {
+          "streak": "TTLWL",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 7,
+          "points": 5,
+          "ppg": 1
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 4,
+      "awayRank": 13,
+      "goalsIndex": 38.9,
+      "mismatchIndex": 45.2,
+      "rankScore": 54.9,
+      "projected": {
+        "home": 1.98,
+        "away": 0.94,
+        "total": 2.92
+      },
+      "probabilities": {
+        "home": 0.6158849191933218,
+        "draw": 0.21189496781483508,
+        "away": 0.17222011299184306,
+        "btts": 0.5252359755491267,
+        "over15": 0.7885783432754023,
+        "over25": 0.5586465047681812,
+        "over35": 0.33484618195448645,
+        "under15": 0.21142165672459767,
+        "under25": 0.44135349523181877
+      },
+      "pick": {
+        "side": "Newry City",
+        "where": "H",
+        "probability": 0.6158849191933218
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T19:45:00.000Z",
+      "kickoffLocal": "14:45",
+      "country": "northern-ireland",
+      "league": "NIFL Championship",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Warrenpoint",
+      "away": "Ballinamallard",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTWLT",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 6,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "away": {
+          "streak": "LLTLL",
+          "played": 5,
+          "goalsFor": 1,
+          "goalsAgainst": 8,
+          "points": 1,
+          "ppg": 0.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 7,
+      "awayRank": 10,
+      "goalsIndex": 24.3,
+      "mismatchIndex": 15.4,
+      "rankScore": 28.1,
+      "projected": {
+        "home": 1.56,
+        "away": 1.05,
+        "total": 2.61
+      },
+      "probabilities": {
+        "home": 0.49134177080320124,
+        "draw": 0.2532674922828781,
+        "away": 0.2553907369139208,
+        "btts": 0.5134606090274101,
+        "over15": 0.7345400791151855,
+        "over25": 0.4840775407413016,
+        "over35": 0.2661751323560223,
+        "under15": 0.2654599208848145,
+        "under25": 0.5159224592586984
+      },
+      "pick": {
+        "side": "Warrenpoint",
+        "where": "H",
+        "probability": 0.49134177080320124
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T20:00:00.000Z",
+      "kickoffLocal": "15:00",
+      "country": "england",
+      "league": "Championship",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Bolton",
+      "away": "Wrexham",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWWLT",
+          "played": 5,
+          "goalsFor": 11,
+          "goalsAgainst": 8,
+          "points": 10,
+          "ppg": 2
+        },
+        "away": {
+          "streak": "WTWTW",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 2,
+          "points": 11,
+          "ppg": 2.2
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 15,
+      "awayRank": 10,
+      "goalsIndex": 31.5,
+      "mismatchIndex": 10.9,
+      "rankScore": 34.2,
+      "projected": {
+        "home": 1.37,
+        "away": 1.39,
+        "total": 2.76
+      },
+      "probabilities": {
+        "home": 0.3679856776616526,
+        "draw": 0.2549000856028936,
+        "away": 0.377114236735454,
+        "btts": 0.560109411464758,
+        "over15": 0.7620228336876915,
+        "over25": 0.5209570275572867,
+        "over35": 0.29917648591731455,
+        "under15": 0.23797716631230847,
+        "under25": 0.4790429724427133
+      },
+      "pick": {
+        "side": "Wrexham",
+        "where": "A",
+        "probability": 0.377114236735454
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-11T20:00:00.000Z",
+      "kickoffLocal": "15:00",
+      "country": "gibraltar",
+      "league": "National League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Europa Point",
+      "away": "Lynx",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LWLLL",
+          "played": 5,
+          "goalsFor": 2,
+          "goalsAgainst": 12,
+          "points": 3,
+          "ppg": 0.6
+        },
+        "away": {
+          "streak": "LWLLL",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 12,
+          "points": 3,
+          "ppg": 0.6
+        },
+        "homeTrend": "descending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 8,
+      "awayRank": 9,
+      "goalsIndex": 77.8,
+      "mismatchIndex": 20,
+      "rankScore": 82.8,
+      "projected": {
+        "home": 2.28,
+        "away": 1.45,
+        "total": 3.73
+      },
+      "probabilities": {
+        "home": 0.5622278873128662,
+        "draw": 0.19865723774867222,
+        "away": 0.23911487493846148,
+        "btts": 0.6871361219650014,
+        "over15": 0.8865107461298105,
+        "over25": 0.7196011647164323,
+        "over35": 0.5120769184924653,
+        "under15": 0.11348925387018949,
+        "under25": 0.2803988352835677
+      },
+      "pick": {
+        "side": "Europa Point",
+        "where": "H",
+        "probability": 0.5622278873128662
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T20:00:00.000Z",
+      "kickoffLocal": "15:00",
+      "country": "spain",
+      "league": "LaLiga",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Elche",
+      "away": "Sevilla",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLTLL",
+          "played": 5,
+          "goalsFor": 3,
+          "goalsAgainst": 9,
+          "points": 1,
+          "ppg": 0.2
+        },
+        "away": {
+          "streak": "WWTTL",
+          "played": 5,
+          "goalsFor": 12,
+          "goalsAgainst": 7,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "homeTrend": "descending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 19,
+      "awayRank": 5,
+      "goalsIndex": 49.7,
+      "mismatchIndex": 41.4,
+      "rankScore": 60,
+      "projected": {
+        "home": 1.35,
+        "away": 1.8,
+        "total": 3.14
+      },
+      "probabilities": {
+        "home": 0.28882815186650623,
+        "draw": 0.23018703996159187,
+        "away": 0.4809848081719019,
+        "btts": 0.6183125525486174,
+        "over15": 0.8221630826636925,
+        "over25": 0.6095622619083294,
+        "over35": 0.38633140011519773,
+        "under15": 0.17783691733630747,
+        "under25": 0.3904377380916706
+      },
+      "pick": {
+        "side": "Sevilla",
+        "where": "A",
+        "probability": 0.4809848081719019
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-11T20:15:00.000Z",
+      "kickoffLocal": "15:15",
+      "country": "portugal",
+      "league": "Liga Portugal",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Academico Viseu",
+      "away": "Arouca",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLLWW",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 8,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "LTLWW",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 4,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 8,
+      "awayRank": 5,
+      "goalsIndex": 1.6,
+      "mismatchIndex": 7.9,
+      "rankScore": 8.3,
+      "projected": {
+        "home": 1.03,
+        "away": 1.1,
+        "total": 2.13
+      },
+      "probabilities": {
+        "home": 0.3337570545897255,
+        "draw": 0.29677446418527037,
+        "away": 0.3694684812250029,
+        "btts": 0.42895924075980396,
+        "over15": 0.6280392554723581,
+        "over25": 0.3584627855286738,
+        "over35": 0.16706349186865896,
+        "under15": 0.37196074452764194,
+        "under25": 0.6415372144713263
+      },
+      "pick": {
+        "side": "Arouca",
+        "where": "A",
+        "probability": 0.3694684812250029
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    }
+  ],
+  "needsReview": [
+    {
+      "country": "albania",
+      "slug": "kategoria-e-pare",
+      "name": "ALBANIA: Kategoria e Parë"
+    },
+    {
+      "country": "azerbaijan",
+      "slug": "premier-league",
+      "name": "AZERBAIJAN: Premier League"
+    },
+    {
+      "country": "belgium",
+      "slug": "second-amateur-division-group-vfv-a",
+      "name": "BELGIUM: Second Amateur Division Group VFV A"
+    },
+    {
+      "country": "belgium",
+      "slug": "1st-national-women",
+      "name": "BELGIUM: 1st National Women"
+    },
+    {
+      "country": "france",
+      "slug": "national-1-group-a",
+      "name": "FRANCE: National 1 - Group A"
+    },
+    {
+      "country": "france",
+      "slug": "national-1-group-b",
+      "name": "FRANCE: National 1 - Group B"
+    },
+    {
+      "country": "france",
+      "slug": "national-1-group-c",
+      "name": "FRANCE: National 1 - Group C"
+    },
+    {
+      "country": "france",
+      "slug": "premiere-ligue-women",
+      "name": "FRANCE: Premiere Ligue Women"
+    },
+    {
+      "country": "germany",
+      "slug": "bundesliga-women",
+      "name": "GERMANY: Bundesliga Women"
+    },
+    {
+      "country": "israel",
+      "slug": "ligat-ha-al",
+      "name": "ISRAEL: Ligat ha'Al"
+    },
+    {
+      "country": "israel",
+      "slug": "leumit-league",
+      "name": "ISRAEL: Leumit League"
+    },
+    {
+      "country": "israel",
+      "slug": "liga-alef-north",
+      "name": "ISRAEL: Liga Alef North"
+    },
+    {
+      "country": "israel",
+      "slug": "liga-alef-south",
+      "name": "ISRAEL: Liga Alef South"
+    },
+    {
+      "country": "northern-ireland",
+      "slug": "nifl-premiership",
+      "name": "NORTHERN IRELAND: NIFL Premiership"
+    },
+    {
+      "country": "north-macedonia",
+      "slug": "1-mfl",
+      "name": "NORTH MACEDONIA: 1. MFL"
+    },
+    {
+      "country": "san-marino",
+      "slug": "campionato-sammarinese",
+      "name": "SAN MARINO: Campionato Sammarinese"
+    },
+    {
+      "country": "scotland",
+      "slug": "lowland-league",
+      "name": "SCOTLAND: Lowland League"
+    },
+    {
+      "country": "scotland",
+      "slug": "swpl-1-women",
+      "name": "SCOTLAND: SWPL 1 Women"
+    },
+    {
+      "country": "spain",
+      "slug": "primera-rfef-group-2",
+      "name": "SPAIN: Primera RFEF - Group 2"
+    }
+  ],
+  "outOfRegionCountries": [
+    "algeria",
+    "angola",
+    "antigua-barbuda",
+    "aruba",
+    "australia",
+    "bahrain",
+    "bangladesh",
+    "botswana",
+    "burkina-faso",
+    "cameroon",
+    "dr-congo",
+    "egypt",
+    "eswatini",
+    "ethiopia",
+    "ghana",
+    "india",
+    "indonesia",
+    "iraq",
+    "jordan",
+    "kenya",
+    "libya",
+    "malaysia",
+    "mali",
+    "martinique",
+    "mauritius",
+    "morocco",
+    "oman",
+    "qatar",
+    "republic-of-the-congo",
+    "saudi-arabia",
+    "seychelles",
+    "sierra-leone",
+    "south-africa",
+    "sudan",
+    "syria",
+    "tanzania",
+    "uganda",
+    "united-arab-emirates",
+    "vietnam",
+    "world"
+  ]
+}
