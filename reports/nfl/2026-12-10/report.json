@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-10",
+  "sport": "american-football",
+  "competition": "NFL",
+  "competitionKey": "nfl",
+  "timezone": "America/New_York",
+  "generatedAt": "2026-12-11T03:22:12.574Z",
+  "stats": {
+    "totalGames": 2,
+    "otherDays": 1,
+    "daysCached": 88,
+    "daysFetched": 1,
+    "daysFailed": 0,
+    "teamsKnown": 32,
+    "errors": []
+  },
+  "model": {
+    "pointsPerTeamGame": 22.860335195530727,
+    "marginSd": 13.482485767315488,
+    "totalSd": 13.895260707830262,
+    "spreadsDerivedFromGames": 199
+  },
+  "notCovered": {
+    "quarterback": "feed exposes no depth chart or injury data",
+    "injuries": "no injury or news feed responded",
+    "weather": "not carried by the feed",
+    "restAndTravel": "not carried by the feed",
+    "halfData": "feed carries final scores only; the first-half split is proportional"
+  },
+  "coverProbability": 0.7,
+  "games": [
+    {
+      "kickoff": "2026-12-11T01:15:00.000Z",
+      "kickoffLocal": "20:15",
+      "home": "New England Patriots",
+      "away": "Minnesota Vikings",
+      "projection": {
+        "competition": "nfl",
+        "confidence": "high",
+        "points": {
+          "home": 19,
+          "away": 19.3,
+          "total": 38.4
+        },
+        "margin": -0.3,
+        "spread": {
+          "favourite": "Minnesota Vikings",
+          "line": -0.3,
+          "where": "A"
+        },
+        "winProbability": {
+          "home": 0.48992074402470714,
+          "away": 0.5083047483410796,
+          "tie": 0.0017745076342131926
+        },
+        "regulation": {
+          "tie": 0.029575127236886545
+        },
+        "total": {
+          "projected": 38.4,
+          "range": [
+            20.6,
+            56.2
+          ],
+          "overUnder": [
+            {
+              "line": 33.5,
+              "over": 0.6373045146073499
+            },
+            {
+              "line": 36.5,
+              "over": 0.5538373261720708
+            },
+            {
+              "line": 39.5,
+              "over": 0.46790437302163945
+            },
+            {
+              "line": 42.5,
+              "over": 0.383447271491846
+            },
+            {
+              "line": 45.5,
+              "over": 0.30420634596739937
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 9.5,
+            "away": 9.7,
+            "total": 19.2
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.057705062251949935
+          },
+          {
+            "margin": 7,
+            "probability": 0.0516986732391671
+          },
+          {
+            "margin": 10,
+            "probability": 0.044938181834661195
+          },
+          {
+            "margin": 14,
+            "probability": 0.034518264323579184
+          },
+          {
+            "margin": 6,
+            "probability": 0.05357886456610883
+          },
+          {
+            "margin": 4,
+            "probability": 0.05660576660969102
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 11,
+            "rank": 13,
+            "pointsFor": 24.327214684756587,
+            "pointsAgainst": 23.68435754189944,
+            "offence": 1.064167015779919,
+            "defence": 1.036045943304008,
+            "pointDifferential": 0.6428571428571459
+          },
+          "away": {
+            "played": 11,
+            "rank": 7,
+            "pointsFor": 19.5415003990423,
+            "pointsAgainst": 17.0415003990423,
+            "offence": 0.8548212540148024,
+            "defence": 0.7454615277195923,
+            "pointDifferential": 2.5
+          }
+        },
+        "strengthGap": 1.9
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 30.5,
+        "totalUnder": 46.5,
+        "spread": {
+          "side": "Minnesota Vikings",
+          "where": "A",
+          "line": 7.5
+        },
+        "moneylineCovers": false
+      },
+      "form": {
+        "home": {
+          "streak": "WWLLW",
+          "played": 5,
+          "pointsFor": 122,
+          "pointsAgainst": 133,
+          "winRate": 0.6,
+          "pointsForAvg": 24.4,
+          "pointsAgainstAvg": 26.6
+        },
+        "away": {
+          "streak": "WWLWL",
+          "played": 5,
+          "pointsFor": 104,
+          "pointsAgainst": 99,
+          "winRate": 0.6,
+          "pointsForAvg": 20.8,
+          "pointsAgainstAvg": 19.8
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    }
+  ]
+}
