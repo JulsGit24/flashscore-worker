@@ -1,0 +1,943 @@
+{
+  "date": "2026-12-12",
+  "region": "asia",
+  "timezone": "America/New_York",
+  "generatedAt": "2026-12-12T21:56:30.639Z",
+  "stats": {
+    "totalFixtures": 1802,
+    "inScope": 11,
+    "tablesLoaded": 722,
+    "daysCached": 131,
+    "daysFetched": 0,
+    "daysFailed": 0,
+    "outOfRegion": [
+      "africa",
+      "algeria",
+      "angola",
+      "aruba",
+      "australia",
+      "bahrain",
+      "bangladesh",
+      "benin",
+      "bermuda",
+      "botswana",
+      "burkina-faso",
+      "cambodia",
+      "cameroon",
+      "chad",
+      "dr-congo",
+      "eswatini",
+      "ethiopia",
+      "gabon",
+      "ghana",
+      "hong-kong",
+      "india",
+      "indonesia",
+      "iran",
+      "iraq",
+      "ivory-coast",
+      "jordan",
+      "kenya",
+      "kuwait",
+      "laos",
+      "lesotho",
+      "libya",
+      "malawi",
+      "malaysia",
+      "mali",
+      "martinique",
+      "mauritius",
+      "morocco",
+      "myanmar",
+      "new-zealand",
+      "nigeria",
+      "oman",
+      "qatar",
+      "republic-of-the-congo",
+      "rwanda",
+      "saudi-arabia",
+      "senegal",
+      "seychelles",
+      "sierra-leone",
+      "singapore",
+      "south-africa",
+      "sudan",
+      "syria",
+      "taiwan",
+      "tanzania",
+      "thailand",
+      "tunisia",
+      "united-arab-emirates",
+      "uzbekistan",
+      "vietnam",
+      "world",
+      "zambia"
+    ],
+    "otherDays": 883,
+    "errors": []
+  },
+  "strongPickThreshold": 0.7,
+  "minConfidenceForPicks": "low",
+  "strongPicks": [
+    {
+      "kickoff": "2026-12-12T05:00:00.000Z",
+      "kickoffLocal": "00:00",
+      "country": "japan",
+      "league": "J1 League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Cerezo Osaka",
+      "away": "Machida",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TLTLW",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 12,
+          "points": 5,
+          "ppg": 1
+        },
+        "away": {
+          "streak": "TWTTT",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 2,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 16,
+      "awayRank": 3,
+      "goalsIndex": 45.6,
+      "mismatchIndex": 59.8,
+      "rankScore": 71.2,
+      "projected": {
+        "home": 0.77,
+        "away": 2.29,
+        "total": 3.06
+      },
+      "probabilities": {
+        "home": 0.10946832928819639,
+        "draw": 0.17400169188282033,
+        "away": 0.7165299788289833,
+        "btts": 0.48260662244617836,
+        "over15": 0.8096305580734233,
+        "over25": 0.5901055203365158,
+        "over35": 0.3661899818448703,
+        "under15": 0.19036944192657668,
+        "under25": 0.40989447966348425
+      },
+      "pick": {
+        "side": "Machida",
+        "where": "A",
+        "probability": 0.7165299788289833
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "MISMATCH",
+        "ATK_VS_LEAKY",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    }
+  ],
+  "games": [
+    {
+      "kickoff": "2026-12-12T05:00:00.000Z",
+      "kickoffLocal": "00:00",
+      "country": "japan",
+      "league": "J1 League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Cerezo Osaka",
+      "away": "Machida",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TLTLW",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 12,
+          "points": 5,
+          "ppg": 1
+        },
+        "away": {
+          "streak": "TWTTT",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 2,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 16,
+      "awayRank": 3,
+      "goalsIndex": 45.6,
+      "mismatchIndex": 59.8,
+      "rankScore": 71.2,
+      "projected": {
+        "home": 0.77,
+        "away": 2.29,
+        "total": 3.06
+      },
+      "probabilities": {
+        "home": 0.10946832928819639,
+        "draw": 0.17400169188282033,
+        "away": 0.7165299788289833,
+        "btts": 0.48260662244617836,
+        "over15": 0.8096305580734233,
+        "over25": 0.5901055203365158,
+        "over35": 0.3661899818448703,
+        "under15": 0.19036944192657668,
+        "under25": 0.40989447966348425
+      },
+      "pick": {
+        "side": "Machida",
+        "where": "A",
+        "probability": 0.7165299788289833
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "MISMATCH",
+        "ATK_VS_LEAKY",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-12T05:00:00.000Z",
+      "kickoffLocal": "00:00",
+      "country": "japan",
+      "league": "J1 League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Shimizu S-Pulse",
+      "away": "Vissel Kobe",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TWLTL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 6,
+          "points": 5,
+          "ppg": 1
+        },
+        "away": {
+          "streak": "WWLTW",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 6,
+          "points": 10,
+          "ppg": 2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 15,
+      "awayRank": 4,
+      "goalsIndex": 10.6,
+      "mismatchIndex": 44,
+      "rankScore": 46.6,
+      "projected": {
+        "home": 0.75,
+        "away": 1.57,
+        "total": 2.32
+      },
+      "probabilities": {
+        "home": 0.1778186137935354,
+        "draw": 0.25285587554007705,
+        "away": 0.5693255106663873,
+        "btts": 0.4178617564294384,
+        "over15": 0.6737314165924617,
+        "over25": 0.4092573166929538,
+        "over35": 0.20473067943733414,
+        "under15": 0.3262685834075383,
+        "under25": 0.5907426833070462
+      },
+      "pick": {
+        "side": "Vissel Kobe",
+        "where": "A",
+        "probability": 0.5693255106663873
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-12T05:00:00.000Z",
+      "kickoffLocal": "00:00",
+      "country": "japan",
+      "league": "J2 League",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Fujieda MYFC",
+      "away": "Tochigi City",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLLLW",
+          "played": 5,
+          "goalsFor": 3,
+          "goalsAgainst": 4,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "LLTLW",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 6,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 16,
+      "awayRank": 19,
+      "goalsIndex": 20,
+      "mismatchIndex": 12,
+      "rankScore": 23,
+      "projected": {
+        "home": 1.44,
+        "away": 1.08,
+        "total": 2.52
+      },
+      "probabilities": {
+        "home": 0.4532595748547711,
+        "draw": 0.26351845269626467,
+        "away": 0.2832219724489646,
+        "btts": 0.5039362585950481,
+        "over15": 0.7167820727577107,
+        "over25": 0.4613066288430186,
+        "over35": 0.24670725595467677,
+        "under15": 0.28321792724228934,
+        "under25": 0.5386933711569815
+      },
+      "pick": {
+        "side": "Fujieda MYFC",
+        "where": "H",
+        "probability": 0.4532595748547711
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-12T05:00:00.000Z",
+      "kickoffLocal": "00:00",
+      "country": "japan",
+      "league": "J2 League",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Oita Trinita",
+      "away": "Tegevajaro Miyazaki",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TLLTL",
+          "played": 5,
+          "goalsFor": 3,
+          "goalsAgainst": 13,
+          "points": 2,
+          "ppg": 0.4
+        },
+        "away": {
+          "streak": "WLLTW",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 6,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "descending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 14,
+      "awayRank": 6,
+      "goalsIndex": 14.5,
+      "mismatchIndex": 27.9,
+      "rankScore": 31.5,
+      "projected": {
+        "home": 1.04,
+        "away": 1.36,
+        "total": 2.4
+      },
+      "probabilities": {
+        "home": 0.2866377168943089,
+        "draw": 0.2721981415791085,
+        "away": 0.4411641415265825,
+        "btts": 0.480602455074566,
+        "over15": 0.6915588884470769,
+        "over25": 0.43029112336695396,
+        "over35": 0.22127691130285565,
+        "under15": 0.3084411115529231,
+        "under25": 0.569708876633046
+      },
+      "pick": {
+        "side": "Tegevajaro Miyazaki",
+        "where": "A",
+        "probability": 0.4411641415265825
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-12T05:00:00.000Z",
+      "kickoffLocal": "00:00",
+      "country": "japan",
+      "league": "J2 League",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Omiya Ardija",
+      "away": "Vegalta Sendai",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TWLLW",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 10,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "away": {
+          "streak": "WWLTW",
+          "played": 5,
+          "goalsFor": 12,
+          "goalsAgainst": 4,
+          "points": 10,
+          "ppg": 2
+        },
+        "homeTrend": "descending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 5,
+      "awayRank": 2,
+      "goalsIndex": 48.3,
+      "mismatchIndex": 9.1,
+      "rankScore": 50.6,
+      "projected": {
+        "home": 1.45,
+        "away": 1.66,
+        "total": 3.11
+      },
+      "probabilities": {
+        "home": 0.33628482010744565,
+        "draw": 0.23670047371481057,
+        "away": 0.4270147061777434,
+        "btts": 0.6198913998080676,
+        "over15": 0.8166897338939965,
+        "over25": 0.6009968841611647,
+        "over35": 0.3773952966047951,
+        "under15": 0.18331026610600354,
+        "under25": 0.3990031158388353
+      },
+      "pick": {
+        "side": "Vegalta Sendai",
+        "where": "A",
+        "probability": 0.4270147061777434
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-12T05:00:00.000Z",
+      "kickoffLocal": "00:00",
+      "country": "japan",
+      "league": "J2 League",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Sagan Tosu",
+      "away": "Yokohama FC",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWWTW",
+          "played": 5,
+          "goalsFor": 12,
+          "goalsAgainst": 4,
+          "points": 13,
+          "ppg": 2.6
+        },
+        "away": {
+          "streak": "WTWLL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 7,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "descending"
+      },
+      "homeRank": 8,
+      "awayRank": 4,
+      "goalsIndex": 26.9,
+      "mismatchIndex": 13,
+      "rankScore": 30.2,
+      "projected": {
+        "home": 1.31,
+        "away": 1.35,
+        "total": 2.67
+      },
+      "probabilities": {
+        "home": 0.36053875074331826,
+        "draw": 0.26036737093495305,
+        "away": 0.3790938783217283,
+        "btts": 0.5408878376217727,
+        "over15": 0.7439894197892729,
+        "over25": 0.49652651523476216,
+        "over35": 0.2771094065297626,
+        "under15": 0.2560105802107271,
+        "under25": 0.5034734847652378
+      },
+      "pick": {
+        "side": "Yokohama FC",
+        "where": "A",
+        "probability": 0.3790938783217283
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-12T05:00:00.000Z",
+      "kickoffLocal": "00:00",
+      "country": "south-korea",
+      "league": "K League 1",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Gwangju FC",
+      "away": "Seoul E-Land",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TLWWT",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 7,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "away": {
+          "streak": "T",
+          "played": 1,
+          "goalsFor": 1,
+          "goalsAgainst": 1,
+          "points": 1,
+          "ppg": 1
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "unknown"
+      },
+      "homeRank": 10,
+      "awayRank": 13,
+      "goalsIndex": 38.5,
+      "mismatchIndex": 10.9,
+      "rankScore": 41.2,
+      "projected": {
+        "home": 1.68,
+        "away": 1.37,
+        "total": 3.05
+      },
+      "probabilities": {
+        "home": 0.44859268987610673,
+        "draw": 0.23765337328177424,
+        "away": 0.3137539368421188,
+        "btts": 0.6068777147982501,
+        "over15": 0.8081959995720879,
+        "over25": 0.5879173929078098,
+        "over35": 0.36396747613246017,
+        "under15": 0.19180400042791212,
+        "under25": 0.41208260709219025
+      },
+      "pick": {
+        "side": "Gwangju FC",
+        "where": "H",
+        "probability": 0.44859268987610673
+      },
+      "confidence": "low",
+      "basis": "league table",
+      "tags": [
+        "LOW_SAMPLE"
+      ]
+    },
+    {
+      "kickoff": "2026-12-12T06:00:00.000Z",
+      "kickoffLocal": "01:00",
+      "country": "japan",
+      "league": "J2 League",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Iwaki",
+      "away": "Tokushima",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TWLTT",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 8,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "TWWLW",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 7,
+          "points": 10,
+          "ppg": 2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 11,
+      "awayRank": 12,
+      "goalsIndex": 24.5,
+      "mismatchIndex": 7.3,
+      "rankScore": 26.3,
+      "projected": {
+        "home": 1.59,
+        "away": 1.02,
+        "total": 2.61
+      },
+      "probabilities": {
+        "home": 0.5060924808778975,
+        "draw": 0.250802823091959,
+        "away": 0.24310469603014342,
+        "btts": 0.5090138624652745,
+        "over15": 0.7345400375056057,
+        "over25": 0.48407745987290923,
+        "over35": 0.2661750173324638,
+        "under15": 0.2654599624943943,
+        "under25": 0.5159225401270908
+      },
+      "pick": {
+        "side": "Iwaki",
+        "where": "H",
+        "probability": 0.5060924808778975
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-12T07:00:00.000Z",
+      "kickoffLocal": "02:00",
+      "country": "japan",
+      "league": "J1 League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Gamba Osaka",
+      "away": "Verdy",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TWLLT",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 5,
+          "points": 5,
+          "ppg": 1
+        },
+        "away": {
+          "streak": "WLLTW",
+          "played": 5,
+          "goalsFor": 3,
+          "goalsAgainst": 5,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 18,
+      "awayRank": 17,
+      "goalsIndex": 3.3,
+      "mismatchIndex": 4.4,
+      "rankScore": 5.2,
+      "projected": {
+        "home": 1.31,
+        "away": 0.86,
+        "total": 2.17
+      },
+      "probabilities": {
+        "home": 0.4708878898026919,
+        "draw": 0.283908795500639,
+        "away": 0.24520331469666906,
+        "btts": 0.42119545453596646,
+        "over15": 0.6380569001175823,
+        "over25": 0.36923136967021375,
+        "over35": 0.17478090264661741,
+        "under15": 0.3619430998824177,
+        "under25": 0.6307686303297863
+      },
+      "pick": {
+        "side": "Gamba Osaka",
+        "where": "H",
+        "probability": 0.4708878898026919
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-13T04:00:00.000Z",
+      "kickoffLocal": "23:00",
+      "country": "japan",
+      "league": "J1 League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Yokohama F. Marinos",
+      "away": "V-Varen Nagasaki",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TTWTT",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 5,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "away": {
+          "streak": "TLLTT",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 6,
+          "points": 3,
+          "ppg": 0.6
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 6,
+      "awayRank": 19,
+      "goalsIndex": 19.4,
+      "mismatchIndex": 46,
+      "rankScore": 50.9,
+      "projected": {
+        "home": 1.67,
+        "away": 0.84,
+        "total": 2.51
+      },
+      "probabilities": {
+        "home": 0.5706288498422689,
+        "draw": 0.2420625179632265,
+        "away": 0.1873086321945047,
+        "btts": 0.4613104847579272,
+        "over15": 0.7147480403053077,
+        "over25": 0.45874862844312464,
+        "over35": 0.24456245385176392,
+        "under15": 0.2852519596946923,
+        "under25": 0.5412513715568754
+      },
+      "pick": {
+        "side": "Yokohama F. Marinos",
+        "where": "H",
+        "probability": 0.5706288498422689
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-13T04:00:00.000Z",
+      "kickoffLocal": "23:00",
+      "country": "japan",
+      "league": "J2 League",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Montedio Yamagata",
+      "away": "Vanraure",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TLWLL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 11,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "away": {
+          "streak": "LWLWT",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 6,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 15,
+      "awayRank": 17,
+      "goalsIndex": 0,
+      "mismatchIndex": 8,
+      "rankScore": 8,
+      "projected": {
+        "home": 1.27,
+        "away": 0.79,
+        "total": 2.06
+      },
+      "probabilities": {
+        "home": 0.4772023173231151,
+        "draw": 0.29121172561510067,
+        "away": 0.2315859570617845,
+        "btts": 0.39277753582526626,
+        "over15": 0.6099908092721364,
+        "over25": 0.33955894623737126,
+        "over35": 0.15386240028683248,
+        "under15": 0.39000919072786355,
+        "under25": 0.6604410537626287
+      },
+      "pick": {
+        "side": "Montedio Yamagata",
+        "where": "H",
+        "probability": 0.4772023173231151
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    }
+  ],
+  "needsReview": [],
+  "outOfRegionCountries": [
+    "africa",
+    "algeria",
+    "angola",
+    "aruba",
+    "australia",
+    "bahrain",
+    "bangladesh",
+    "benin",
+    "bermuda",
+    "botswana",
+    "burkina-faso",
+    "cambodia",
+    "cameroon",
+    "chad",
+    "dr-congo",
+    "eswatini",
+    "ethiopia",
+    "gabon",
+    "ghana",
+    "hong-kong",
+    "india",
+    "indonesia",
+    "iran",
+    "iraq",
+    "ivory-coast",
+    "jordan",
+    "kenya",
+    "kuwait",
+    "laos",
+    "lesotho",
+    "libya",
+    "malawi",
+    "malaysia",
+    "mali",
+    "martinique",
+    "mauritius",
+    "morocco",
+    "myanmar",
+    "new-zealand",
+    "nigeria",
+    "oman",
+    "qatar",
+    "republic-of-the-congo",
+    "rwanda",
+    "saudi-arabia",
+    "senegal",
+    "seychelles",
+    "sierra-leone",
+    "singapore",
+    "south-africa",
+    "sudan",
+    "syria",
+    "taiwan",
+    "tanzania",
+    "thailand",
+    "tunisia",
+    "united-arab-emirates",
+    "uzbekistan",
+    "vietnam",
+    "world",
+    "zambia"
+  ]
+}
