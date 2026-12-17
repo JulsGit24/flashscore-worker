@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-17",
+  "sport": "american-football",
+  "competition": "NFL",
+  "competitionKey": "nfl",
+  "timezone": "America/New_York",
+  "generatedAt": "2026-12-17T16:30:07.041Z",
+  "stats": {
+    "totalGames": 4,
+    "otherDays": 3,
+    "daysCached": 94,
+    "daysFetched": 1,
+    "daysFailed": 0,
+    "teamsKnown": 32,
+    "errors": []
+  },
+  "model": {
+    "pointsPerTeamGame": 23.00257731958763,
+    "marginSd": 13.56141279457177,
+    "totalSd": 14.178872755861596,
+    "spreadsDerivedFromGames": 214
+  },
+  "notCovered": {
+    "quarterback": "feed exposes no depth chart or injury data",
+    "injuries": "no injury or news feed responded",
+    "weather": "not carried by the feed",
+    "restAndTravel": "not carried by the feed",
+    "halfData": "feed carries final scores only; the first-half split is proportional"
+  },
+  "coverProbability": 0.7,
+  "games": [
+    {
+      "kickoff": "2026-12-18T01:15:00.000Z",
+      "kickoffLocal": "20:15",
+      "home": "Los Angeles Chargers",
+      "away": "San Francisco 49ers",
+      "projection": {
+        "competition": "nfl",
+        "confidence": "high",
+        "points": {
+          "home": 18.6,
+          "away": 31.4,
+          "total": 50
+        },
+        "margin": -12.8,
+        "spread": {
+          "favourite": "San Francisco 49ers",
+          "line": -12.8,
+          "where": "A"
+        },
+        "winProbability": {
+          "home": 0.17137116055807794,
+          "away": 0.8275018303911952,
+          "tie": 0.0011270090507269237
+        },
+        "regulation": {
+          "tie": 0.01878348417878206
+        },
+        "total": {
+          "projected": 50,
+          "range": [
+            31.8,
+            68.2
+          ],
+          "overUnder": [
+            {
+              "line": 45.5,
+              "over": 0.6248714910361861
+            },
+            {
+              "line": 48.5,
+              "over": 0.5424938045701511
+            },
+            {
+              "line": 51.5,
+              "over": 0.4582417508944576
+            },
+            {
+              "line": 54.5,
+              "over": 0.3758318631673764
+            },
+            {
+              "line": 57.5,
+              "over": 0.29873960317962966
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 9.3,
+            "away": 15.7,
+            "total": 25
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.03746634180778119
+          },
+          {
+            "margin": 7,
+            "probability": 0.03688892082583428
+          },
+          {
+            "margin": 10,
+            "probability": 0.03589221708209622
+          },
+          {
+            "margin": 14,
+            "probability": 0.033453839359798954
+          },
+          {
+            "margin": 6,
+            "probability": 0.03709852620340559
+          },
+          {
+            "margin": 4,
+            "probability": 0.03738022927872098
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 12,
+            "rank": 30,
+            "pointsFor": 19.06718213058419,
+            "pointsAgainst": 25.46718213058419,
+            "offence": 0.8289150326797384,
+            "defence": 1.1071447245564892,
+            "pointDifferential": -6.400000000000002
+          },
+          "away": {
+            "played": 12,
+            "rank": 1,
+            "pointsFor": 29.200515463917522,
+            "pointsAgainst": 21.33384879725086,
+            "offence": 1.2694453781512602,
+            "defence": 0.927454715219421,
+            "pointDifferential": 7.866666666666664
+          }
+        },
+        "strengthGap": 14.3
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 42.5,
+        "totalUnder": 57.5,
+        "spread": {
+          "side": "San Francisco 49ers",
+          "where": "A",
+          "line": -5.5
+        },
+        "moneylineCovers": true
+      },
+      "form": {
+        "home": {
+          "streak": "WLLLW",
+          "played": 5,
+          "pointsFor": 110,
+          "pointsAgainst": 120,
+          "winRate": 0.4,
+          "pointsForAvg": 22,
+          "pointsAgainstAvg": 24
+        },
+        "away": {
+          "streak": "WWWWW",
+          "played": 5,
+          "pointsFor": 161,
+          "pointsAgainst": 102,
+          "winRate": 1,
+          "pointsForAvg": 32.2,
+          "pointsAgainstAvg": 20.4
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    }
+  ]
+}
