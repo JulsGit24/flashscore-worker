@@ -1,0 +1,1897 @@
+{
+  "date": "2026-12-20",
+  "sport": "american-football",
+  "competition": "NFL",
+  "competitionKey": "nfl",
+  "timezone": "America/New_York",
+  "generatedAt": "2026-12-20T15:40:54.033Z",
+  "stats": {
+    "totalGames": 15,
+    "otherDays": 3,
+    "daysCached": 97,
+    "daysFetched": 1,
+    "daysFailed": 0,
+    "teamsKnown": 32,
+    "errors": []
+  },
+  "model": {
+    "pointsPerTeamGame": 23.007653061224488,
+    "marginSd": 13.535386836477635,
+    "totalSd": 14.121174106268036,
+    "spreadsDerivedFromGames": 216
+  },
+  "notCovered": {
+    "quarterback": "feed exposes no depth chart or injury data",
+    "injuries": "no injury or news feed responded",
+    "weather": "not carried by the feed",
+    "restAndTravel": "not carried by the feed",
+    "halfData": "feed carries final scores only; the first-half split is proportional"
+  },
+  "coverProbability": 0.7,
+  "games": [
+    {
+      "kickoff": "2026-12-20T18:00:00.000Z",
+      "kickoffLocal": "13:00",
+      "home": "Carolina Panthers",
+      "away": "Cincinnati Bengals",
+      "projection": {
+        "competition": "nfl",
+        "confidence": "high",
+        "points": {
+          "home": 24.7,
+          "away": 26.7,
+          "total": 51.4
+        },
+        "margin": -2.1,
+        "spread": {
+          "favourite": "Cincinnati Bengals",
+          "line": -2.1,
+          "where": "A"
+        },
+        "winProbability": {
+          "home": 0.43833547793564237,
+          "away": 0.5599170718262023,
+          "tie": 0.0017474502381553258
+        },
+        "regulation": {
+          "tie": 0.029124170635922098
+        },
+        "total": {
+          "projected": 51.4,
+          "range": [
+            33.3,
+            69.5
+          ],
+          "overUnder": [
+            {
+              "line": 45.5,
+              "over": 0.6620131994817191
+            },
+            {
+              "line": 48.5,
+              "over": 0.5814158493970851
+            },
+            {
+              "line": 51.5,
+              "over": 0.4972353525131046
+            },
+            {
+              "line": 54.5,
+              "over": 0.41317827723651956
+            },
+            {
+              "line": 57.5,
+              "over": 0.33293477308465125
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 12.3,
+            "away": 13.4,
+            "total": 25.7
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.05686851498437451
+          },
+          {
+            "margin": 7,
+            "probability": 0.05112011318519927
+          },
+          {
+            "margin": 10,
+            "probability": 0.04462534821388242
+          },
+          {
+            "margin": 14,
+            "probability": 0.03455376215560252
+          },
+          {
+            "margin": 6,
+            "probability": 0.052921596039696095
+          },
+          {
+            "margin": 4,
+            "probability": 0.055817790384468435
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 12,
+            "rank": 13,
+            "pointsFor": 26.2015306122449,
+            "pointsAgainst": 24.268197278911565,
+            "offence": 1.1388180507816832,
+            "defence": 1.0547880400635696,
+            "pointDifferential": 1.9333333333333336
+          },
+          "away": {
+            "played": 12,
+            "rank": 9,
+            "pointsFor": 26.2015306122449,
+            "pointsAgainst": 20.868197278911566,
+            "offence": 1.1388180507816832,
+            "defence": 0.9070111246627491,
+            "pointDifferential": 5.333333333333332
+          }
+        },
+        "strengthGap": 3.4
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 43.5,
+        "totalUnder": 59.5,
+        "spread": {
+          "side": "Cincinnati Bengals",
+          "where": "A",
+          "line": 5.5
+        },
+        "moneylineCovers": false
+      },
+      "form": {
+        "home": {
+          "streak": "WLWWW",
+          "played": 5,
+          "pointsFor": 162,
+          "pointsAgainst": 135,
+          "winRate": 0.8,
+          "pointsForAvg": 32.4,
+          "pointsAgainstAvg": 27
+        },
+        "away": {
+          "streak": "WLWLW",
+          "played": 5,
+          "pointsFor": 117,
+          "pointsAgainst": 96,
+          "winRate": 0.6,
+          "pointsForAvg": 23.4,
+          "pointsAgainstAvg": 19.2
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    },
+    {
+      "kickoff": "2026-12-20T18:00:00.000Z",
+      "kickoffLocal": "13:00",
+      "home": "Green Bay Packers",
+      "away": "Miami Dolphins",
+      "projection": {
+        "competition": "nfl",
+        "confidence": "high",
+        "points": {
+          "home": 27.4,
+          "away": 15.9,
+          "total": 43.3
+        },
+        "margin": 11.5,
+        "spread": {
+          "favourite": "Green Bay Packers",
+          "line": -11.5,
+          "where": "H"
+        },
+        "winProbability": {
+          "home": 0.801070504041921,
+          "away": 0.1976954774790386,
+          "tie": 0.0012340184790403318
+        },
+        "regulation": {
+          "tie": 0.0205669746506722
+        },
+        "total": {
+          "projected": 43.3,
+          "range": [
+            25.2,
+            61.4
+          ],
+          "overUnder": [
+            {
+              "line": 36.5,
+              "over": 0.6843748923707864
+            },
+            {
+              "line": 39.5,
+              "over": 0.605465917270004
+            },
+            {
+              "line": 42.5,
+              "over": 0.521960346978434
+            },
+            {
+              "line": 45.5,
+              "over": 0.4374754976198625
+            },
+            {
+              "line": 48.5,
+              "over": 0.3557584539681945
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 13.7,
+            "away": 7.9,
+            "total": 21.6
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.04084717196183668
+          },
+          {
+            "margin": 7,
+            "probability": 0.03950268390784828
+          },
+          {
+            "margin": 10,
+            "probability": 0.0376601166244917
+          },
+          {
+            "margin": 14,
+            "probability": 0.03397481173176908
+          },
+          {
+            "margin": 6,
+            "probability": 0.03995108900260369
+          },
+          {
+            "margin": 4,
+            "probability": 0.04061980687824385
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 12,
+            "rank": 14,
+            "pointsFor": 23.734863945578233,
+            "pointsAgainst": 22.468197278911568,
+            "offence": 1.0316073474516763,
+            "defence": 0.9765532024984295,
+            "pointDifferential": 1.2666666666666657
+          },
+          "away": {
+            "played": 12,
+            "rank": 32,
+            "pointsFor": 17.2015306122449,
+            "pointsAgainst": 25.668197278911567,
+            "offence": 0.7476438629559818,
+            "defence": 1.1156373581697898,
+            "pointDifferential": -8.466666666666669
+          }
+        },
+        "strengthGap": 9.7
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 35.5,
+        "totalUnder": 51.5,
+        "spread": {
+          "side": "Green Bay Packers",
+          "where": "H",
+          "line": -3.5
+        },
+        "moneylineCovers": true
+      },
+      "form": {
+        "home": {
+          "streak": "LWLLW",
+          "played": 5,
+          "pointsFor": 138,
+          "pointsAgainst": 143,
+          "winRate": 0.4,
+          "pointsForAvg": 27.6,
+          "pointsAgainstAvg": 28.6
+        },
+        "away": {
+          "streak": "LLLLL",
+          "played": 5,
+          "pointsFor": 76,
+          "pointsAgainst": 143,
+          "winRate": 0,
+          "pointsForAvg": 15.2,
+          "pointsAgainstAvg": 28.6
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    },
+    {
+      "kickoff": "2026-12-20T18:00:00.000Z",
+      "kickoffLocal": "13:00",
+      "home": "Houston Texans",
+      "away": "Jacksonville Jaguars",
+      "projection": {
+        "competition": "nfl",
+        "confidence": "high",
+        "points": {
+          "home": 20.1,
+          "away": 23,
+          "total": 43.1
+        },
+        "margin": -2.9,
+        "spread": {
+          "favourite": "Jacksonville Jaguars",
+          "line": -2.9,
+          "where": "A"
+        },
+        "winProbability": {
+          "home": 0.41413382955142725,
+          "away": 0.5841384570896399,
+          "tie": 0.0017277133589328674
+        },
+        "regulation": {
+          "tie": 0.028795222648881125
+        },
+        "total": {
+          "projected": 43.1,
+          "range": [
+            25,
+            61.2
+          ],
+          "overUnder": [
+            {
+              "line": 36.5,
+              "over": 0.6789721153699557
+            },
+            {
+              "line": 39.5,
+              "over": 0.5996260877465237
+            },
+            {
+              "line": 42.5,
+              "over": 0.5159266382908367
+            },
+            {
+              "line": 45.5,
+              "over": 0.4315166098948249
+            },
+            {
+              "line": 48.5,
+              "over": 0.35013312487016734
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 10,
+            "away": 11.5,
+            "total": 21.5
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.05625766242921304
+          },
+          {
+            "margin": 7,
+            "probability": 0.05069590999049256
+          },
+          {
+            "margin": 10,
+            "probability": 0.04439386938307438
+          },
+          {
+            "margin": 14,
+            "probability": 0.03457587753531727
+          },
+          {
+            "margin": 6,
+            "probability": 0.052440399961100226
+          },
+          {
+            "margin": 4,
+            "probability": 0.0552420591317373
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 12,
+            "rank": 19,
+            "pointsFor": 23.468197278911568,
+            "pointsAgainst": 20.868197278911566,
+            "offence": 1.0200170011457297,
+            "defence": 0.9070111246627491,
+            "pointDifferential": 2.6000000000000014
+          },
+          "away": {
+            "played": 12,
+            "rank": 8,
+            "pointsFor": 26.33486394557823,
+            "pointsAgainst": 18.8015306122449,
+            "offence": 1.1446132239346565,
+            "defence": 0.8171859407916622,
+            "pointDifferential": 7.533333333333331
+          }
+        },
+        "strengthGap": 4.9
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 35.5,
+        "totalUnder": 51.5,
+        "spread": {
+          "side": "Jacksonville Jaguars",
+          "where": "A",
+          "line": 4.5
+        },
+        "moneylineCovers": false
+      },
+      "form": {
+        "home": {
+          "streak": "LLWWL",
+          "played": 5,
+          "pointsFor": 105,
+          "pointsAgainst": 88,
+          "winRate": 0.4,
+          "pointsForAvg": 21,
+          "pointsAgainstAvg": 17.6
+        },
+        "away": {
+          "streak": "WLWLW",
+          "played": 5,
+          "pointsFor": 131,
+          "pointsAgainst": 102,
+          "winRate": 0.6,
+          "pointsForAvg": 26.2,
+          "pointsAgainstAvg": 20.4
+        }
+      },
+      "headToHead": [
+        {
+          "ts": 1792330200,
+          "home": "Jacksonville Jaguars",
+          "away": "Houston Texans",
+          "homePoints": 31,
+          "awayPoints": 34,
+          "total": 65,
+          "winner": "Houston Texans"
+        }
+      ],
+      "headToHeadSummary": {
+        "played": 1,
+        "aWins": 1,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": 65
+      }
+    },
+    {
+      "kickoff": "2026-12-20T18:00:00.000Z",
+      "kickoffLocal": "13:00",
+      "home": "New York Giants",
+      "away": "Cleveland Browns",
+      "projection": {
+        "competition": "nfl",
+        "confidence": "high",
+        "points": {
+          "home": 20.2,
+          "away": 20.9,
+          "total": 41.1
+        },
+        "margin": -0.8,
+        "spread": {
+          "favourite": "Cleveland Browns",
+          "line": -0.8,
+          "where": "A"
+        },
+        "winProbability": {
+          "home": 0.4766745275674375,
+          "away": 0.5215602329251369,
+          "tie": 0.0017652395074256243
+        },
+        "regulation": {
+          "tie": 0.02942065845709374
+        },
+        "total": {
+          "projected": 41.1,
+          "range": [
+            23,
+            59.2
+          ],
+          "overUnder": [
+            {
+              "line": 36.5,
+              "over": 0.6281188538988232
+            },
+            {
+              "line": 39.5,
+              "over": 0.5455509620159822
+            },
+            {
+              "line": 42.5,
+              "over": 0.4609587496762182
+            },
+            {
+              "line": 45.5,
+              "over": 0.37810359954489225
+            },
+            {
+              "line": 48.5,
+              "over": 0.3005176177918132
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 10.1,
+            "away": 10.5,
+            "total": 20.6
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.05741862560036298
+          },
+          {
+            "margin": 7,
+            "probability": 0.05150097685619781
+          },
+          {
+            "margin": 10,
+            "probability": 0.044831744395466444
+          },
+          {
+            "margin": 14,
+            "probability": 0.03453125428921594
+          },
+          {
+            "margin": 6,
+            "probability": 0.053354117078543706
+          },
+          {
+            "margin": 4,
+            "probability": 0.05633606268828795
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 13,
+            "rank": 17,
+            "pointsFor": 22.626434948979593,
+            "pointsAgainst": 24.001434948979593,
+            "offence": 0.983430812728684,
+            "defence": 1.0431935358687217,
+            "pointDifferential": -1.375
+          },
+          "away": {
+            "played": 12,
+            "rank": 10,
+            "pointsFor": 20.934863945578233,
+            "pointsAgainst": 19.6015306122449,
+            "offence": 0.9099087112392358,
+            "defence": 0.8519569797095023,
+            "pointDifferential": 1.3333333333333321
+          }
+        },
+        "strengthGap": 2.7
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 33.5,
+        "totalUnder": 49.5,
+        "spread": {
+          "side": "Cleveland Browns",
+          "where": "A",
+          "line": 6.5
+        },
+        "moneylineCovers": false
+      },
+      "form": {
+        "home": {
+          "streak": "LLWWL",
+          "played": 5,
+          "pointsFor": 111,
+          "pointsAgainst": 143,
+          "winRate": 0.4,
+          "pointsForAvg": 22.2,
+          "pointsAgainstAvg": 28.6
+        },
+        "away": {
+          "streak": "WWLWL",
+          "played": 5,
+          "pointsFor": 116,
+          "pointsAgainst": 86,
+          "winRate": 0.6,
+          "pointsForAvg": 23.2,
+          "pointsAgainstAvg": 17.2
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    },
+    {
+      "kickoff": "2026-12-20T18:00:00.000Z",
+      "kickoffLocal": "13:00",
+      "home": "Pittsburgh Steelers",
+      "away": "Baltimore Ravens",
+      "projection": {
+        "competition": "nfl",
+        "confidence": "high",
+        "points": {
+          "home": 25,
+          "away": 17.9,
+          "total": 42.8
+        },
+        "margin": 7.1,
+        "spread": {
+          "favourite": "Pittsburgh Steelers",
+          "line": -7.1,
+          "where": "H"
+        },
+        "winProbability": {
+          "home": 0.6985533141587699,
+          "away": 0.29990439800652186,
+          "tie": 0.0015422878347082912
+        },
+        "regulation": {
+          "tie": 0.02570479724513819
+        },
+        "total": {
+          "projected": 42.8,
+          "range": [
+            24.7,
+            60.9
+          ],
+          "overUnder": [
+            {
+              "line": 36.5,
+              "over": 0.672893150983191
+            },
+            {
+              "line": 39.5,
+              "over": 0.5930777076611629
+            },
+            {
+              "line": 42.5,
+              "over": 0.5091838404970231
+            },
+            {
+              "line": 45.5,
+              "over": 0.4248800674773795
+            },
+            {
+              "line": 48.5,
+              "over": 0.3438893652715226
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 12.5,
+            "away": 8.9,
+            "total": 21.4
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.050499558417799795
+          },
+          {
+            "margin": 7,
+            "probability": 0.04662985026666877
+          },
+          {
+            "margin": 10,
+            "probability": 0.04208869354040856
+          },
+          {
+            "margin": 14,
+            "probability": 0.03462680399858703
+          },
+          {
+            "margin": 6,
+            "probability": 0.04785671754527315
+          },
+          {
+            "margin": 4,
+            "probability": 0.04980189820645087
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 12,
+            "rank": 15,
+            "pointsFor": 20.8015306122449,
+            "pointsAgainst": 19.934863945578233,
+            "offence": 0.9041135380862625,
+            "defence": 0.8664449125919357,
+            "pointDifferential": 0.8666666666666671
+          },
+          "away": {
+            "played": 12,
+            "rank": 25,
+            "pointsFor": 21.668197278911567,
+            "pointsAgainst": 26.6015306122449,
+            "offence": 0.9417821635805893,
+            "defence": 1.1562035702406033,
+            "pointDifferential": -4.933333333333334
+          }
+        },
+        "strengthGap": 5.8
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 34.5,
+        "totalUnder": 50.5,
+        "spread": {
+          "side": "Pittsburgh Steelers",
+          "where": "H",
+          "line": 0.5
+        },
+        "moneylineCovers": false
+      },
+      "form": {
+        "home": {
+          "streak": "LWWLL",
+          "played": 5,
+          "pointsFor": 83,
+          "pointsAgainst": 99,
+          "winRate": 0.4,
+          "pointsForAvg": 16.6,
+          "pointsAgainstAvg": 19.8
+        },
+        "away": {
+          "streak": "LLLLL",
+          "played": 5,
+          "pointsFor": 118,
+          "pointsAgainst": 150,
+          "winRate": 0,
+          "pointsForAvg": 23.6,
+          "pointsAgainstAvg": 30
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    },
+    {
+      "kickoff": "2026-12-20T18:00:00.000Z",
+      "kickoffLocal": "13:00",
+      "home": "Tampa Bay Buccaneers",
+      "away": "New Orleans Saints",
+      "projection": {
+        "competition": "nfl",
+        "confidence": "high",
+        "points": {
+          "home": 27,
+          "away": 19.2,
+          "total": 46.1
+        },
+        "margin": 7.8,
+        "spread": {
+          "favourite": "Tampa Bay Buccaneers",
+          "line": -7.8,
+          "where": "H"
+        },
+        "winProbability": {
+          "home": 0.7160209724602785,
+          "away": 0.2824791244945934,
+          "tie": 0.0014999030451281236
+        },
+        "regulation": {
+          "tie": 0.024998384085468728
+        },
+        "total": {
+          "projected": 46.1,
+          "range": [
+            28,
+            64.2
+          ],
+          "overUnder": [
+            {
+              "line": 39.5,
+              "over": 0.6810255409055014
+            },
+            {
+              "line": 42.5,
+              "over": 0.6018434108915653
+            },
+            {
+              "line": 45.5,
+              "over": 0.5182152914092193
+            },
+            {
+              "line": 48.5,
+              "over": 0.43377462572636927
+            },
+            {
+              "line": 51.5,
+              "over": 0.3522626153640289
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 13.5,
+            "away": 9.6,
+            "total": 23.1
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.04917868059973146
+          },
+          {
+            "margin": 7,
+            "probability": 0.045678544526881026
+          },
+          {
+            "margin": 10,
+            "probability": 0.04152663473587326
+          },
+          {
+            "margin": 14,
+            "probability": 0.03459563954545891
+          },
+          {
+            "margin": 6,
+            "probability": 0.04679199879474322
+          },
+          {
+            "margin": 4,
+            "probability": 0.04855021771511886
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 12,
+            "rank": 20,
+            "pointsFor": 22.534863945578234,
+            "pointsAgainst": 21.8015306122449,
+            "offence": 0.9794507890749161,
+            "defence": 0.9475773367335626,
+            "pointDifferential": 0.7333333333333343
+          },
+          "away": {
+            "played": 12,
+            "rank": 26,
+            "pointsFor": 21.2015306122449,
+            "pointsAgainst": 26.6015306122449,
+            "offence": 0.9214990575451825,
+            "defence": 1.1562035702406033,
+            "pointDifferential": -5.400000000000002
+          }
+        },
+        "strengthGap": 6.1
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 38.5,
+        "totalUnder": 54.5,
+        "spread": {
+          "side": "Tampa Bay Buccaneers",
+          "where": "H",
+          "line": -0.5
+        },
+        "moneylineCovers": true
+      },
+      "form": {
+        "home": {
+          "streak": "WWLLL",
+          "played": 5,
+          "pointsFor": 118,
+          "pointsAgainst": 140,
+          "winRate": 0.4,
+          "pointsForAvg": 23.6,
+          "pointsAgainstAvg": 28
+        },
+        "away": {
+          "streak": "LLLLL",
+          "played": 5,
+          "pointsFor": 94,
+          "pointsAgainst": 145,
+          "winRate": 0,
+          "pointsForAvg": 18.8,
+          "pointsAgainstAvg": 29
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    },
+    {
+      "kickoff": "2026-12-20T18:00:00.000Z",
+      "kickoffLocal": "13:00",
+      "home": "Tennessee Titans",
+      "away": "Indianapolis Colts",
+      "projection": {
+        "competition": "nfl",
+        "confidence": "high",
+        "points": {
+          "home": 23.6,
+          "away": 24.8,
+          "total": 48.4
+        },
+        "margin": -1.2,
+        "spread": {
+          "favourite": "Indianapolis Colts",
+          "line": -1.2,
+          "where": "A"
+        },
+        "winProbability": {
+          "home": 0.46260830262820607,
+          "away": 0.535631076611337,
+          "tie": 0.0017606207604568902
+        },
+        "regulation": {
+          "tie": 0.02934367934094817
+        },
+        "total": {
+          "projected": 48.4,
+          "range": [
+            30.3,
+            66.5
+          ],
+          "overUnder": [
+            {
+              "line": 42.5,
+              "over": 0.6619995488800989
+            },
+            {
+              "line": 45.5,
+              "over": 0.5814012642337569
+            },
+            {
+              "line": 48.5,
+              "over": 0.49722045636487877
+            },
+            {
+              "line": 51.5,
+              "over": 0.41316373506842297
+            },
+            {
+              "line": 54.5,
+              "over": 0.33292120284915283
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 11.8,
+            "away": 12.4,
+            "total": 24.2
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.057275878504664646
+          },
+          {
+            "margin": 7,
+            "probability": 0.05140225498487544
+          },
+          {
+            "margin": 10,
+            "probability": 0.04477837537453916
+          },
+          {
+            "margin": 14,
+            "probability": 0.034537328697511194
+          },
+          {
+            "margin": 6,
+            "probability": 0.05324196114378993
+          },
+          {
+            "margin": 4,
+            "probability": 0.05620160025408594
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 12,
+            "rank": 30,
+            "pointsFor": 21.8015306122449,
+            "pointsAgainst": 28.268197278911565,
+            "offence": 0.9475773367335626,
+            "defence": 1.2286432346527703,
+            "pointDifferential": -6.466666666666665
+          },
+          "away": {
+            "played": 12,
+            "rank": 22,
+            "pointsFor": 20.934863945578233,
+            "pointsAgainst": 23.934863945578233,
+            "offence": 0.9099087112392358,
+            "defence": 1.0403001071811362,
+            "pointDifferential": -3
+          }
+        },
+        "strengthGap": 3.5
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 40.5,
+        "totalUnder": 56.5,
+        "spread": {
+          "side": "Indianapolis Colts",
+          "where": "A",
+          "line": 6.5
+        },
+        "moneylineCovers": false
+      },
+      "form": {
+        "home": {
+          "streak": "LWLLL",
+          "played": 5,
+          "pointsFor": 124,
+          "pointsAgainst": 179,
+          "winRate": 0.2,
+          "pointsForAvg": 24.8,
+          "pointsAgainstAvg": 35.8
+        },
+        "away": {
+          "streak": "WLLWL",
+          "played": 5,
+          "pointsFor": 107,
+          "pointsAgainst": 109,
+          "winRate": 0.4,
+          "pointsForAvg": 21.4,
+          "pointsAgainstAvg": 21.8
+        }
+      },
+      "headToHead": [
+        {
+          "ts": 1792342800,
+          "home": "Indianapolis Colts",
+          "away": "Tennessee Titans",
+          "homePoints": 20,
+          "awayPoints": 26,
+          "total": 46,
+          "winner": "Tennessee Titans"
+        }
+      ],
+      "headToHeadSummary": {
+        "played": 1,
+        "aWins": 1,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": 46
+      }
+    },
+    {
+      "kickoff": "2026-12-20T18:00:00.000Z",
+      "kickoffLocal": "13:00",
+      "home": "Washington Commanders",
+      "away": "Atlanta Falcons",
+      "projection": {
+        "competition": "nfl",
+        "confidence": "high",
+        "points": {
+          "home": 25.5,
+          "away": 19.2,
+          "total": 44.7
+        },
+        "margin": 6.4,
+        "spread": {
+          "favourite": "Washington Commanders",
+          "line": -6.4,
+          "where": "H"
+        },
+        "winProbability": {
+          "home": 0.6803206485370074,
+          "away": 0.31809695472449134,
+          "tie": 0.0015823967385013404
+        },
+        "regulation": {
+          "tie": 0.02637327897502234
+        },
+        "total": {
+          "projected": 44.7,
+          "range": [
+            26.6,
+            62.8
+          ],
+          "overUnder": [
+            {
+              "line": 39.5,
+              "over": 0.6442437800666374
+            },
+            {
+              "line": 42.5,
+              "over": 0.5625268650850292
+            },
+            {
+              "line": 45.5,
+              "over": 0.47804204154908825
+            },
+            {
+              "line": 48.5,
+              "over": 0.39453639079418046
+            },
+            {
+              "line": 51.5,
+              "over": 0.3156272395242662
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 12.8,
+            "away": 9.6,
+            "total": 22.4
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.051747826758690274
+          },
+          {
+            "margin": 7,
+            "probability": 0.04752219797234997
+          },
+          {
+            "margin": 10,
+            "probability": 0.042608096340682855
+          },
+          {
+            "margin": 14,
+            "probability": 0.03464098781545011
+          },
+          {
+            "margin": 6,
+            "probability": 0.048858337332189805
+          },
+          {
+            "margin": 4,
+            "probability": 0.050983471548702364
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 12,
+            "rank": 18,
+            "pointsFor": 22.268197278911565,
+            "pointsAgainst": 23.4015306122449,
+            "offence": 0.9678604427689693,
+            "defence": 1.0171194145692428,
+            "pointDifferential": -1.1333333333333364
+          },
+          "away": {
+            "played": 12,
+            "rank": 27,
+            "pointsFor": 19.734863945578233,
+            "pointsAgainst": 25.468197278911568,
+            "offence": 0.8577521528624756,
+            "defence": 1.1069445984403299,
+            "pointDifferential": -5.733333333333334
+          }
+        },
+        "strengthGap": 4.6
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 36.5,
+        "totalUnder": 52.5,
+        "spread": {
+          "side": "Washington Commanders",
+          "where": "H",
+          "line": 1.5
+        },
+        "moneylineCovers": false
+      },
+      "form": {
+        "home": {
+          "streak": "WLWWW",
+          "played": 5,
+          "pointsFor": 115,
+          "pointsAgainst": 104,
+          "winRate": 0.8,
+          "pointsForAvg": 23,
+          "pointsAgainstAvg": 20.8
+        },
+        "away": {
+          "streak": "LLLLL",
+          "played": 5,
+          "pointsFor": 69,
+          "pointsAgainst": 144,
+          "winRate": 0,
+          "pointsForAvg": 13.8,
+          "pointsAgainstAvg": 28.8
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    },
+    {
+      "kickoff": "2026-12-20T21:05:00.000Z",
+      "kickoffLocal": "16:05",
+      "home": "Arizona Cardinals",
+      "away": "New York Jets",
+      "projection": {
+        "competition": "nfl",
+        "confidence": "high",
+        "points": {
+          "home": 21.8,
+          "away": 25.8,
+          "total": 47.6
+        },
+        "margin": -4,
+        "spread": {
+          "favourite": "New York Jets",
+          "line": -4,
+          "where": "A"
+        },
+        "winProbability": {
+          "home": 0.38290260822429667,
+          "away": 0.6154050274185019,
+          "tie": 0.0016923643572014035
+        },
+        "regulation": {
+          "tie": 0.028206072620023392
+        },
+        "total": {
+          "projected": 47.6,
+          "range": [
+            29.5,
+            65.7
+          ],
+          "overUnder": [
+            {
+              "line": 42.5,
+              "over": 0.6410436382845388
+            },
+            {
+              "line": 45.5,
+              "over": 0.5591454904400943
+            },
+            {
+              "line": 48.5,
+              "over": 0.4746268224694258
+            },
+            {
+              "line": 51.5,
+              "over": 0.39123922257241817
+            },
+            {
+              "line": 54.5,
+              "over": 0.3125845062607502
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 10.9,
+            "away": 12.9,
+            "total": 23.8
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.05516233987734975
+          },
+          {
+            "margin": 7,
+            "probability": 0.049932130568978494
+          },
+          {
+            "margin": 10,
+            "probability": 0.04397283257106632
+          },
+          {
+            "margin": 14,
+            "probability": 0.03460780050328294
+          },
+          {
+            "margin": 6,
+            "probability": 0.05157545122999435
+          },
+          {
+            "margin": 4,
+            "probability": 0.05420941382568922
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 12,
+            "rank": 28,
+            "pointsFor": 19.33486394557823,
+            "pointsAgainst": 29.534863945578234,
+            "offence": 0.8403666334035556,
+            "defence": 1.2836973796060172,
+            "pointDifferential": -10.200000000000003
+          },
+          "away": {
+            "played": 12,
+            "rank": 24,
+            "pointsFor": 20.8015306122449,
+            "pointsAgainst": 24.868197278911566,
+            "offence": 0.9041135380862625,
+            "defence": 1.0808663192519496,
+            "pointDifferential": -4.066666666666666
+          }
+        },
+        "strengthGap": 6.1
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 39.5,
+        "totalUnder": 55.5,
+        "spread": {
+          "side": "New York Jets",
+          "where": "A",
+          "line": 3.5
+        },
+        "moneylineCovers": false
+      },
+      "form": {
+        "home": {
+          "streak": "WLLLL",
+          "played": 5,
+          "pointsFor": 72,
+          "pointsAgainst": 150,
+          "winRate": 0.2,
+          "pointsForAvg": 14.4,
+          "pointsAgainstAvg": 30
+        },
+        "away": {
+          "streak": "LWWLL",
+          "played": 5,
+          "pointsFor": 96,
+          "pointsAgainst": 126,
+          "winRate": 0.4,
+          "pointsForAvg": 19.2,
+          "pointsAgainstAvg": 25.2
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    },
+    {
+      "kickoff": "2026-12-20T21:25:00.000Z",
+      "kickoffLocal": "16:25",
+      "home": "Las Vegas Raiders",
+      "away": "Denver Broncos",
+      "projection": {
+        "competition": "nfl",
+        "confidence": "high",
+        "points": {
+          "home": 22.4,
+          "away": 28.8,
+          "total": 51.2
+        },
+        "margin": -6.4,
+        "spread": {
+          "favourite": "Denver Broncos",
+          "line": -6.4,
+          "where": "A"
+        },
+        "winProbability": {
+          "home": 0.31767709183438664,
+          "away": 0.6807413902097486,
+          "tie": 0.0015815179558647707
+        },
+        "regulation": {
+          "tie": 0.02635863259774618
+        },
+        "total": {
+          "projected": 51.2,
+          "range": [
+            33.1,
+            69.3
+          ],
+          "overUnder": [
+            {
+              "line": 45.5,
+              "over": 0.6559597811502367
+            },
+            {
+              "line": 48.5,
+              "over": 0.5749593075213535
+            },
+            {
+              "line": 51.5,
+              "over": 0.4906526763140193
+            },
+            {
+              "line": 54.5,
+              "over": 0.4067632446691658
+            },
+            {
+              "line": 57.5,
+              "over": 0.32695894379500945
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 11.2,
+            "away": 14.4,
+            "total": 25.6
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.05172049447233529
+          },
+          {
+            "margin": 7,
+            "probability": 0.04750272675730566
+          },
+          {
+            "margin": 10,
+            "probability": 0.042596843597814626
+          },
+          {
+            "margin": 14,
+            "probability": 0.03464083259580286
+          },
+          {
+            "margin": 6,
+            "probability": 0.0488364531399233
+          },
+          {
+            "margin": 4,
+            "probability": 0.05095761287994327
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 12,
+            "rank": 23,
+            "pointsFor": 23.4015306122449,
+            "pointsAgainst": 29.134863945578232,
+            "offence": 1.0171194145692428,
+            "defence": 1.266311860147097,
+            "pointDifferential": -5.733333333333331
+          },
+          "away": {
+            "played": 13,
+            "rank": 4,
+            "pointsFor": 23.438934948979593,
+            "pointsAgainst": 21.126434948979593,
+            "offence": 1.0187451491296153,
+            "defence": 0.9182351147577338,
+            "pointDifferential": 2.3125
+          }
+        },
+        "strengthGap": 8
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 43.5,
+        "totalUnder": 59.5,
+        "spread": {
+          "side": "Denver Broncos",
+          "where": "A",
+          "line": 1.5
+        },
+        "moneylineCovers": false
+      },
+      "form": {
+        "home": {
+          "streak": "LWLLL",
+          "played": 5,
+          "pointsFor": 88,
+          "pointsAgainst": 151,
+          "winRate": 0.2,
+          "pointsForAvg": 17.6,
+          "pointsAgainstAvg": 30.2
+        },
+        "away": {
+          "streak": "WWLWW",
+          "played": 5,
+          "pointsFor": 134,
+          "pointsAgainst": 104,
+          "winRate": 0.8,
+          "pointsForAvg": 26.8,
+          "pointsAgainstAvg": 20.8
+        }
+      },
+      "headToHead": [
+        {
+          "ts": 1795382700,
+          "home": "Denver Broncos",
+          "away": "Las Vegas Raiders",
+          "homePoints": 38,
+          "awayPoints": 24,
+          "total": 62,
+          "winner": "Denver Broncos"
+        }
+      ],
+      "headToHeadSummary": {
+        "played": 1,
+        "aWins": 0,
+        "bWins": 1,
+        "ties": 0,
+        "averageTotal": 62
+      }
+    },
+    {
+      "kickoff": "2026-12-20T21:25:00.000Z",
+      "kickoffLocal": "16:25",
+      "home": "Los Angeles Rams",
+      "away": "Dallas Cowboys",
+      "projection": {
+        "competition": "nfl",
+        "confidence": "high",
+        "points": {
+          "home": 30.5,
+          "away": 22.6,
+          "total": 53.1
+        },
+        "margin": 7.8,
+        "spread": {
+          "favourite": "Los Angeles Rams",
+          "line": -7.8,
+          "where": "H"
+        },
+        "winProbability": {
+          "home": 0.7181426659913458,
+          "away": 0.28036284816066515,
+          "tie": 0.0014944858479889556
+        },
+        "regulation": {
+          "tie": 0.024908097466482593
+        },
+        "total": {
+          "projected": 53.1,
+          "range": [
+            35,
+            71.2
+          ],
+          "overUnder": [
+            {
+              "line": 48.5,
+              "over": 0.6272967115679079
+            },
+            {
+              "line": 51.5,
+              "over": 0.5446895633466349
+            },
+            {
+              "line": 54.5,
+              "over": 0.4600960470423623
+            },
+            {
+              "line": 57.5,
+              "over": 0.3772777189917713
+            },
+            {
+              "line": 60.5,
+              "over": 0.2997618783878666
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 15.2,
+            "away": 11.3,
+            "total": 26.5
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.049009724546067834
+          },
+          {
+            "margin": 7,
+            "probability": 0.04555634185466234
+          },
+          {
+            "margin": 10,
+            "probability": 0.0414537994928702
+          },
+          {
+            "margin": 14,
+            "probability": 0.034590425425161886
+          },
+          {
+            "margin": 6,
+            "probability": 0.04665544122293058
+          },
+          {
+            "margin": 4,
+            "probability": 0.04839000845993813
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 12,
+            "rank": 12,
+            "pointsFor": 23.868197278911566,
+            "pointsAgainst": 19.068197278911565,
+            "offence": 1.0374025206046495,
+            "defence": 0.8287762870976089,
+            "pointDifferential": 4.800000000000001
+          },
+          "away": {
+            "played": 13,
+            "rank": 21,
+            "pointsFor": 28.376434948979593,
+            "pointsAgainst": 28.501434948979593,
+            "offence": 1.23334765495066,
+            "defence": 1.2387806297815724,
+            "pointDifferential": -0.125
+          }
+        },
+        "strengthGap": 4.9
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 45.5,
+        "totalUnder": 61.5,
+        "spread": {
+          "side": "Los Angeles Rams",
+          "where": "H",
+          "line": -0.5
+        },
+        "moneylineCovers": true
+      },
+      "form": {
+        "home": {
+          "streak": "LLWWW",
+          "played": 5,
+          "pointsFor": 102,
+          "pointsAgainst": 76,
+          "winRate": 0.6,
+          "pointsForAvg": 20.4,
+          "pointsAgainstAvg": 15.2
+        },
+        "away": {
+          "streak": "LLWLW",
+          "played": 5,
+          "pointsFor": 166,
+          "pointsAgainst": 174,
+          "winRate": 0.4,
+          "pointsForAvg": 33.2,
+          "pointsAgainstAvg": 34.8
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    },
+    {
+      "kickoff": "2026-12-21T01:20:00.000Z",
+      "kickoffLocal": "20:20",
+      "home": "Minnesota Vikings",
+      "away": "Detroit Lions",
+      "projection": {
+        "competition": "nfl",
+        "confidence": "high",
+        "points": {
+          "home": 19.2,
+          "away": 18.8,
+          "total": 38.1
+        },
+        "margin": 0.4,
+        "spread": {
+          "favourite": "Minnesota Vikings",
+          "line": -0.4,
+          "where": "H"
+        },
+        "winProbability": {
+          "home": 0.5104778958775008,
+          "away": 0.48775477727709854,
+          "tie": 0.0017673268454006896
+        },
+        "regulation": {
+          "tie": 0.029455447423344827
+        },
+        "total": {
+          "projected": 38.1,
+          "range": [
+            20,
+            56.2
+          ],
+          "overUnder": [
+            {
+              "line": 33.5,
+              "over": 0.626804635812984
+            },
+            {
+              "line": 36.5,
+              "over": 0.5441741816796279
+            },
+            {
+              "line": 39.5,
+              "over": 0.45958007563451986
+            },
+            {
+              "line": 42.5,
+              "over": 0.376783952560386
+            },
+            {
+              "line": 45.5,
+              "over": 0.2993102136946145
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 9.6,
+            "away": 9.4,
+            "total": 19
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.05748305128532011
+          },
+          {
+            "margin": 7,
+            "probability": 0.051545508136775275
+          },
+          {
+            "margin": 10,
+            "probability": 0.0448557882633267
+          },
+          {
+            "margin": 14,
+            "probability": 0.03452845932128468
+          },
+          {
+            "margin": 6,
+            "probability": 0.053404718286679365
+          },
+          {
+            "margin": 4,
+            "probability": 0.056396744021879275
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 12,
+            "rank": 6,
+            "pointsFor": 18.934863945578233,
+            "pointsAgainst": 16.53486394557823,
+            "offence": 0.8229811139446355,
+            "defence": 0.7186679971911151,
+            "pointDifferential": 2.400000000000002
+          },
+          "away": {
+            "played": 12,
+            "rank": 5,
+            "pointsFor": 27.468197278911568,
+            "pointsAgainst": 22.268197278911565,
+            "offence": 1.19387219573493,
+            "defence": 0.9678604427689693,
+            "pointDifferential": 5.200000000000003
+          }
+        },
+        "strengthGap": 2.8
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 30.5,
+        "totalUnder": 46.5,
+        "spread": {
+          "side": "Minnesota Vikings",
+          "where": "H",
+          "line": 7.5
+        },
+        "moneylineCovers": false
+      },
+      "form": {
+        "home": {
+          "streak": "WWWLW",
+          "played": 5,
+          "pointsFor": 108,
+          "pointsAgainst": 85,
+          "winRate": 0.8,
+          "pointsForAvg": 21.6,
+          "pointsAgainstAvg": 17
+        },
+        "away": {
+          "streak": "WWLWW",
+          "played": 5,
+          "pointsFor": 152,
+          "pointsAgainst": 106,
+          "winRate": 0.8,
+          "pointsForAvg": 30.4,
+          "pointsAgainstAvg": 21.2
+        }
+      },
+      "headToHead": [
+        {
+          "ts": 1793556000,
+          "home": "Detroit Lions",
+          "away": "Minnesota Vikings",
+          "homePoints": 19,
+          "awayPoints": 15,
+          "total": 34,
+          "winner": "Detroit Lions"
+        }
+      ],
+      "headToHeadSummary": {
+        "played": 1,
+        "aWins": 0,
+        "bWins": 1,
+        "ties": 0,
+        "averageTotal": 34
+      }
+    }
+  ]
+}
