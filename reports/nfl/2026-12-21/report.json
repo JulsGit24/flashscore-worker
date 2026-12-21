@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-21",
+  "sport": "american-football",
+  "competition": "NFL",
+  "competitionKey": "nfl",
+  "timezone": "America/New_York",
+  "generatedAt": "2026-12-21T19:48:04.910Z",
+  "stats": {
+    "totalGames": 6,
+    "otherDays": 3,
+    "daysCached": 98,
+    "daysFetched": 1,
+    "daysFailed": 0,
+    "teamsKnown": 32,
+    "errors": []
+  },
+  "model": {
+    "pointsPerTeamGame": 22.978365384615383,
+    "marginSd": 13.47199925371543,
+    "totalSd": 14.084951838935199,
+    "spreadsDerivedFromGames": 228
+  },
+  "notCovered": {
+    "quarterback": "feed exposes no depth chart or injury data",
+    "injuries": "no injury or news feed responded",
+    "weather": "not carried by the feed",
+    "restAndTravel": "not carried by the feed",
+    "halfData": "feed carries final scores only; the first-half split is proportional"
+  },
+  "coverProbability": 0.7,
+  "games": [
+    {
+      "kickoff": "2026-12-22T01:15:00.000Z",
+      "kickoffLocal": "20:15",
+      "home": "Kansas City Chiefs",
+      "away": "New England Patriots",
+      "projection": {
+        "competition": "nfl",
+        "confidence": "high",
+        "points": {
+          "home": 24.9,
+          "away": 17.2,
+          "total": 42.1
+        },
+        "margin": 7.7,
+        "spread": {
+          "favourite": "Kansas City Chiefs",
+          "line": -7.7,
+          "where": "H"
+        },
+        "winProbability": {
+          "home": 0.7155770761410055,
+          "away": 0.2829148466672708,
+          "tie": 0.0015080771917236567
+        },
+        "regulation": {
+          "tie": 0.025134619862060947
+        },
+        "total": {
+          "projected": 42.1,
+          "range": [
+            24,
+            60.1
+          ],
+          "overUnder": [
+            {
+              "line": 36.5,
+              "over": 0.6537830294302353
+            },
+            {
+              "line": 39.5,
+              "over": 0.5724287648138635
+            },
+            {
+              "line": 42.5,
+              "over": 0.4878611193188459
+            },
+            {
+              "line": 45.5,
+              "over": 0.403837948850998
+            },
+            {
+              "line": 48.5,
+              "over": 0.32404445715334207
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 12.4,
+            "away": 8.6,
+            "total": 21
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.04943718142225295
+          },
+          {
+            "margin": 7,
+            "probability": 0.045879187730208215
+          },
+          {
+            "margin": 10,
+            "probability": 0.041662876847118446
+          },
+          {
+            "margin": 14,
+            "probability": 0.03463586312420236
+          },
+          {
+            "margin": 6,
+            "probability": 0.04701070239554067
+          },
+          {
+            "margin": 4,
+            "probability": 0.048798098782056154
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 13,
+            "rank": 8,
+            "pointsFor": 24.183443509615383,
+            "pointsAgainst": 17.808443509615383,
+            "offence": 1.05244403180249,
+            "defence": 0.7750091536771628,
+            "pointDifferential": 6.375
+          },
+          "away": {
+            "played": 12,
+            "rank": 16,
+            "pointsFor": 23.329006410256408,
+            "pointsAgainst": 22.795673076923077,
+            "offence": 1.015259615719915,
+            "defence": 0.9920493775499529,
+            "pointDifferential": 0.5333333333333314
+          }
+        },
+        "strengthGap": 5.8
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 34.5,
+        "totalUnder": 49.5,
+        "spread": {
+          "side": "Kansas City Chiefs",
+          "where": "H",
+          "line": -0.5
+        },
+        "moneylineCovers": true
+      },
+      "form": {
+        "home": {
+          "streak": "LWLWW",
+          "played": 5,
+          "pointsFor": 116,
+          "pointsAgainst": 73,
+          "winRate": 0.6,
+          "pointsForAvg": 23.2,
+          "pointsAgainstAvg": 14.6
+        },
+        "away": {
+          "streak": "LWWLL",
+          "played": 5,
+          "pointsFor": 107,
+          "pointsAgainst": 124,
+          "winRate": 0.4,
+          "pointsForAvg": 21.4,
+          "pointsAgainstAvg": 24.8
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-21",
+  "sport": "american-football",
+  "competition": "NCAA Football",
+  "competitionKey": "ncaa",
+  "timezone": "America/New_York",
+  "generatedAt": "2026-12-21T19:48:06.788Z",
+  "stats": {
+    "totalGames": 6,
+    "otherDays": 3,
+    "daysCached": 98,
+    "daysFetched": 0,
+    "daysFailed": 0,
+    "teamsKnown": 178,
+    "errors": []
+  },
+  "model": {
+    "pointsPerTeamGame": 26.22176308539945,
+    "marginSd": 20.08978383121328,
+    "totalSd": 17.065571960940474,
+    "spreadsDerivedFromGames": 941
+  },
+  "notCovered": {
+    "quarterback": "feed exposes no depth chart or injury data",
+    "injuries": "no injury or news feed responded",
+    "weather": "not carried by the feed",
+    "restAndTravel": "not carried by the feed",
+    "halfData": "feed carries final scores only; the first-half split is proportional"
+  },
+  "coverProbability": 0.7,
+  "games": [
+    {
+      "kickoff": "2026-12-21T16:00:00.000Z",
+      "kickoffLocal": "11:00",
+      "home": "Middle Tennessee St",
+      "away": "Appalachian State",
+      "projection": {
+        "competition": "ncaa",
+        "confidence": "high",
+        "points": {
+          "home": 27.8,
+          "away": 24.5,
+          "total": 52.3
+        },
+        "margin": 3.2,
+        "spread": {
+          "favourite": "Middle Tennessee St",
+          "line": -3.2,
+          "where": "H"
+        },
+        "winProbability": {
+          "home": 0.5640015956850968,
+          "away": 0.4359984043149033,
+          "tie": 0
+        },
+        "regulation": {
+          "tie": 0.019599700413925558
+        },
+        "total": {
+          "projected": 52.3,
+          "range": [
+            30.4,
+            74.2
+          ],
+          "overUnder": [
+            {
+              "line": 45.5,
+              "over": 0.6548637888408547
+            },
+            {
+              "line": 48.5,
+              "over": 0.5881127362322709
+            },
+            {
+              "line": 51.5,
+              "over": 0.5187037924395739
+            },
+            {
+              "line": 54.5,
+              "over": 0.4487214990424695
+            },
+            {
+              "line": 57.5,
+              "over": 0.38030326857853836
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 13.9,
+            "away": 12.3,
+            "total": 26.2
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.0387762530037814
+          },
+          {
+            "margin": 7,
+            "probability": 0.0369493283687925
+          },
+          {
+            "margin": 10,
+            "probability": 0.03474437942637598
+          },
+          {
+            "margin": 14,
+            "probability": 0.030944359754111028
+          },
+          {
+            "margin": 6,
+            "probability": 0.03753340614575329
+          },
+          {
+            "margin": 4,
+            "probability": 0.038450131122702735
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 10,
+            "rank": 57,
+            "pointsFor": 27.666560712015254,
+            "pointsAgainst": 31.28194532739987,
+            "offence": 1.0550991793309383,
+            "defence": 1.1929764305138575,
+            "pointDifferential": -3.6153846153846168
+          },
+          "away": {
+            "played": 10,
+            "rank": 80,
+            "pointsFor": 21.820406865861408,
+            "pointsAgainst": 24.897329942784488,
+            "offence": 0.8321487306096225,
+            "defence": 0.9494910720418941,
+            "pointDifferential": -3.07692307692308
+          }
+        },
+        "strengthGap": 0.5
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 42.5,
+        "totalUnder": 61.5,
+        "spread": {
+          "side": "Middle Tennessee St",
+          "where": "H",
+          "line": 7.5
+        },
+        "moneylineCovers": false
+      },
+      "form": {
+        "home": {
+          "streak": "WWLWL",
+          "played": 5,
+          "pointsFor": 182,
+          "pointsAgainst": 177,
+          "winRate": 0.6,
+          "pointsForAvg": 36.4,
+          "pointsAgainstAvg": 35.4
+        },
+        "away": {
+          "streak": "LWWWL",
+          "played": 5,
+          "pointsFor": 93,
+          "pointsAgainst": 107,
+          "winRate": 0.6,
+          "pointsForAvg": 18.6,
+          "pointsAgainstAvg": 21.4
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    },
+    {
+      "kickoff": "2026-12-21T19:30:00.000Z",
+      "kickoffLocal": "14:30",
+      "home": "Texas State Bobcats",
+      "away": "Western Michigan",
+      "projection": {
+        "competition": "ncaa",
+        "confidence": "high",
+        "points": {
+          "home": 34.8,
+          "away": 26.6,
+          "total": 61.4
+        },
+        "margin": 8.2,
+        "spread": {
+          "favourite": "Texas State Bobcats",
+          "line": -8.2,
+          "where": "H"
+        },
+        "winProbability": {
+          "home": 0.6592016736883803,
+          "away": 0.34079832631161966,
+          "tie": 0
+        },
+        "regulation": {
+          "tie": 0.018252489088693924
+        },
+        "total": {
+          "projected": 61.4,
+          "range": [
+            39.5,
+            83.2
+          ],
+          "overUnder": [
+            {
+              "line": 54.5,
+              "over": 0.6564988228708288
+            },
+            {
+              "line": 57.5,
+              "over": 0.5898401933496931
+            },
+            {
+              "line": 60.5,
+              "over": 0.5204733677519526
+            },
+            {
+              "line": 63.5,
+              "over": 0.45047904782467085
+            },
+            {
+              "line": 66.5,
+              "over": 0.38199576165863713
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 17.4,
+            "away": 13.3,
+            "total": 30.7
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.036168055278514244
+          },
+          {
+            "margin": 7,
+            "probability": 0.034707026763784954
+          },
+          {
+            "margin": 10,
+            "probability": 0.03292728282777341
+          },
+          {
+            "margin": 14,
+            "probability": 0.02981522008584675
+          },
+          {
+            "margin": 6,
+            "probability": 0.03517541195269941
+          },
+          {
+            "margin": 4,
+            "probability": 0.03590810528707811
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 10,
+            "rank": 31,
+            "pointsFor": 38.666560712015254,
+            "pointsAgainst": 27.05117609663064,
+            "offence": 1.4745980499513094,
+            "defence": 1.0316307110444842,
+            "pointDifferential": 11.615384615384613
+          },
+          "away": {
+            "played": 10,
+            "rank": 37,
+            "pointsFor": 27.205022250476794,
+            "pointsAgainst": 22.589637635092178,
+            "offence": 1.0374978281160978,
+            "defence": 0.8614843159676904,
+            "pointDifferential": 4.615384615384617
+          }
+        },
+        "strengthGap": 7
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 51.5,
+        "totalUnder": 70.5,
+        "spread": {
+          "side": "Texas State Bobcats",
+          "where": "H",
+          "line": 2.5
+        },
+        "moneylineCovers": false
+      },
+      "form": {
+        "home": {
+          "streak": "LWWWW",
+          "played": 5,
+          "pointsFor": 194,
+          "pointsAgainst": 121,
+          "winRate": 0.8,
+          "pointsForAvg": 38.8,
+          "pointsAgainstAvg": 24.2
+        },
+        "away": {
+          "streak": "LLWWW",
+          "played": 5,
+          "pointsFor": 158,
+          "pointsAgainst": 124,
+          "winRate": 0.6,
+          "pointsForAvg": 31.6,
+          "pointsAgainstAvg": 24.8
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    }
+  ]
+}
