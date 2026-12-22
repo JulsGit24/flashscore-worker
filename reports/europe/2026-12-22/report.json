@@ -1,0 +1,420 @@
+{
+  "date": "2026-12-22",
+  "region": "europe",
+  "timezone": "America/New_York",
+  "generatedAt": "2026-12-22T13:49:26.459Z",
+  "stats": {
+    "totalFixtures": 216,
+    "inScope": 4,
+    "tablesLoaded": 725,
+    "daysCached": 141,
+    "daysFetched": 1,
+    "daysFailed": 0,
+    "outOfRegion": [
+      "algeria",
+      "bangladesh",
+      "cameroon",
+      "dr-congo",
+      "egypt",
+      "gabon",
+      "india",
+      "indonesia",
+      "iran",
+      "mauritania",
+      "oman",
+      "saudi-arabia",
+      "south-africa",
+      "sudan",
+      "syria",
+      "thailand",
+      "tunisia",
+      "uganda",
+      "vietnam",
+      "world"
+    ],
+    "otherDays": 130,
+    "errors": []
+  },
+  "strongPickThreshold": 0.7,
+  "minConfidenceForPicks": "low",
+  "strongPicks": [
+    {
+      "kickoff": "2026-12-22T20:45:00.000Z",
+      "kickoffLocal": "15:45",
+      "country": "portugal",
+      "league": "Liga Portugal",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Sporting CP",
+      "away": "Estoril",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWLWW",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 4,
+          "points": 12,
+          "ppg": 2.4
+        },
+        "away": {
+          "streak": "WTLLL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 11,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 3,
+      "awayRank": 18,
+      "goalsIndex": 56.9,
+      "mismatchIndex": 79.2,
+      "rankScore": 93.4,
+      "projected": {
+        "home": 2.7,
+        "away": 0.59,
+        "total": 3.3
+      },
+      "probabilities": {
+        "home": 0.8174629860232994,
+        "draw": 0.12487604203715315,
+        "away": 0.05766097193954774,
+        "btts": 0.415717455685892,
+        "over15": 0.8401617970566446,
+        "over25": 0.6385178935042936,
+        "over35": 0.4173817459418818,
+        "under15": 0.15983820294335538,
+        "under25": 0.36148210649570645
+      },
+      "pick": {
+        "side": "Sporting CP",
+        "where": "H",
+        "probability": 0.8174629860232994
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "MISMATCH",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    }
+  ],
+  "games": [
+    {
+      "kickoff": "2026-12-22T18:00:00.000Z",
+      "kickoffLocal": "13:00",
+      "country": "portugal",
+      "league": "Liga Portugal 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "FC Porto B",
+      "away": "Sporting CP B",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLTLL",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 9,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "away": {
+          "streak": "LLTWT",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 9,
+          "points": 5,
+          "ppg": 1
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 17,
+      "awayRank": 3,
+      "goalsIndex": 45.4,
+      "mismatchIndex": 58,
+      "rankScore": 69.4,
+      "projected": {
+        "home": 1.15,
+        "away": 1.91,
+        "total": 3.05
+      },
+      "probabilities": {
+        "home": 0.22682013453866917,
+        "draw": 0.2223056207753285,
+        "away": 0.5508742446860025,
+        "btts": 0.582169978679065,
+        "over15": 0.8096349157988616,
+        "over25": 0.5901149031848493,
+        "over35": 0.36620449031855734,
+        "under15": 0.1903650842011384,
+        "under25": 0.40988509681515073
+      },
+      "pick": {
+        "side": "Sporting CP B",
+        "where": "A",
+        "probability": 0.5508742446860025
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "MISMATCH",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-22T18:45:00.000Z",
+      "kickoffLocal": "13:45",
+      "country": "portugal",
+      "league": "Liga Portugal",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Braga",
+      "away": "Academico Viseu",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LWTWW",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 6,
+          "points": 10,
+          "ppg": 2
+        },
+        "away": {
+          "streak": "TLLLW",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 8,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "descending"
+      },
+      "homeRank": 7,
+      "awayRank": 8,
+      "goalsIndex": 20.9,
+      "mismatchIndex": 3.3,
+      "rankScore": 21.7,
+      "projected": {
+        "home": 1.48,
+        "away": 1.06,
+        "total": 2.54
+      },
+      "probabilities": {
+        "home": 0.4684222115798912,
+        "draw": 0.2604595406512919,
+        "away": 0.27111824776881627,
+        "btts": 0.5047728241304266,
+        "over15": 0.720812804368892,
+        "over25": 0.4664054440110306,
+        "over35": 0.2510072122413754,
+        "under15": 0.27918719563110805,
+        "under25": 0.5335945559889694
+      },
+      "pick": {
+        "side": "Braga",
+        "where": "H",
+        "probability": 0.4684222115798912
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-22T19:45:00.000Z",
+      "kickoffLocal": "14:45",
+      "country": "wales",
+      "league": "Cymru Premier",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Caernarfon",
+      "away": "Haverfordwest",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLTWL",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 8,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "away": {
+          "streak": "WWLLL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 8,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "descending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 8,
+      "awayRank": 10,
+      "goalsIndex": 43,
+      "mismatchIndex": 25,
+      "rankScore": 49.2,
+      "projected": {
+        "home": 2.18,
+        "away": 0.82,
+        "total": 3
+      },
+      "probabilities": {
+        "home": 0.6848097009128313,
+        "draw": 0.18741261244597668,
+        "away": 0.1277776866411921,
+        "btts": 0.496312729955938,
+        "over15": 0.8008480970006265,
+        "over25": 0.5768022061263317,
+        "over35": 0.35275631525203627,
+        "under15": 0.19915190299937346,
+        "under25": 0.4231977938736683
+      },
+      "pick": {
+        "side": "Caernarfon",
+        "where": "H",
+        "probability": 0.6848097009128313
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-22T20:45:00.000Z",
+      "kickoffLocal": "15:45",
+      "country": "portugal",
+      "league": "Liga Portugal",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Sporting CP",
+      "away": "Estoril",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWLWW",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 4,
+          "points": 12,
+          "ppg": 2.4
+        },
+        "away": {
+          "streak": "WTLLL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 11,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 3,
+      "awayRank": 18,
+      "goalsIndex": 56.9,
+      "mismatchIndex": 79.2,
+      "rankScore": 93.4,
+      "projected": {
+        "home": 2.7,
+        "away": 0.59,
+        "total": 3.3
+      },
+      "probabilities": {
+        "home": 0.8174629860232994,
+        "draw": 0.12487604203715315,
+        "away": 0.05766097193954774,
+        "btts": 0.415717455685892,
+        "over15": 0.8401617970566446,
+        "over25": 0.6385178935042936,
+        "over35": 0.4173817459418818,
+        "under15": 0.15983820294335538,
+        "under25": 0.36148210649570645
+      },
+      "pick": {
+        "side": "Sporting CP",
+        "where": "H",
+        "probability": 0.8174629860232994
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "MISMATCH",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    }
+  ],
+  "needsReview": [
+    {
+      "country": "azerbaijan",
+      "slug": "premier-league",
+      "name": "AZERBAIJAN: Premier League"
+    },
+    {
+      "country": "england",
+      "slug": "professional-development-league",
+      "name": "ENGLAND: Professional Development League"
+    },
+    {
+      "country": "scotland",
+      "slug": "lowland-league",
+      "name": "SCOTLAND: Lowland League"
+    }
+  ],
+  "outOfRegionCountries": [
+    "algeria",
+    "bangladesh",
+    "cameroon",
+    "dr-congo",
+    "egypt",
+    "gabon",
+    "india",
+    "indonesia",
+    "iran",
+    "mauritania",
+    "oman",
+    "saudi-arabia",
+    "south-africa",
+    "sudan",
+    "syria",
+    "thailand",
+    "tunisia",
+    "uganda",
+    "vietnam",
+    "world"
+  ]
+}
