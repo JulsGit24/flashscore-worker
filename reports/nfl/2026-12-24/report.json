@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-24",
+  "sport": "american-football",
+  "competition": "NFL",
+  "competitionKey": "nfl",
+  "timezone": "America/New_York",
+  "generatedAt": "2026-12-24T17:14:19.918Z",
+  "stats": {
+    "totalGames": 6,
+    "otherDays": 3,
+    "daysCached": 101,
+    "daysFetched": 1,
+    "daysFailed": 0,
+    "teamsKnown": 32,
+    "errors": []
+  },
+  "model": {
+    "pointsPerTeamGame": 22.983333333333334,
+    "marginSd": 13.419210263685649,
+    "totalSd": 14.028478047054454,
+    "spreadsDerivedFromGames": 230
+  },
+  "notCovered": {
+    "quarterback": "feed exposes no depth chart or injury data",
+    "injuries": "no injury or news feed responded",
+    "weather": "not carried by the feed",
+    "restAndTravel": "not carried by the feed",
+    "halfData": "feed carries final scores only; the first-half split is proportional"
+  },
+  "coverProbability": 0.7,
+  "games": [
+    {
+      "kickoff": "2026-12-25T01:15:00.000Z",
+      "kickoffLocal": "20:15",
+      "home": "Philadelphia Eagles",
+      "away": "Houston Texans",
+      "projection": {
+        "competition": "nfl",
+        "confidence": "high",
+        "points": {
+          "home": 18,
+          "away": 24.5,
+          "total": 42.5
+        },
+        "margin": -6.5,
+        "spread": {
+          "favourite": "Houston Texans",
+          "line": -6.5,
+          "where": "A"
+        },
+        "winProbability": {
+          "home": 0.313429077511339,
+          "away": 0.6849848000822306,
+          "tie": 0.0015861224064303969
+        },
+        "regulation": {
+          "tie": 0.026435373440506615
+        },
+        "total": {
+          "projected": 42.5,
+          "range": [
+            24.5,
+            60.5
+          ],
+          "overUnder": [
+            {
+              "line": 36.5,
+              "over": 0.6657899177778966
+            },
+            {
+              "line": 39.5,
+              "over": 0.5849083735798366
+            },
+            {
+              "line": 42.5,
+              "over": 0.5002457205260251
+            },
+            {
+              "line": 45.5,
+              "over": 0.41557195280542947
+            },
+            {
+              "line": 48.5,
+              "over": 0.33465856520191384
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 9,
+            "away": 12.3,
+            "total": 21.3
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.05186859480830597
+          },
+          {
+            "margin": 7,
+            "probability": 0.04762703667916518
+          },
+          {
+            "margin": 10,
+            "probability": 0.04269163702247897
+          },
+          {
+            "margin": 14,
+            "probability": 0.03468509305032258
+          },
+          {
+            "margin": 6,
+            "probability": 0.0489684224796893
+          },
+          {
+            "margin": 4,
+            "probability": 0.05110152521594724
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 13,
+            "rank": 29,
+            "pointsFor": 19.121875,
+            "pointsAgainst": 25.809375,
+            "offence": 0.8319887599709934,
+            "defence": 1.1229604786076866,
+            "pointDifferential": -6.6875
+          },
+          "away": {
+            "played": 13,
+            "rank": 19,
+            "pointsFor": 22.621875,
+            "pointsAgainst": 20.559375,
+            "offence": 0.9842730239303843,
+            "defence": 0.8945340826686003,
+            "pointDifferential": 2.0625
+          }
+        },
+        "strengthGap": 8.8
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 34.5,
+        "totalUnder": 50.5,
+        "spread": {
+          "side": "Houston Texans",
+          "where": "A",
+          "line": 1.5
+        },
+        "moneylineCovers": false
+      },
+      "form": {
+        "home": {
+          "streak": "LLLWW",
+          "played": 5,
+          "pointsFor": 113,
+          "pointsAgainst": 145,
+          "winRate": 0.4,
+          "pointsForAvg": 22.6,
+          "pointsAgainstAvg": 29
+        },
+        "away": {
+          "streak": "LLLWW",
+          "played": 5,
+          "pointsFor": 91,
+          "pointsAgainst": 77,
+          "winRate": 0.4,
+          "pointsForAvg": 18.2,
+          "pointsAgainstAvg": 15.4
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    }
+  ]
+}
