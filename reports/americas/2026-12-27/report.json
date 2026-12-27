@@ -1,0 +1,572 @@
+{
+  "date": "2026-12-27",
+  "region": "americas",
+  "timezone": "America/New_York",
+  "generatedAt": "2026-12-27T12:58:22.623Z",
+  "stats": {
+    "totalFixtures": 259,
+    "inScope": 5,
+    "tablesLoaded": 726,
+    "daysCached": 146,
+    "daysFetched": 0,
+    "daysFailed": 0,
+    "outOfRegion": [
+      "antigua-barbuda",
+      "australia",
+      "bahrain",
+      "benin",
+      "cambodia",
+      "cameroon",
+      "dr-congo",
+      "egypt",
+      "ethiopia",
+      "gabon",
+      "gambia",
+      "ghana",
+      "hong-kong",
+      "indonesia",
+      "ivory-coast",
+      "malaysia",
+      "mali",
+      "morocco",
+      "qatar",
+      "republic-of-the-congo",
+      "rwanda",
+      "saudi-arabia",
+      "senegal",
+      "sierra-leone",
+      "sri-lanka",
+      "sudan",
+      "thailand",
+      "togo",
+      "tunisia",
+      "united-arab-emirates",
+      "world",
+      "zambia"
+    ],
+    "otherDays": 110,
+    "errors": []
+  },
+  "strongPickThreshold": 0.7,
+  "minConfidenceForPicks": "low",
+  "strongPicks": [
+    {
+      "kickoff": "2026-12-27T20:00:00.000Z",
+      "kickoffLocal": "15:00",
+      "country": "jamaica",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Treasure Beach",
+      "away": "Waterhouse",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLLLL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 26,
+          "points": 0,
+          "ppg": 0
+        },
+        "away": {
+          "streak": "WWWWT",
+          "played": 5,
+          "goalsFor": 17,
+          "goalsAgainst": 1,
+          "points": 13,
+          "ppg": 2.6
+        },
+        "homeTrend": "descending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 13,
+      "awayRank": 3,
+      "goalsIndex": 87,
+      "mismatchIndex": 77.7,
+      "rankScore": 106.4,
+      "projected": {
+        "home": 0.5,
+        "away": 3.43,
+        "total": 3.93
+      },
+      "probabilities": {
+        "home": 0.025942961550533616,
+        "draw": 0.0709069582846623,
+        "away": 0.9031500801648038,
+        "btts": 0.3807149909496683,
+        "over15": 0.9030724826625778,
+        "over25": 0.7512432927513453,
+        "over35": 0.5523470539676306,
+        "under15": 0.09692751733742222,
+        "under25": 0.24875670724865473
+      },
+      "pick": {
+        "side": "Waterhouse",
+        "where": "A",
+        "probability": 0.9031500801648038
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH",
+        "ATK_VS_LEAKY",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-27T20:00:00.000Z",
+      "kickoffLocal": "15:00",
+      "country": "jamaica",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Humble Lions",
+      "away": "Portmore",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLLLL",
+          "played": 5,
+          "goalsFor": 2,
+          "goalsAgainst": 24,
+          "points": 0,
+          "ppg": 0
+        },
+        "away": {
+          "streak": "WLLTW",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 5,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 14,
+      "awayRank": 5,
+      "goalsIndex": 54.8,
+      "mismatchIndex": 75.8,
+      "rankScore": 89.5,
+      "projected": {
+        "home": 0.48,
+        "away": 2.78,
+        "total": 3.25
+      },
+      "probabilities": {
+        "home": 0.041633631363534096,
+        "draw": 0.10947628312518408,
+        "away": 0.8488900855112823,
+        "btts": 0.3575628548201532,
+        "over15": 0.8364402270222795,
+        "over25": 0.6324205271046708,
+        "over35": 0.4107191198608696,
+        "under15": 0.1635597729777205,
+        "under25": 0.3675794728953292
+      },
+      "pick": {
+        "side": "Portmore",
+        "where": "A",
+        "probability": 0.8488900855112823
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "MISMATCH",
+        "WIDE_TABLE_GAP"
+      ]
+    }
+  ],
+  "games": [
+    {
+      "kickoff": "2026-12-27T20:00:00.000Z",
+      "kickoffLocal": "15:00",
+      "country": "jamaica",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Chapelton",
+      "away": "Tivoli",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWLLL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 12,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "WWLTL",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 9,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 11,
+      "awayRank": 8,
+      "goalsIndex": 19.6,
+      "mismatchIndex": 16.4,
+      "rankScore": 23.7,
+      "projected": {
+        "home": 0.95,
+        "away": 1.57,
+        "total": 2.51
+      },
+      "probabilities": {
+        "home": 0.22850117917565296,
+        "draw": 0.25336223574035943,
+        "away": 0.5181365850839879,
+        "btts": 0.4856732899938511,
+        "over15": 0.7167819403375424,
+        "over25": 0.4613063769738387,
+        "over35": 0.24670690374832793,
+        "under15": 0.2832180596624576,
+        "under25": 0.5386936230261613
+      },
+      "pick": {
+        "side": "Tivoli",
+        "where": "A",
+        "probability": 0.5181365850839879
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-27T20:00:00.000Z",
+      "kickoffLocal": "15:00",
+      "country": "jamaica",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Humble Lions",
+      "away": "Portmore",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLLLL",
+          "played": 5,
+          "goalsFor": 2,
+          "goalsAgainst": 24,
+          "points": 0,
+          "ppg": 0
+        },
+        "away": {
+          "streak": "WLLTW",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 5,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 14,
+      "awayRank": 5,
+      "goalsIndex": 54.8,
+      "mismatchIndex": 75.8,
+      "rankScore": 89.5,
+      "projected": {
+        "home": 0.48,
+        "away": 2.78,
+        "total": 3.25
+      },
+      "probabilities": {
+        "home": 0.041633631363534096,
+        "draw": 0.10947628312518408,
+        "away": 0.8488900855112823,
+        "btts": 0.3575628548201532,
+        "over15": 0.8364402270222795,
+        "over25": 0.6324205271046708,
+        "over35": 0.4107191198608696,
+        "under15": 0.1635597729777205,
+        "under25": 0.3675794728953292
+      },
+      "pick": {
+        "side": "Portmore",
+        "where": "A",
+        "probability": 0.8488900855112823
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "MISMATCH",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-27T20:00:00.000Z",
+      "kickoffLocal": "15:00",
+      "country": "jamaica",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Mount Pleasant",
+      "away": "Dunbeholden",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWWWL",
+          "played": 5,
+          "goalsFor": 16,
+          "goalsAgainst": 3,
+          "points": 12,
+          "ppg": 2.4
+        },
+        "away": {
+          "streak": "WWTTW",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 5,
+          "points": 11,
+          "ppg": 2.2
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 4,
+      "awayRank": 10,
+      "goalsIndex": 27.5,
+      "mismatchIndex": 40.9,
+      "rankScore": 47.8,
+      "projected": {
+        "home": 1.93,
+        "away": 0.75,
+        "total": 2.68
+      },
+      "probabilities": {
+        "home": 0.6524841354707047,
+        "draw": 0.21005422202889878,
+        "away": 0.13746164250039608,
+        "btts": 0.45104794465047127,
+        "over15": 0.7476860834682433,
+        "over25": 0.5014606114441006,
+        "over35": 0.28149918976919924,
+        "under15": 0.2523139165317567,
+        "under25": 0.4985393885558994
+      },
+      "pick": {
+        "side": "Mount Pleasant",
+        "where": "H",
+        "probability": 0.6524841354707047
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-27T20:00:00.000Z",
+      "kickoffLocal": "15:00",
+      "country": "jamaica",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Treasure Beach",
+      "away": "Waterhouse",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLLLL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 26,
+          "points": 0,
+          "ppg": 0
+        },
+        "away": {
+          "streak": "WWWWT",
+          "played": 5,
+          "goalsFor": 17,
+          "goalsAgainst": 1,
+          "points": 13,
+          "ppg": 2.6
+        },
+        "homeTrend": "descending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 13,
+      "awayRank": 3,
+      "goalsIndex": 87,
+      "mismatchIndex": 77.7,
+      "rankScore": 106.4,
+      "projected": {
+        "home": 0.5,
+        "away": 3.43,
+        "total": 3.93
+      },
+      "probabilities": {
+        "home": 0.025942961550533616,
+        "draw": 0.0709069582846623,
+        "away": 0.9031500801648038,
+        "btts": 0.3807149909496683,
+        "over15": 0.9030724826625778,
+        "over25": 0.7512432927513453,
+        "over35": 0.5523470539676306,
+        "under15": 0.09692751733742222,
+        "under25": 0.24875670724865473
+      },
+      "pick": {
+        "side": "Waterhouse",
+        "where": "A",
+        "probability": 0.9031500801648038
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH",
+        "ATK_VS_LEAKY",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-28T00:00:00.000Z",
+      "kickoffLocal": "19:00",
+      "country": "jamaica",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Montego Bay",
+      "away": "Racing United",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLWWW",
+          "played": 5,
+          "goalsFor": 21,
+          "goalsAgainst": 4,
+          "points": 12,
+          "ppg": 2.4
+        },
+        "away": {
+          "streak": "LLTTL",
+          "played": 5,
+          "goalsFor": 2,
+          "goalsAgainst": 9,
+          "points": 2,
+          "ppg": 0.4
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "descending"
+      },
+      "homeRank": 2,
+      "awayRank": 9,
+      "goalsIndex": 61.1,
+      "mismatchIndex": 47.6,
+      "rankScore": 73,
+      "projected": {
+        "home": 2.43,
+        "away": 0.95,
+        "total": 3.38
+      },
+      "probabilities": {
+        "home": 0.6995801132733502,
+        "draw": 0.17149474659306677,
+        "away": 0.12892514013358297,
+        "btts": 0.5592670037093057,
+        "over15": 0.8508649853977275,
+        "over25": 0.6563697729751021,
+        "over35": 0.43723850031227735,
+        "under15": 0.14913501460227252,
+        "under25": 0.34363022702489787
+      },
+      "pick": {
+        "side": "Montego Bay",
+        "where": "H",
+        "probability": 0.6995801132733502
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    }
+  ],
+  "needsReview": [
+    {
+      "country": "trinidad-and-tobago",
+      "slug": "tt-premier-league",
+      "name": "TRINIDAD AND TOBAGO: TT Premier League"
+    }
+  ],
+  "outOfRegionCountries": [
+    "antigua-barbuda",
+    "australia",
+    "bahrain",
+    "benin",
+    "cambodia",
+    "cameroon",
+    "dr-congo",
+    "egypt",
+    "ethiopia",
+    "gabon",
+    "gambia",
+    "ghana",
+    "hong-kong",
+    "indonesia",
+    "ivory-coast",
+    "malaysia",
+    "mali",
+    "morocco",
+    "qatar",
+    "republic-of-the-congo",
+    "rwanda",
+    "saudi-arabia",
+    "senegal",
+    "sierra-leone",
+    "sri-lanka",
+    "sudan",
+    "thailand",
+    "togo",
+    "tunisia",
+    "united-arab-emirates",
+    "world",
+    "zambia"
+  ]
+}
