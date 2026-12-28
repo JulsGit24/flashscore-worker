@@ -1,0 +1,357 @@
+{
+  "date": "2026-12-28",
+  "region": "europe",
+  "timezone": "America/New_York",
+  "generatedAt": "2026-12-28T16:09:56.089Z",
+  "stats": {
+    "totalFixtures": 224,
+    "inScope": 3,
+    "tablesLoaded": 728,
+    "daysCached": 147,
+    "daysFetched": 1,
+    "daysFailed": 0,
+    "outOfRegion": [
+      "australia",
+      "egypt",
+      "ethiopia",
+      "gambia",
+      "ghana",
+      "hong-kong",
+      "india",
+      "indonesia",
+      "ivory-coast",
+      "libya",
+      "mali",
+      "nigeria",
+      "qatar",
+      "rwanda",
+      "saudi-arabia",
+      "sri-lanka",
+      "sudan",
+      "thailand",
+      "uganda",
+      "world"
+    ],
+    "otherDays": 115,
+    "errors": []
+  },
+  "strongPickThreshold": 0.7,
+  "minConfidenceForPicks": "low",
+  "strongPicks": [
+    {
+      "kickoff": "2026-12-28T20:45:00.000Z",
+      "kickoffLocal": "15:45",
+      "country": "portugal",
+      "league": "Liga Portugal",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "FC Porto",
+      "away": "Nacional",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWTWW",
+          "played": 5,
+          "goalsFor": 13,
+          "goalsAgainst": 8,
+          "points": 13,
+          "ppg": 2.6
+        },
+        "away": {
+          "streak": "TWLWW",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 6,
+          "points": 10,
+          "ppg": 2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 1,
+      "awayRank": 11,
+      "goalsIndex": 68.7,
+      "mismatchIndex": 68.2,
+      "rankScore": 85.8,
+      "projected": {
+        "home": 2.9,
+        "away": 0.64,
+        "total": 3.54
+      },
+      "probabilities": {
+        "home": 0.8313897058341435,
+        "draw": 0.11366999171958078,
+        "away": 0.05494030244627564,
+        "btts": 0.4466919540991804,
+        "over15": 0.868250482815484,
+        "over25": 0.6864187372703872,
+        "over35": 0.47185727752717277,
+        "under15": 0.131749517184516,
+        "under25": 0.31358126272961284
+      },
+      "pick": {
+        "side": "FC Porto",
+        "where": "H",
+        "probability": 0.8313897058341435
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH"
+      ]
+    }
+  ],
+  "games": [
+    {
+      "kickoff": "2026-12-28T18:00:00.000Z",
+      "kickoffLocal": "13:00",
+      "country": "portugal",
+      "league": "Liga Portugal",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Maritimo",
+      "away": "Braga",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TLLLL",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 10,
+          "points": 1,
+          "ppg": 0.2
+        },
+        "away": {
+          "streak": "WLWTW",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 8,
+          "points": 10,
+          "ppg": 2
+        },
+        "homeTrend": "descending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 17,
+      "awayRank": 5,
+      "goalsIndex": 38,
+      "mismatchIndex": 44.1,
+      "rankScore": 53.6,
+      "projected": {
+        "home": 1.11,
+        "away": 1.79,
+        "total": 2.9
+      },
+      "probabilities": {
+        "home": 0.2348136721309952,
+        "draw": 0.23225690716081293,
+        "away": 0.5329294207081919,
+        "btts": 0.5585037495566317,
+        "over15": 0.785408799373252,
+        "over25": 0.5540354663897971,
+        "over35": 0.3303745778391232,
+        "under15": 0.21459120062674797,
+        "under25": 0.44596453361020294
+      },
+      "pick": {
+        "side": "Braga",
+        "where": "A",
+        "probability": 0.5329294207081919
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-28T18:45:00.000Z",
+      "kickoffLocal": "13:45",
+      "country": "portugal",
+      "league": "Liga Portugal",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Gil Vicente",
+      "away": "Arouca",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLLWW",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 7,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "away": {
+          "streak": "TTLTL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 6,
+          "points": 3,
+          "ppg": 0.6
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 6,
+      "awayRank": 7,
+      "goalsIndex": 0,
+      "mismatchIndex": 3.1,
+      "rankScore": 3.1,
+      "projected": {
+        "home": 0.83,
+        "away": 0.79,
+        "total": 1.62
+      },
+      "probabilities": {
+        "home": 0.33611775689349827,
+        "draw": 0.3505470779548537,
+        "away": 0.31333516515164833,
+        "btts": 0.30800461688702024,
+        "over15": 0.48150540714577184,
+        "over25": 0.22182273357961974,
+        "over35": 0.08159408985389748,
+        "under15": 0.5184945928542282,
+        "under25": 0.7781772664203803
+      },
+      "pick": {
+        "side": "Draw",
+        "where": "D",
+        "probability": 0.3505470779548537
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-28T20:45:00.000Z",
+      "kickoffLocal": "15:45",
+      "country": "portugal",
+      "league": "Liga Portugal",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "FC Porto",
+      "away": "Nacional",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWTWW",
+          "played": 5,
+          "goalsFor": 13,
+          "goalsAgainst": 8,
+          "points": 13,
+          "ppg": 2.6
+        },
+        "away": {
+          "streak": "TWLWW",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 6,
+          "points": 10,
+          "ppg": 2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 1,
+      "awayRank": 11,
+      "goalsIndex": 68.7,
+      "mismatchIndex": 68.2,
+      "rankScore": 85.8,
+      "projected": {
+        "home": 2.9,
+        "away": 0.64,
+        "total": 3.54
+      },
+      "probabilities": {
+        "home": 0.8313897058341435,
+        "draw": 0.11366999171958078,
+        "away": 0.05494030244627564,
+        "btts": 0.4466919540991804,
+        "over15": 0.868250482815484,
+        "over25": 0.6864187372703872,
+        "over35": 0.47185727752717277,
+        "under15": 0.131749517184516,
+        "under25": 0.31358126272961284
+      },
+      "pick": {
+        "side": "FC Porto",
+        "where": "H",
+        "probability": 0.8313897058341435
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH"
+      ]
+    }
+  ],
+  "needsReview": [
+    {
+      "country": "england",
+      "slug": "baller-league-uk",
+      "name": "ENGLAND: Baller League - UK - Play Offs"
+    },
+    {
+      "country": "israel",
+      "slug": "liga-alef-north",
+      "name": "ISRAEL: Liga Alef North"
+    },
+    {
+      "country": "israel",
+      "slug": "liga-alef-south",
+      "name": "ISRAEL: Liga Alef South"
+    },
+    {
+      "country": "scotland",
+      "slug": "highland-league",
+      "name": "SCOTLAND: Highland League"
+    }
+  ],
+  "outOfRegionCountries": [
+    "australia",
+    "egypt",
+    "ethiopia",
+    "gambia",
+    "ghana",
+    "hong-kong",
+    "india",
+    "indonesia",
+    "ivory-coast",
+    "libya",
+    "mali",
+    "nigeria",
+    "qatar",
+    "rwanda",
+    "saudi-arabia",
+    "sri-lanka",
+    "sudan",
+    "thailand",
+    "uganda",
+    "world"
+  ]
+}
