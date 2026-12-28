@@ -1,0 +1,337 @@
+{
+  "date": "2026-12-28",
+  "sport": "american-football",
+  "competition": "NCAA Football",
+  "competitionKey": "ncaa",
+  "timezone": "America/New_York",
+  "generatedAt": "2026-12-28T20:48:17.600Z",
+  "stats": {
+    "totalGames": 6,
+    "otherDays": 3,
+    "daysCached": 105,
+    "daysFetched": 0,
+    "daysFailed": 0,
+    "teamsKnown": 178,
+    "errors": []
+  },
+  "model": {
+    "pointsPerTeamGame": 26.235849056603772,
+    "marginSd": 20.097831199126563,
+    "totalSd": 17.098108686240955,
+    "spreadsDerivedFromGames": 960
+  },
+  "notCovered": {
+    "quarterback": "feed exposes no depth chart or injury data",
+    "injuries": "no injury or news feed responded",
+    "weather": "not carried by the feed",
+    "restAndTravel": "not carried by the feed",
+    "halfData": "feed carries final scores only; the first-half split is proportional"
+  },
+  "coverProbability": 0.7,
+  "games": [
+    {
+      "kickoff": "2026-12-28T19:00:00.000Z",
+      "kickoffLocal": "14:00",
+      "home": "Virginia Tech",
+      "away": "Army",
+      "projection": {
+        "competition": "ncaa",
+        "confidence": "high",
+        "points": {
+          "home": 25.4,
+          "away": 28.4,
+          "total": 53.8
+        },
+        "margin": -3,
+        "spread": {
+          "favourite": "Army",
+          "line": -3,
+          "where": "A"
+        },
+        "winProbability": {
+          "home": 0.44135550503230464,
+          "away": 0.5586444949676954,
+          "tie": 0
+        },
+        "regulation": {
+          "tie": 0.019633002490753726
+        },
+        "total": {
+          "projected": 53.8,
+          "range": [
+            31.9,
+            75.7
+          ],
+          "overUnder": [
+            {
+              "line": 48.5,
+              "over": 0.6221099592261228
+            },
+            {
+              "line": 51.5,
+              "over": 0.5539191011431951
+            },
+            {
+              "line": 54.5,
+              "over": 0.48409082617224164
+            },
+            {
+              "line": 57.5,
+              "over": 0.4147485047642685
+            },
+            {
+              "line": 60.5,
+              "over": 0.3479708123369085
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 12.7,
+            "away": 14.2,
+            "total": 26.9
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.038840661863388415
+          },
+          {
+            "margin": 7,
+            "probability": 0.03700445574350114
+          },
+          {
+            "margin": 10,
+            "probability": 0.03478874543177768
+          },
+          {
+            "margin": 14,
+            "probability": 0.030971386576594206
+          },
+          {
+            "margin": 6,
+            "probability": 0.03759146126510665
+          },
+          {
+            "margin": 4,
+            "probability": 0.03851283235470304
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 10,
+            "rank": 95,
+            "pointsFor": 24.977503628447025,
+            "pointsAgainst": 28.82365747460087,
+            "offence": 0.9520371753381462,
+            "defence": 1.0986363510635355,
+            "pointDifferential": -3.8461538461538467
+          },
+          "away": {
+            "played": 10,
+            "rank": 55,
+            "pointsFor": 27.208272859216258,
+            "pointsAgainst": 25.131349782293178,
+            "offence": 1.0370646972588722,
+            "defence": 0.9579011423671618,
+            "pointDifferential": 2.07692307692308
+          }
+        },
+        "strengthGap": 5.9
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 44.5,
+        "totalUnder": 63.5,
+        "spread": {
+          "side": "Army",
+          "where": "A",
+          "line": 8.5
+        },
+        "moneylineCovers": false
+      },
+      "form": {
+        "home": {
+          "streak": "LLLLL",
+          "played": 5,
+          "pointsFor": 97,
+          "pointsAgainst": 173,
+          "winRate": 0,
+          "pointsForAvg": 19.4,
+          "pointsAgainstAvg": 34.6
+        },
+        "away": {
+          "streak": "WWLLL",
+          "played": 5,
+          "pointsFor": 110,
+          "pointsAgainst": 99,
+          "winRate": 0.4,
+          "pointsForAvg": 22,
+          "pointsAgainstAvg": 19.8
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    },
+    {
+      "kickoff": "2026-12-28T22:00:00.000Z",
+      "kickoffLocal": "17:00",
+      "home": "Arizona",
+      "away": "Duke",
+      "projection": {
+        "competition": "ncaa",
+        "confidence": "high",
+        "points": {
+          "home": 27.2,
+          "away": 24.5,
+          "total": 51.7
+        },
+        "margin": 2.7,
+        "spread": {
+          "favourite": "Arizona",
+          "line": -2.7,
+          "where": "H"
+        },
+        "winProbability": {
+          "home": 0.5533589757008548,
+          "away": 0.4466410242991452,
+          "tie": 0
+        },
+        "regulation": {
+          "tie": 0.019670054983143948
+        },
+        "total": {
+          "projected": 51.7,
+          "range": [
+            29.8,
+            73.6
+          ],
+          "overUnder": [
+            {
+              "line": 45.5,
+              "over": 0.6410963677572583
+            },
+            {
+              "line": 48.5,
+              "over": 0.5737513522264766
+            },
+            {
+              "line": 51.5,
+              "over": 0.5041788847980333
+            },
+            {
+              "line": 54.5,
+              "over": 0.43447869287220187
+            },
+            {
+              "line": 57.5,
+              "over": 0.3667623042504182
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 13.6,
+            "away": 12.2,
+            "total": 25.8
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.03891231258184841
+          },
+          {
+            "margin": 7,
+            "probability": 0.037065823382319396
+          },
+          {
+            "margin": 10,
+            "probability": 0.03483816792301686
+          },
+          {
+            "margin": 14,
+            "probability": 0.031001556224456883
+          },
+          {
+            "margin": 6,
+            "probability": 0.037656079159483435
+          },
+          {
+            "margin": 4,
+            "probability": 0.03858261120348222
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 10,
+            "rank": 16,
+            "pointsFor": 34.66981132075472,
+            "pointsAgainst": 23.977503628447025,
+            "offence": 1.3214670981661274,
+            "defence": 0.9139213896495451,
+            "pointDifferential": 10.692307692307693
+          },
+          "away": {
+            "played": 10,
+            "rank": 66,
+            "pointsFor": 28.439042089985488,
+            "pointsAgainst": 19.439042089985488,
+            "offence": 1.0839764334909967,
+            "defence": 0.7409343622935857,
+            "pointDifferential": 9
+          }
+        },
+        "strengthGap": 1.7
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 42.5,
+        "totalUnder": 61.5,
+        "spread": {
+          "side": "Arizona",
+          "where": "H",
+          "line": 8.5
+        },
+        "moneylineCovers": false
+      },
+      "form": {
+        "home": {
+          "streak": "WWWLW",
+          "played": 5,
+          "pointsFor": 180,
+          "pointsAgainst": 145,
+          "winRate": 0.8,
+          "pointsForAvg": 36,
+          "pointsAgainstAvg": 29
+        },
+        "away": {
+          "streak": "LLLLW",
+          "played": 5,
+          "pointsFor": 93,
+          "pointsAgainst": 110,
+          "winRate": 0.2,
+          "pointsForAvg": 18.6,
+          "pointsAgainstAvg": 22
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    }
+  ]
+}
