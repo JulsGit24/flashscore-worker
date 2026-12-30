@@ -1,0 +1,1277 @@
+{
+  "date": "2026-12-30",
+  "region": "europe",
+  "timezone": "America/New_York",
+  "generatedAt": "2026-12-30T13:59:05.814Z",
+  "stats": {
+    "totalFixtures": 166,
+    "inScope": 17,
+    "tablesLoaded": 728,
+    "daysCached": 149,
+    "daysFetched": 1,
+    "daysFailed": 0,
+    "outOfRegion": [
+      "algeria",
+      "australia",
+      "cambodia",
+      "cameroon",
+      "dr-congo",
+      "egypt",
+      "gambia",
+      "hong-kong",
+      "iraq",
+      "jordan",
+      "malaysia",
+      "mauritania",
+      "morocco",
+      "oman",
+      "republic-of-the-congo",
+      "rwanda",
+      "saudi-arabia",
+      "sudan",
+      "tanzania",
+      "thailand",
+      "uganda",
+      "united-arab-emirates",
+      "world",
+      "zambia"
+    ],
+    "otherDays": 55,
+    "errors": []
+  },
+  "strongPickThreshold": 0.7,
+  "minConfidenceForPicks": "low",
+  "strongPicks": [
+    {
+      "kickoff": "2026-12-30T19:45:00.000Z",
+      "kickoffLocal": "14:45",
+      "country": "scotland",
+      "league": "Premiership",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Rangers",
+      "away": "Dundee FC",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWWWW",
+          "played": 5,
+          "goalsFor": 15,
+          "goalsAgainst": 4,
+          "points": 15,
+          "ppg": 3
+        },
+        "away": {
+          "streak": "WLLWL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 10,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 1,
+      "awayRank": 6,
+      "goalsIndex": 62.1,
+      "mismatchIndex": 67.7,
+      "rankScore": 83.2,
+      "projected": {
+        "home": 2.68,
+        "away": 0.73,
+        "total": 3.4
+      },
+      "probabilities": {
+        "home": 0.7858740522286004,
+        "draw": 0.13709727633926094,
+        "away": 0.07702867143213867,
+        "btts": 0.48256505466958616,
+        "over15": 0.8542718929575107,
+        "over25": 0.6621470628553826,
+        "over35": 0.4437651726392973,
+        "under15": 0.14572810704248929,
+        "under25": 0.3378529371446174
+      },
+      "pick": {
+        "side": "Rangers",
+        "where": "H",
+        "probability": 0.7858740522286004
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH"
+      ]
+    }
+  ],
+  "games": [
+    {
+      "kickoff": "2026-12-30T18:00:00.000Z",
+      "kickoffLocal": "13:00",
+      "country": "portugal",
+      "league": "Liga Portugal 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Benfica B",
+      "away": "Sporting CP B",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TWTWT",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 6,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "away": {
+          "streak": "WLLTW",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 9,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 2,
+      "awayRank": 3,
+      "goalsIndex": 25,
+      "mismatchIndex": 2.5,
+      "rankScore": 25.6,
+      "projected": {
+        "home": 1.49,
+        "away": 1.13,
+        "total": 2.63
+      },
+      "probabilities": {
+        "home": 0.4547410307845986,
+        "draw": 0.25771737788049415,
+        "away": 0.28754159133490687,
+        "btts": 0.5243968633754339,
+        "over15": 0.7364534912119487,
+        "over25": 0.4865793676035647,
+        "over35": 0.2683559663189097,
+        "under15": 0.2635465087880513,
+        "under25": 0.5134206323964353
+      },
+      "pick": {
+        "side": "Benfica B",
+        "where": "H",
+        "probability": 0.4547410307845986
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-30T18:00:00.000Z",
+      "kickoffLocal": "13:00",
+      "country": "portugal",
+      "league": "Liga Portugal 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Feirense",
+      "away": "Tondela",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TTWLT",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 5,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "TLTTW",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 8,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 18,
+      "awayRank": 8,
+      "goalsIndex": 0,
+      "mismatchIndex": 40.4,
+      "rankScore": 40.4,
+      "projected": {
+        "home": 0.76,
+        "away": 1,
+        "total": 1.76
+      },
+      "probabilities": {
+        "home": 0.26909753233584954,
+        "draw": 0.32984286245792205,
+        "away": 0.4010596052062291,
+        "btts": 0.3364989934933934,
+        "over15": 0.5251561707871617,
+        "over25": 0.2586930828578708,
+        "over35": 0.10236807127268656,
+        "under15": 0.4748438292128383,
+        "under25": 0.7413069171421292
+      },
+      "pick": {
+        "side": "Tondela",
+        "where": "A",
+        "probability": 0.4010596052062291
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-30T19:30:00.000Z",
+      "kickoffLocal": "14:30",
+      "country": "england",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Coventry",
+      "away": "Brentford",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LTLLW",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 13,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "away": {
+          "streak": "TLWTT",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 6,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 16,
+      "awayRank": 7,
+      "goalsIndex": 48,
+      "mismatchIndex": 43.2,
+      "rankScore": 58.8,
+      "projected": {
+        "home": 0.95,
+        "away": 2.16,
+        "total": 3.11
+      },
+      "probabilities": {
+        "home": 0.15460566840287351,
+        "draw": 0.19527268900055272,
+        "away": 0.6501216425965736,
+        "btts": 0.5425336229937467,
+        "over15": 0.8166869989612071,
+        "over25": 0.6009909311573989,
+        "over35": 0.3773860075341171,
+        "under15": 0.1833130010387929,
+        "under25": 0.3990090688426011
+      },
+      "pick": {
+        "side": "Brentford",
+        "where": "A",
+        "probability": 0.6501216425965736
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-30T19:30:00.000Z",
+      "kickoffLocal": "14:30",
+      "country": "england",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Crystal Palace",
+      "away": "Bournemouth",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TTWTL",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 9,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "LTLLT",
+          "played": 5,
+          "goalsFor": 2,
+          "goalsAgainst": 8,
+          "points": 2,
+          "ppg": 0.4
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "descending"
+      },
+      "homeRank": 19,
+      "awayRank": 12,
+      "goalsIndex": 55.3,
+      "mismatchIndex": 26.1,
+      "rankScore": 61.9,
+      "projected": {
+        "home": 1.46,
+        "away": 1.8,
+        "total": 3.26
+      },
+      "probabilities": {
+        "home": 0.3140591225184745,
+        "draw": 0.22844814041466868,
+        "away": 0.4574927370668573,
+        "btts": 0.6408527562173391,
+        "over15": 0.8364648440663495,
+        "over25": 0.6324758507329614,
+        "over35": 0.41080781131068,
+        "under15": 0.16353515593365053,
+        "under25": 0.3675241492670386
+      },
+      "pick": {
+        "side": "Bournemouth",
+        "where": "A",
+        "probability": 0.4574927370668573
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-30T19:30:00.000Z",
+      "kickoffLocal": "14:30",
+      "country": "england",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Fulham",
+      "away": "Arsenal",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLLTT",
+          "played": 5,
+          "goalsFor": 3,
+          "goalsAgainst": 12,
+          "points": 2,
+          "ppg": 0.4
+        },
+        "away": {
+          "streak": "TWWTT",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 6,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "homeTrend": "descending",
+        "awayTrend": "descending"
+      },
+      "homeRank": 18,
+      "awayRank": 1,
+      "goalsIndex": 14.6,
+      "mismatchIndex": 72.3,
+      "rankScore": 76,
+      "projected": {
+        "home": 0.76,
+        "away": 1.65,
+        "total": 2.41
+      },
+      "probabilities": {
+        "home": 0.17039976971019027,
+        "draw": 0.24307834051588195,
+        "away": 0.5865218897739276,
+        "btts": 0.4300988182316839,
+        "over15": 0.6937294244802737,
+        "over25": 0.432900959718379,
+        "over35": 0.2233687596929901,
+        "under15": 0.30627057551972625,
+        "under25": 0.567099040281621
+      },
+      "pick": {
+        "side": "Arsenal",
+        "where": "A",
+        "probability": 0.5865218897739276
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "MISMATCH",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-30T19:30:00.000Z",
+      "kickoffLocal": "14:30",
+      "country": "england",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Manchester Utd",
+      "away": "Sunderland",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLLWL",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 8,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "WTTWL",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 6,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 17,
+      "awayRank": 15,
+      "goalsIndex": 35.5,
+      "mismatchIndex": 7.6,
+      "rankScore": 37.4,
+      "projected": {
+        "home": 1.56,
+        "away": 1.28,
+        "total": 2.85
+      },
+      "probabilities": {
+        "home": 0.4388990760532394,
+        "draw": 0.2479991953778554,
+        "away": 0.31310172856890495,
+        "btts": 0.5702521464228815,
+        "over15": 0.7756452358139406,
+        "over25": 0.5400259928427064,
+        "over35": 0.3169731094966044,
+        "under15": 0.22435476418605937,
+        "under25": 0.45997400715729364
+      },
+      "pick": {
+        "side": "Manchester Utd",
+        "where": "H",
+        "probability": 0.4388990760532394
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-30T19:30:00.000Z",
+      "kickoffLocal": "14:30",
+      "country": "england",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Newcastle",
+      "away": "Nottingham",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LWWLW",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 5,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "away": {
+          "streak": "LWTTT",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 6,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 9,
+      "awayRank": 14,
+      "goalsIndex": 21.9,
+      "mismatchIndex": 23.3,
+      "rankScore": 28.8,
+      "projected": {
+        "home": 1.62,
+        "away": 0.94,
+        "total": 2.56
+      },
+      "probabilities": {
+        "home": 0.5331518386469317,
+        "draw": 0.24819098297294626,
+        "away": 0.21865717838012197,
+        "btts": 0.48877806516697386,
+        "over15": 0.7247948049902802,
+        "over25": 0.47148233785324384,
+        "over35": 0.2553223658963061,
+        "under15": 0.27520519500971985,
+        "under25": 0.5285176621467562
+      },
+      "pick": {
+        "side": "Newcastle",
+        "where": "H",
+        "probability": 0.5331518386469317
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-30T19:45:00.000Z",
+      "kickoffLocal": "14:45",
+      "country": "scotland",
+      "league": "Premiership",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Aberdeen",
+      "away": "Motherwell",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLTLL",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 11,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "away": {
+          "streak": "TWLLT",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 6,
+          "points": 5,
+          "ppg": 1
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 10,
+      "awayRank": 7,
+      "goalsIndex": 19.4,
+      "mismatchIndex": 10.9,
+      "rankScore": 22.1,
+      "projected": {
+        "home": 1.34,
+        "away": 1.17,
+        "total": 2.51
+      },
+      "probabilities": {
+        "home": 0.4062789561530903,
+        "draw": 0.2682276334200151,
+        "away": 0.32549341042689467,
+        "btts": 0.5090555849907159,
+        "over15": 0.7147484138310555,
+        "over25": 0.4587493371896069,
+        "over35": 0.2445634430662619,
+        "under15": 0.2852515861689445,
+        "under25": 0.541250662810393
+      },
+      "pick": {
+        "side": "Aberdeen",
+        "where": "H",
+        "probability": 0.4062789561530903
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-30T19:45:00.000Z",
+      "kickoffLocal": "14:45",
+      "country": "scotland",
+      "league": "Premiership",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Dundee Utd",
+      "away": "Celtic",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWLWL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 6,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "away": {
+          "streak": "TWWWL",
+          "played": 5,
+          "goalsFor": 13,
+          "goalsAgainst": 6,
+          "points": 10,
+          "ppg": 2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 4,
+      "awayRank": 2,
+      "goalsIndex": 48.2,
+      "mismatchIndex": 30.6,
+      "rankScore": 55.8,
+      "projected": {
+        "home": 1.05,
+        "away": 2.06,
+        "total": 3.11
+      },
+      "probabilities": {
+        "home": 0.1859093287656796,
+        "draw": 0.2076305283261312,
+        "away": 0.606460142908189,
+        "btts": 0.5672083287171596,
+        "over15": 0.8166880735572452,
+        "over25": 0.6009932701817013,
+        "over35": 0.37738965734905383,
+        "under15": 0.18331192644275485,
+        "under25": 0.39900672981829866
+      },
+      "pick": {
+        "side": "Celtic",
+        "where": "A",
+        "probability": 0.606460142908189
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-30T19:45:00.000Z",
+      "kickoffLocal": "14:45",
+      "country": "scotland",
+      "league": "Premiership",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Hibernian",
+      "away": "St. Mirren",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LTLWL",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 9,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "away": {
+          "streak": "LTWLW",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 11,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 9,
+      "awayRank": 12,
+      "goalsIndex": 39.8,
+      "mismatchIndex": 16.6,
+      "rankScore": 43.9,
+      "projected": {
+        "home": 1.8,
+        "away": 1.14,
+        "total": 2.94
+      },
+      "probabilities": {
+        "home": 0.5282400697461431,
+        "draw": 0.2314545152215713,
+        "away": 0.24030541503228564,
+        "btts": 0.5677474574822297,
+        "over15": 0.7917083702884627,
+        "over25": 0.5632325415353355,
+        "over35": 0.3393262293572711,
+        "under15": 0.20829162971153725,
+        "under25": 0.43676745846466447
+      },
+      "pick": {
+        "side": "Hibernian",
+        "where": "H",
+        "probability": 0.5282400697461431
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-30T19:45:00.000Z",
+      "kickoffLocal": "14:45",
+      "country": "scotland",
+      "league": "Premiership",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Kilmarnock",
+      "away": "Falkirk",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLWWL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 8,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "LTTLT",
+          "played": 5,
+          "goalsFor": 3,
+          "goalsAgainst": 5,
+          "points": 3,
+          "ppg": 0.6
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 11,
+      "awayRank": 5,
+      "goalsIndex": 21.4,
+      "mismatchIndex": 33.4,
+      "rankScore": 38.7,
+      "projected": {
+        "home": 0.99,
+        "away": 1.56,
+        "total": 2.55
+      },
+      "probabilities": {
+        "home": 0.240170111718174,
+        "draw": 0.2540413018881632,
+        "away": 0.5057885863936624,
+        "btts": 0.49636879488661245,
+        "over15": 0.7228098602022347,
+        "over25": 0.4689466370987182,
+        "over35": 0.25316289746072906,
+        "under15": 0.2771901397977653,
+        "under25": 0.5310533629012818
+      },
+      "pick": {
+        "side": "Falkirk",
+        "where": "A",
+        "probability": 0.5057885863936624
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-30T19:45:00.000Z",
+      "kickoffLocal": "14:45",
+      "country": "scotland",
+      "league": "Premiership",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Rangers",
+      "away": "Dundee FC",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWWWW",
+          "played": 5,
+          "goalsFor": 15,
+          "goalsAgainst": 4,
+          "points": 15,
+          "ppg": 3
+        },
+        "away": {
+          "streak": "WLLWL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 10,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 1,
+      "awayRank": 6,
+      "goalsIndex": 62.1,
+      "mismatchIndex": 67.7,
+      "rankScore": 83.2,
+      "projected": {
+        "home": 2.68,
+        "away": 0.73,
+        "total": 3.4
+      },
+      "probabilities": {
+        "home": 0.7858740522286004,
+        "draw": 0.13709727633926094,
+        "away": 0.07702867143213867,
+        "btts": 0.48256505466958616,
+        "over15": 0.8542718929575107,
+        "over25": 0.6621470628553826,
+        "over35": 0.4437651726392973,
+        "under15": 0.14572810704248929,
+        "under25": 0.3378529371446174
+      },
+      "pick": {
+        "side": "Rangers",
+        "where": "H",
+        "probability": 0.7858740522286004
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH"
+      ]
+    },
+    {
+      "kickoff": "2026-12-30T19:45:00.000Z",
+      "kickoffLocal": "14:45",
+      "country": "scotland",
+      "league": "Premiership",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "St Johnstone",
+      "away": "Hearts",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LTLLW",
+          "played": 5,
+          "goalsFor": 13,
+          "goalsAgainst": 16,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "away": {
+          "streak": "WLWWW",
+          "played": 5,
+          "goalsFor": 14,
+          "goalsAgainst": 5,
+          "points": 12,
+          "ppg": 2.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 8,
+      "awayRank": 3,
+      "goalsIndex": 100,
+      "mismatchIndex": 50.3,
+      "rankScore": 112.6,
+      "projected": {
+        "home": 1.57,
+        "away": 2.77,
+        "total": 4.34
+      },
+      "probabilities": {
+        "home": 0.20114872052978122,
+        "draw": 0.1708718739161442,
+        "away": 0.6279794055540742,
+        "btts": 0.7423217590000697,
+        "over15": 0.9303744775542796,
+        "over25": 0.8075806113952333,
+        "over35": 0.629938818351813,
+        "under15": 0.0696255224457204,
+        "under25": 0.1924193886047667
+      },
+      "pick": {
+        "side": "Hearts",
+        "where": "A",
+        "probability": 0.6279794055540742
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2026-12-30T20:15:00.000Z",
+      "kickoffLocal": "15:15",
+      "country": "england",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Aston Villa",
+      "away": "Liverpool",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWWTW",
+          "played": 5,
+          "goalsFor": 15,
+          "goalsAgainst": 4,
+          "points": 13,
+          "ppg": 2.6
+        },
+        "away": {
+          "streak": "TWTLW",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 6,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 6,
+      "awayRank": 5,
+      "goalsIndex": 29.3,
+      "mismatchIndex": 4.4,
+      "rankScore": 30.4,
+      "projected": {
+        "home": 1.48,
+        "away": 1.24,
+        "total": 2.72
+      },
+      "probabilities": {
+        "home": 0.42752375479033966,
+        "draw": 0.2549417658204955,
+        "away": 0.3175344793891649,
+        "btts": 0.5488527504528824,
+        "over15": 0.7549457736549439,
+        "over25": 0.5112617429840746,
+        "over35": 0.2903215551758204,
+        "under15": 0.24505422634505614,
+        "under25": 0.48873825701592544
+      },
+      "pick": {
+        "side": "Aston Villa",
+        "where": "H",
+        "probability": 0.42752375479033966
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-30T20:15:00.000Z",
+      "kickoffLocal": "15:15",
+      "country": "england",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Ipswich",
+      "away": "Chelsea",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TLLLL",
+          "played": 5,
+          "goalsFor": 1,
+          "goalsAgainst": 11,
+          "points": 1,
+          "ppg": 0.2
+        },
+        "away": {
+          "streak": "WLTWW",
+          "played": 5,
+          "goalsFor": 11,
+          "goalsAgainst": 7,
+          "points": 10,
+          "ppg": 2
+        },
+        "homeTrend": "descending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 20,
+      "awayRank": 8,
+      "goalsIndex": 80.7,
+      "mismatchIndex": 46.7,
+      "rankScore": 92.3,
+      "projected": {
+        "home": 1.5,
+        "away": 2.29,
+        "total": 3.79
+      },
+      "probabilities": {
+        "home": 0.24769091839051796,
+        "draw": 0.1985977388114048,
+        "away": 0.5537113427980775,
+        "btts": 0.698196637901162,
+        "over15": 0.8917639376568595,
+        "over25": 0.7294765030949484,
+        "over35": 0.5244533774317344,
+        "under15": 0.10823606234314054,
+        "under25": 0.2705234969050516
+      },
+      "pick": {
+        "side": "Chelsea",
+        "where": "A",
+        "probability": 0.5537113427980775
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "ATK_VS_LEAKY",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-30T20:15:00.000Z",
+      "kickoffLocal": "15:15",
+      "country": "portugal",
+      "league": "Liga Portugal",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Estoril",
+      "away": "Alverca",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LWTLL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 11,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "away": {
+          "streak": "LLWWT",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 7,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 18,
+      "awayRank": 9,
+      "goalsIndex": 17.2,
+      "mismatchIndex": 34.8,
+      "rankScore": 39.1,
+      "projected": {
+        "home": 0.89,
+        "away": 1.57,
+        "total": 2.46
+      },
+      "probabilities": {
+        "home": 0.21329114927989892,
+        "draw": 0.2535879584454252,
+        "away": 0.5331208922746753,
+        "btts": 0.4667339099983208,
+        "over15": 0.7043948159383138,
+        "over25": 0.4458855194256399,
+        "over35": 0.2339078962852478,
+        "under15": 0.29560518406168623,
+        "under25": 0.5541144805743601
+      },
+      "pick": {
+        "side": "Alverca",
+        "where": "A",
+        "probability": 0.5331208922746753
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-30T20:15:00.000Z",
+      "kickoffLocal": "15:15",
+      "country": "portugal",
+      "league": "Liga Portugal 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Lusitania FC",
+      "away": "Leiria",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LWTWW",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 5,
+          "points": 10,
+          "ppg": 2
+        },
+        "away": {
+          "streak": "TLTLW",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 8,
+          "points": 5,
+          "ppg": 1
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 1,
+      "awayRank": 9,
+      "goalsIndex": 33.3,
+      "mismatchIndex": 40.2,
+      "rankScore": 48.5,
+      "projected": {
+        "home": 1.84,
+        "away": 0.96,
+        "total": 2.8
+      },
+      "probabilities": {
+        "home": 0.5803578620304038,
+        "draw": 0.22607415566934103,
+        "away": 0.1935679823002548,
+        "btts": 0.5190993723485332,
+        "over15": 0.7689208738441166,
+        "over25": 0.5305445121254159,
+        "over35": 0.3080599078546277,
+        "under15": 0.23107912615588344,
+        "under25": 0.46945548787458413
+      },
+      "pick": {
+        "side": "Lusitania FC",
+        "where": "H",
+        "probability": 0.5803578620304038
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    }
+  ],
+  "needsReview": [
+    {
+      "country": "israel",
+      "slug": "ligat-ha-al",
+      "name": "ISRAEL: Ligat ha'Al"
+    },
+    {
+      "country": "northern-ireland",
+      "slug": "nifl-premiership",
+      "name": "NORTHERN IRELAND: NIFL Premiership"
+    },
+    {
+      "country": "scotland",
+      "slug": "lowland-league",
+      "name": "SCOTLAND: Lowland League"
+    }
+  ],
+  "outOfRegionCountries": [
+    "algeria",
+    "australia",
+    "cambodia",
+    "cameroon",
+    "dr-congo",
+    "egypt",
+    "gambia",
+    "hong-kong",
+    "iraq",
+    "jordan",
+    "malaysia",
+    "mauritania",
+    "morocco",
+    "oman",
+    "republic-of-the-congo",
+    "rwanda",
+    "saudi-arabia",
+    "sudan",
+    "tanzania",
+    "thailand",
+    "uganda",
+    "united-arab-emirates",
+    "world",
+    "zambia"
+  ]
+}
