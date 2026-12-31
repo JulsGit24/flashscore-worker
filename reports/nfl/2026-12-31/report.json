@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-31",
+  "sport": "american-football",
+  "competition": "NFL",
+  "competitionKey": "nfl",
+  "timezone": "America/New_York",
+  "generatedAt": "2026-12-31T17:51:58.105Z",
+  "stats": {
+    "totalGames": 8,
+    "otherDays": 3,
+    "daysCached": 108,
+    "daysFetched": 1,
+    "daysFailed": 0,
+    "teamsKnown": 32,
+    "errors": []
+  },
+  "model": {
+    "pointsPerTeamGame": 22.699115044247787,
+    "marginSd": 13.412835814721147,
+    "totalSd": 14.041704694057461,
+    "spreadsDerivedFromGames": 246
+  },
+  "notCovered": {
+    "quarterback": "feed exposes no depth chart or injury data",
+    "injuries": "no injury or news feed responded",
+    "weather": "not carried by the feed",
+    "restAndTravel": "not carried by the feed",
+    "halfData": "feed carries final scores only; the first-half split is proportional"
+  },
+  "coverProbability": 0.7,
+  "games": [
+    {
+      "kickoff": "2027-01-01T01:15:00.000Z",
+      "kickoffLocal": "20:15",
+      "home": "Cincinnati Bengals",
+      "away": "Baltimore Ravens",
+      "projection": {
+        "competition": "nfl",
+        "confidence": "high",
+        "points": {
+          "home": 30.7,
+          "away": 20,
+          "total": 50.6
+        },
+        "margin": 10.7,
+        "spread": {
+          "favourite": "Cincinnati Bengals",
+          "line": -10.7,
+          "where": "H"
+        },
+        "winProbability": {
+          "home": 0.7869202759121798,
+          "away": 0.21178246549755303,
+          "tie": 0.0012972585902671096
+        },
+        "regulation": {
+          "tie": 0.021620976504451828
+        },
+        "total": {
+          "projected": 50.6,
+          "range": [
+            32.6,
+            68.6
+          ],
+          "overUnder": [
+            {
+              "line": 45.5,
+              "over": 0.6428388493956464
+            },
+            {
+              "line": 48.5,
+              "over": 0.5605675260630536
+            },
+            {
+              "line": 51.5,
+              "over": 0.4755835461684126
+            },
+            {
+              "line": 54.5,
+              "over": 0.39170031170500663
+            },
+            {
+              "line": 57.5,
+              "over": 0.3125838450466889
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 15.3,
+            "away": 10,
+            "total": 25.3
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.042848164804506705
+          },
+          {
+            "margin": 7,
+            "probability": 0.041060945911379654
+          },
+          {
+            "margin": 10,
+            "probability": 0.03872668379778488
+          },
+          {
+            "margin": 14,
+            "probability": 0.03430845855621695
+          },
+          {
+            "margin": 6,
+            "probability": 0.04164749194337136
+          },
+          {
+            "margin": 4,
+            "probability": 0.0425394888128367
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 14,
+            "rank": 9,
+            "pointsFor": 26.652785007808433,
+            "pointsAgainst": 22.35866736074961,
+            "offence": 1.1741772732484808,
+            "defence": 0.9850017199862402,
+            "pointDifferential": 4.2941176470588225
+          },
+          "away": {
+            "played": 14,
+            "rank": 25,
+            "pointsFor": 21.182196772514317,
+            "pointsAgainst": 25.35866736074961,
+            "offence": 0.9331728012842565,
+            "defence": 1.1171654626762986,
+            "pointDifferential": -4.1764705882352935
+          }
+        },
+        "strengthGap": 8.5
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 42.5,
+        "totalUnder": 58.5,
+        "spread": {
+          "side": "Cincinnati Bengals",
+          "where": "H",
+          "line": -3.5
+        },
+        "moneylineCovers": true
+      },
+      "form": {
+        "home": {
+          "streak": "WLWLW",
+          "played": 5,
+          "pointsFor": 120,
+          "pointsAgainst": 124,
+          "winRate": 0.6,
+          "pointsForAvg": 24,
+          "pointsAgainstAvg": 24.8
+        },
+        "away": {
+          "streak": "WTLLL",
+          "played": 5,
+          "pointsFor": 124,
+          "pointsAgainst": 127,
+          "winRate": 0.3,
+          "pointsForAvg": 24.8,
+          "pointsAgainstAvg": 25.4
+        }
+      },
+      "headToHead": [
+        {
+          "ts": 1792947600,
+          "home": "Baltimore Ravens",
+          "away": "Cincinnati Bengals",
+          "homePoints": 13,
+          "awayPoints": 35,
+          "total": 48,
+          "winner": "Cincinnati Bengals"
+        }
+      ],
+      "headToHeadSummary": {
+        "played": 1,
+        "aWins": 1,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": 48
+      }
+    }
+  ]
+}
