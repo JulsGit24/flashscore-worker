@@ -1,0 +1,535 @@
+{
+  "date": "2026-12-31",
+  "region": "europe",
+  "timezone": "America/New_York",
+  "generatedAt": "2026-12-31T14:14:26.078Z",
+  "stats": {
+    "totalFixtures": 154,
+    "inScope": 6,
+    "tablesLoaded": 728,
+    "daysCached": 150,
+    "daysFetched": 1,
+    "daysFailed": 0,
+    "outOfRegion": [
+      "australia",
+      "dr-congo",
+      "egypt",
+      "iraq",
+      "jordan",
+      "libya",
+      "mauritania",
+      "oman",
+      "rwanda",
+      "saudi-arabia",
+      "sudan",
+      "syria",
+      "tanzania",
+      "world"
+    ],
+    "otherDays": 98,
+    "errors": []
+  },
+  "strongPickThreshold": 0.7,
+  "minConfidenceForPicks": "low",
+  "strongPicks": [
+    {
+      "kickoff": "2026-12-31T12:30:00.000Z",
+      "kickoffLocal": "07:30",
+      "country": "wales",
+      "league": "Cymru Premier",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "TNS",
+      "away": "Holywell",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWWWW",
+          "played": 5,
+          "goalsFor": 18,
+          "goalsAgainst": 3,
+          "points": 15,
+          "ppg": 3
+        },
+        "away": {
+          "streak": "LLTLL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 13,
+          "points": 1,
+          "ppg": 0.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 1,
+      "awayRank": 16,
+      "goalsIndex": 100,
+      "mismatchIndex": 94.2,
+      "rankScore": 123.5,
+      "projected": {
+        "home": 6.1,
+        "away": 0.38,
+        "total": 6.48
+      },
+      "probabilities": {
+        "home": 0.989935462287656,
+        "draw": 0.008146659145156065,
+        "away": 0.0019178785671877855,
+        "btts": 0.31539465035959424,
+        "over15": 0.9879626651486001,
+        "over25": 0.9541757329731836,
+        "over35": 0.8811959594742841,
+        "under15": 0.012037334851399906,
+        "under25": 0.04582426702681641
+      },
+      "pick": {
+        "side": "TNS",
+        "where": "H",
+        "probability": 0.989935462287656
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH",
+        "ATK_VS_LEAKY",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    }
+  ],
+  "games": [
+    {
+      "kickoff": "2026-12-31T12:30:00.000Z",
+      "kickoffLocal": "07:30",
+      "country": "wales",
+      "league": "Cymru Premier",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Airbus",
+      "away": "Connahs Q.",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTLLW",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 10,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "away": {
+          "streak": "LWWWL",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 7,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 8,
+      "awayRank": 3,
+      "goalsIndex": 43,
+      "mismatchIndex": 26.7,
+      "rankScore": 49.6,
+      "projected": {
+        "home": 1.14,
+        "away": 1.86,
+        "total": 3
+      },
+      "probabilities": {
+        "home": 0.23161701454440384,
+        "draw": 0.22640762257400343,
+        "away": 0.541975362881592,
+        "btts": 0.5742949567052178,
+        "over15": 0.800850873888873,
+        "over25": 0.5768081070138551,
+        "over35": 0.35276534013883637,
+        "under15": 0.199149126111127,
+        "under25": 0.4231918929861449
+      },
+      "pick": {
+        "side": "Connahs Q.",
+        "where": "A",
+        "probability": 0.541975362881592
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-31T12:30:00.000Z",
+      "kickoffLocal": "07:30",
+      "country": "wales",
+      "league": "Cymru Premier",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Cardiff Metropolitan",
+      "away": "Barry",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLWWW",
+          "played": 5,
+          "goalsFor": 13,
+          "goalsAgainst": 5,
+          "points": 12,
+          "ppg": 2.4
+        },
+        "away": {
+          "streak": "LWTTT",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 6,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "descending"
+      },
+      "homeRank": 5,
+      "awayRank": 6,
+      "goalsIndex": 65.3,
+      "mismatchIndex": 6.8,
+      "rankScore": 67,
+      "projected": {
+        "home": 2.01,
+        "away": 1.46,
+        "total": 3.47
+      },
+      "probabilities": {
+        "home": 0.5041474814888811,
+        "draw": 0.21579116845993795,
+        "away": 0.28006135005118116,
+        "btts": 0.6648911010187832,
+        "over15": 0.8609056040096845,
+        "over25": 0.6735653676920342,
+        "over35": 0.4568751610179527,
+        "under15": 0.13909439599031548,
+        "under25": 0.32643463230796577
+      },
+      "pick": {
+        "side": "Cardiff Metropolitan",
+        "where": "H",
+        "probability": 0.5041474814888811
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2026-12-31T12:30:00.000Z",
+      "kickoffLocal": "07:30",
+      "country": "wales",
+      "league": "Cymru Premier",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "TNS",
+      "away": "Holywell",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWWWW",
+          "played": 5,
+          "goalsFor": 18,
+          "goalsAgainst": 3,
+          "points": 15,
+          "ppg": 3
+        },
+        "away": {
+          "streak": "LLTLL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 13,
+          "points": 1,
+          "ppg": 0.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 1,
+      "awayRank": 16,
+      "goalsIndex": 100,
+      "mismatchIndex": 94.2,
+      "rankScore": 123.5,
+      "projected": {
+        "home": 6.1,
+        "away": 0.38,
+        "total": 6.48
+      },
+      "probabilities": {
+        "home": 0.989935462287656,
+        "draw": 0.008146659145156065,
+        "away": 0.0019178785671877855,
+        "btts": 0.31539465035959424,
+        "over15": 0.9879626651486001,
+        "over25": 0.9541757329731836,
+        "over35": 0.8811959594742841,
+        "under15": 0.012037334851399906,
+        "under25": 0.04582426702681641
+      },
+      "pick": {
+        "side": "TNS",
+        "where": "H",
+        "probability": 0.989935462287656
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH",
+        "ATK_VS_LEAKY",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2026-12-31T14:30:00.000Z",
+      "kickoffLocal": "09:30",
+      "country": "wales",
+      "league": "Cymru Premier",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Ammanford",
+      "away": "Trefelin",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLLLL",
+          "played": 5,
+          "goalsFor": 2,
+          "goalsAgainst": 14,
+          "points": 0,
+          "ppg": 0
+        },
+        "away": {
+          "streak": "LLLLL",
+          "played": 5,
+          "goalsFor": 3,
+          "goalsAgainst": 11,
+          "points": 0,
+          "ppg": 0
+        },
+        "homeTrend": "descending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 14,
+      "awayRank": 15,
+      "goalsIndex": 13,
+      "mismatchIndex": 5.8,
+      "rankScore": 14.5,
+      "projected": {
+        "home": 1.28,
+        "away": 1.09,
+        "total": 2.37
+      },
+      "probabilities": {
+        "home": 0.4077092482040547,
+        "draw": 0.27709999106823974,
+        "away": 0.3151907607277062,
+        "btts": 0.4792269045968848,
+        "over15": 0.6849699078377142,
+        "over25": 0.4224339249495327,
+        "over35": 0.21503049846786915,
+        "under15": 0.31503009216228584,
+        "under25": 0.5775660750504673
+      },
+      "pick": {
+        "side": "Ammanford",
+        "where": "H",
+        "probability": 0.4077092482040547
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-31T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "northern-ireland",
+      "league": "NIFL Championship",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Ards",
+      "away": "Ballinamallard",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTTLL",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 11,
+          "points": 5,
+          "ppg": 1
+        },
+        "away": {
+          "streak": "LLWLL",
+          "played": 5,
+          "goalsFor": 3,
+          "goalsAgainst": 10,
+          "points": 3,
+          "ppg": 0.6
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 11,
+      "awayRank": 12,
+      "goalsIndex": 7.2,
+      "mismatchIndex": 2.7,
+      "rankScore": 7.9,
+      "projected": {
+        "home": 1.27,
+        "away": 0.98,
+        "total": 2.25
+      },
+      "probabilities": {
+        "home": 0.4302728694593293,
+        "draw": 0.28350193981177146,
+        "away": 0.28622519072889974,
+        "btts": 0.44925648260574685,
+        "over15": 0.6574524800438706,
+        "over25": 0.3906606616165011,
+        "over35": 0.19056679779597344,
+        "under15": 0.3425475199561294,
+        "under25": 0.6093393383834989
+      },
+      "pick": {
+        "side": "Ards",
+        "where": "H",
+        "probability": 0.4302728694593293
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2026-12-31T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "northern-ireland",
+      "league": "NIFL Championship",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Strabane Athletic",
+      "away": "Warrenpoint",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LWLTW",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 14,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "away": {
+          "streak": "LWLWT",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 7,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 15,
+      "awayRank": 8,
+      "goalsIndex": 33.6,
+      "mismatchIndex": 31.7,
+      "rankScore": 41.6,
+      "projected": {
+        "home": 1.12,
+        "away": 1.68,
+        "total": 2.81
+      },
+      "probabilities": {
+        "home": 0.2537487649469385,
+        "draw": 0.2417349191904766,
+        "away": 0.5045163158625848,
+        "btts": 0.5481560789263503,
+        "over15": 0.7689213780363036,
+        "over25": 0.5305455364316487,
+        "over35": 0.3080614176006369,
+        "under15": 0.23107862196369644,
+        "under25": 0.4694544635683513
+      },
+      "pick": {
+        "side": "Warrenpoint",
+        "where": "A",
+        "probability": 0.5045163158625848
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    }
+  ],
+  "needsReview": [
+    {
+      "country": "israel",
+      "slug": "liga-alef-north",
+      "name": "ISRAEL: Liga Alef North"
+    },
+    {
+      "country": "israel",
+      "slug": "liga-alef-south",
+      "name": "ISRAEL: Liga Alef South"
+    }
+  ],
+  "outOfRegionCountries": [
+    "australia",
+    "dr-congo",
+    "egypt",
+    "iraq",
+    "jordan",
+    "libya",
+    "mauritania",
+    "oman",
+    "rwanda",
+    "saudi-arabia",
+    "sudan",
+    "syria",
+    "tanzania",
+    "world"
+  ]
+}
