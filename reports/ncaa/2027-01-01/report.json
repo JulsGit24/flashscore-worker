@@ -1,0 +1,489 @@
+{
+  "date": "2027-01-01",
+  "sport": "american-football",
+  "competition": "NCAA Football",
+  "competitionKey": "ncaa",
+  "timezone": "America/New_York",
+  "generatedAt": "2027-01-01T18:09:38.917Z",
+  "stats": {
+    "totalGames": 9,
+    "otherDays": 6,
+    "daysCached": 109,
+    "daysFetched": 0,
+    "daysFailed": 0,
+    "teamsKnown": 178,
+    "errors": []
+  },
+  "model": {
+    "pointsPerTeamGame": 26.240716180371354,
+    "marginSd": 20.068367407650175,
+    "totalSd": 17.040557790104067,
+    "spreadsDerivedFromGames": 973
+  },
+  "notCovered": {
+    "quarterback": "feed exposes no depth chart or injury data",
+    "injuries": "no injury or news feed responded",
+    "weather": "not carried by the feed",
+    "restAndTravel": "not carried by the feed",
+    "halfData": "feed carries final scores only; the first-half split is proportional"
+  },
+  "coverProbability": 0.7,
+  "games": [
+    {
+      "kickoff": "2027-01-01T17:00:00.000Z",
+      "kickoffLocal": "12:00",
+      "home": "Notre Dame",
+      "away": "Iowa",
+      "projection": {
+        "competition": "ncaa",
+        "confidence": "high",
+        "points": {
+          "home": 23.6,
+          "away": 16.8,
+          "total": 40.4
+        },
+        "margin": 6.8,
+        "spread": {
+          "favourite": "Notre Dame",
+          "line": -6.8,
+          "where": "H"
+        },
+        "winProbability": {
+          "home": 0.6318672798165733,
+          "away": 0.36813272018342674,
+          "tie": 0
+        },
+        "regulation": {
+          "tie": 0.018780651659160652
+        },
+        "total": {
+          "projected": 40.4,
+          "range": [
+            18.5,
+            62.2
+          ],
+          "overUnder": [
+            {
+              "line": 33.5,
+              "over": 0.6565363757052782
+            },
+            {
+              "line": 36.5,
+              "over": 0.5897795590790724
+            },
+            {
+              "line": 39.5,
+              "over": 0.5203084189532319
+            },
+            {
+              "line": 42.5,
+              "over": 0.45021301653033796
+            },
+            {
+              "line": 45.5,
+              "over": 0.38164110671493723
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 11.8,
+            "away": 8.4,
+            "total": 20.2
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.03719110772298534
+          },
+          {
+            "margin": 7,
+            "probability": 0.03558919752821721
+          },
+          {
+            "margin": 10,
+            "probability": 0.03364513865419849
+          },
+          {
+            "margin": 14,
+            "probability": 0.030266721517951622
+          },
+          {
+            "margin": 6,
+            "probability": 0.03610217931815929
+          },
+          {
+            "margin": 4,
+            "probability": 0.03690569026562229
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 10,
+            "rank": 5,
+            "pointsFor": 35.13247296470108,
+            "pointsAgainst": 17.209396041624156,
+            "offence": 1.3388534338472422,
+            "defence": 0.6558279859182033,
+            "pointDifferential": 17.923076923076923
+          },
+          "away": {
+            "played": 11,
+            "rank": 10,
+            "pointsFor": 27.90872489579386,
+            "pointsAgainst": 16.480153467222433,
+            "offence": 1.0635656703863217,
+            "defence": 0.6280374877706256,
+            "pointDifferential": 11.428571428571427
+          }
+        },
+        "strengthGap": 6.5
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 30.5,
+        "totalUnder": 49.5,
+        "spread": {
+          "side": "Notre Dame",
+          "where": "H",
+          "line": 4.5
+        },
+        "moneylineCovers": false
+      },
+      "form": {
+        "home": {
+          "streak": "WWWWW",
+          "played": 5,
+          "pointsFor": 172,
+          "pointsAgainst": 54,
+          "winRate": 1,
+          "pointsForAvg": 34.4,
+          "pointsAgainstAvg": 10.8
+        },
+        "away": {
+          "streak": "WWWWW",
+          "played": 5,
+          "pointsFor": 146,
+          "pointsAgainst": 62,
+          "winRate": 1,
+          "pointsForAvg": 29.2,
+          "pointsAgainstAvg": 12.4
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    },
+    {
+      "kickoff": "2027-01-01T21:00:00.000Z",
+      "kickoffLocal": "16:00",
+      "home": "Georgia",
+      "away": "Brigham Young",
+      "projection": {
+        "competition": "ncaa",
+        "confidence": "high",
+        "points": {
+          "home": 30.3,
+          "away": 16,
+          "total": 46.3
+        },
+        "margin": 14.3,
+        "spread": {
+          "favourite": "Georgia",
+          "line": -14.3,
+          "where": "H"
+        },
+        "winProbability": {
+          "home": 0.7623557960528582,
+          "away": 0.2376442039471418,
+          "tie": 0
+        },
+        "regulation": {
+          "tie": 0.015404133715350987
+        },
+        "total": {
+          "projected": 46.3,
+          "range": [
+            24.5,
+            68.2
+          ],
+          "overUnder": [
+            {
+              "line": 39.5,
+              "over": 0.6557028262820628
+            },
+            {
+              "line": 42.5,
+              "over": 0.5888986561701146
+            },
+            {
+              "line": 45.5,
+              "over": 0.5194058787601847
+            },
+            {
+              "line": 48.5,
+              "over": 0.4493165331826171
+            },
+            {
+              "line": 51.5,
+              "over": 0.3807778109632072
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 15.2,
+            "away": 8,
+            "total": 23.2
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.030639715521928124
+          },
+          {
+            "margin": 7,
+            "probability": 0.02989398262157239
+          },
+          {
+            "margin": 10,
+            "probability": 0.028952383848360463
+          },
+          {
+            "margin": 14,
+            "probability": 0.02721400627539733
+          },
+          {
+            "margin": 6,
+            "probability": 0.03013570566406698
+          },
+          {
+            "margin": 4,
+            "probability": 0.03050880315972443
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 11,
+            "rank": 4,
+            "pointsFor": 35.33729632436529,
+            "pointsAgainst": 16.123010610079575,
+            "offence": 1.3466589890865244,
+            "defence": 0.6144272320638852,
+            "pointDifferential": 19.214285714285715
+          },
+          "away": {
+            "played": 11,
+            "rank": 14,
+            "pointsFor": 28.480153467222433,
+            "pointsAgainst": 21.40872489579386,
+            "offence": 1.0853420795171067,
+            "defence": 0.8158590165236446,
+            "pointDifferential": 7.071428571428573
+          }
+        },
+        "strengthGap": 12.1
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 36.5,
+        "totalUnder": 55.5,
+        "spread": {
+          "side": "Georgia",
+          "where": "H",
+          "line": -3.5
+        },
+        "moneylineCovers": true
+      },
+      "form": {
+        "home": {
+          "streak": "WWWWW",
+          "played": 5,
+          "pointsFor": 213,
+          "pointsAgainst": 50,
+          "winRate": 1,
+          "pointsForAvg": 42.6,
+          "pointsAgainstAvg": 10
+        },
+        "away": {
+          "streak": "WWWWW",
+          "played": 5,
+          "pointsFor": 160,
+          "pointsAgainst": 74,
+          "winRate": 1,
+          "pointsForAvg": 32,
+          "pointsAgainstAvg": 14.8
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    },
+    {
+      "kickoff": "2027-01-02T01:00:00.000Z",
+      "kickoffLocal": "20:00",
+      "home": "Wake Forest",
+      "away": "Texas",
+      "projection": {
+        "competition": "ncaa",
+        "confidence": "high",
+        "points": {
+          "home": 30.6,
+          "away": 17.1,
+          "total": 47.6
+        },
+        "margin": 13.5,
+        "spread": {
+          "favourite": "Wake Forest",
+          "line": -13.5,
+          "where": "H"
+        },
+        "winProbability": {
+          "home": 0.7494364134792528,
+          "away": 0.2505635865207472,
+          "tie": 0
+        },
+        "regulation": {
+          "tie": 0.015850501382274673
+        },
+        "total": {
+          "projected": 47.6,
+          "range": [
+            25.8,
+            69.5
+          ],
+          "overUnder": [
+            {
+              "line": 42.5,
+              "over": 0.6183484148826426
+            },
+            {
+              "line": 45.5,
+              "over": 0.5497761044421765
+            },
+            {
+              "line": 48.5,
+              "over": 0.4796806307292548
+            },
+            {
+              "line": 51.5,
+              "over": 0.4102097552793955
+            },
+            {
+              "line": 54.5,
+              "over": 0.3434535151071707
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 15.3,
+            "away": 8.5,
+            "total": 23.8
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.03150751798256041
+          },
+          {
+            "margin": 7,
+            "probability": 0.030655534403676743
+          },
+          {
+            "margin": 10,
+            "probability": 0.029588783180553635
+          },
+          {
+            "margin": 14,
+            "probability": 0.027643463012678726
+          },
+          {
+            "margin": 6,
+            "probability": 0.03093098541696432
+          },
+          {
+            "margin": 4,
+            "probability": 0.03135747804724087
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 11,
+            "rank": 3,
+            "pointsFor": 39.76586775293672,
+            "pointsAgainst": 17.40872489579386,
+            "offence": 1.5154261598501066,
+            "defence": 0.6634241526081509,
+            "pointDifferential": 22.35714285714286
+          },
+          "away": {
+            "played": 12,
+            "rank": 20,
+            "pointsFor": 27.981476569407604,
+            "pointsAgainst": 19.181476569407604,
+            "offence": 1.0663381432530556,
+            "defence": 0.7309814426389696,
+            "pointDifferential": 8.8
+          }
+        },
+        "strengthGap": 13.6
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 38.5,
+        "totalUnder": 57.5,
+        "spread": {
+          "side": "Wake Forest",
+          "where": "H",
+          "line": -2.5
+        },
+        "moneylineCovers": true
+      },
+      "form": {
+        "home": {
+          "streak": "WWWWW",
+          "played": 5,
+          "pointsFor": 241,
+          "pointsAgainst": 74,
+          "winRate": 1,
+          "pointsForAvg": 48.2,
+          "pointsAgainstAvg": 14.8
+        },
+        "away": {
+          "streak": "WLWWW",
+          "played": 5,
+          "pointsFor": 138,
+          "pointsAgainst": 67,
+          "winRate": 0.8,
+          "pointsForAvg": 27.6,
+          "pointsAgainstAvg": 13.4
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    }
+  ]
+}
