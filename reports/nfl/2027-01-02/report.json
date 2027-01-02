@@ -1,0 +1,347 @@
+{
+  "date": "2027-01-02",
+  "sport": "american-football",
+  "competition": "NFL",
+  "competitionKey": "nfl",
+  "timezone": "America/New_York",
+  "generatedAt": "2027-01-02T16:53:46.978Z",
+  "stats": {
+    "totalGames": 20,
+    "otherDays": 13,
+    "daysCached": 110,
+    "daysFetched": 1,
+    "daysFailed": 0,
+    "teamsKnown": 32,
+    "errors": []
+  },
+  "model": {
+    "pointsPerTeamGame": 22.74669603524229,
+    "marginSd": 13.390359765024229,
+    "totalSd": 14.078576389544825,
+    "spreadsDerivedFromGames": 247
+  },
+  "notCovered": {
+    "quarterback": "feed exposes no depth chart or injury data",
+    "injuries": "no injury or news feed responded",
+    "weather": "not carried by the feed",
+    "restAndTravel": "not carried by the feed",
+    "halfData": "feed carries final scores only; the first-half split is proportional"
+  },
+  "coverProbability": 0.7,
+  "games": [
+    {
+      "kickoff": "2027-01-02T21:30:00.000Z",
+      "kickoffLocal": "16:30",
+      "home": "Jacksonville Jaguars",
+      "away": "Washington Commanders",
+      "projection": {
+        "competition": "nfl",
+        "confidence": "high",
+        "points": {
+          "home": 26.5,
+          "away": 16.9,
+          "total": 43.4
+        },
+        "margin": 9.6,
+        "spread": {
+          "favourite": "Jacksonville Jaguars",
+          "line": -9.6,
+          "where": "H"
+        },
+        "winProbability": {
+          "home": 0.7623491386707753,
+          "away": 0.23626822977508447,
+          "tie": 0.001382631554140259
+        },
+        "regulation": {
+          "tie": 0.023043859235670983
+        },
+        "total": {
+          "projected": 43.4,
+          "range": [
+            25.4,
+            61.4
+          ],
+          "overUnder": [
+            {
+              "line": 36.5,
+              "over": 0.6879877248887372
+            },
+            {
+              "line": 39.5,
+              "over": 0.6091347680458903
+            },
+            {
+              "line": 42.5,
+              "over": 0.5255050396587906
+            },
+            {
+              "line": 45.5,
+              "over": 0.4407315708384665
+            },
+            {
+              "line": 48.5,
+              "over": 0.3585997222506683
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 13.2,
+            "away": 8.5,
+            "total": 21.7
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.045525955778767
+          },
+          {
+            "margin": 7,
+            "probability": 0.04305564011907115
+          },
+          {
+            "margin": 10,
+            "probability": 0.03998671695251077
+          },
+          {
+            "margin": 14,
+            "probability": 0.03452903557448839
+          },
+          {
+            "margin": 6,
+            "probability": 0.043853217397243016
+          },
+          {
+            "margin": 4,
+            "probability": 0.045090374257336197
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 14,
+            "rank": 6,
+            "pointsFor": 25.896475770925107,
+            "pointsAgainst": 18.54353459445452,
+            "offence": 1.138471966689261,
+            "defence": 0.815218815327041,
+            "pointDifferential": 7.352941176470587
+          },
+          "away": {
+            "played": 14,
+            "rank": 18,
+            "pointsFor": 21.837652241513343,
+            "pointsAgainst": 22.484711065042756,
+            "offence": 0.9600362271373155,
+            "defence": 0.988482504457191,
+            "pointDifferential": -0.647058823529413
+          }
+        },
+        "strengthGap": 8
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 35.5,
+        "totalUnder": 51.5,
+        "spread": {
+          "side": "Jacksonville Jaguars",
+          "where": "H",
+          "line": -2.5
+        },
+        "moneylineCovers": true
+      },
+      "form": {
+        "home": {
+          "streak": "WWWLW",
+          "played": 5,
+          "pointsFor": 119,
+          "pointsAgainst": 90,
+          "winRate": 0.8,
+          "pointsForAvg": 23.8,
+          "pointsAgainstAvg": 18
+        },
+        "away": {
+          "streak": "WLWLW",
+          "played": 5,
+          "pointsFor": 107,
+          "pointsAgainst": 95,
+          "winRate": 0.6,
+          "pointsForAvg": 21.4,
+          "pointsAgainstAvg": 19
+        }
+      },
+      "headToHead": [],
+      "headToHeadSummary": {
+        "played": 0,
+        "aWins": 0,
+        "bWins": 0,
+        "ties": 0,
+        "averageTotal": null
+      }
+    },
+    {
+      "kickoff": "2027-01-03T01:00:00.000Z",
+      "kickoffLocal": "20:00",
+      "home": "Los Angeles Chargers",
+      "away": "Kansas City Chiefs",
+      "projection": {
+        "competition": "nfl",
+        "confidence": "high",
+        "points": {
+          "home": 15.8,
+          "away": 25.6,
+          "total": 41.4
+        },
+        "margin": -9.8,
+        "spread": {
+          "favourite": "Kansas City Chiefs",
+          "line": -9.8,
+          "where": "A"
+        },
+        "winProbability": {
+          "home": 0.23259815224112992,
+          "away": 0.7660311157628651,
+          "tie": 0.001370731996004979
+        },
+        "regulation": {
+          "tie": 0.02284553326674965
+        },
+        "total": {
+          "projected": 41.4,
+          "range": [
+            23.3,
+            59.4
+          ],
+          "overUnder": [
+            {
+              "line": 36.5,
+              "over": 0.6356239248437496
+            },
+            {
+              "line": 39.5,
+              "over": 0.5531786957381517
+            },
+            {
+              "line": 42.5,
+              "over": 0.4683598111869304
+            },
+            {
+              "line": 45.5,
+              "over": 0.38495871523975256
+            },
+            {
+              "line": 48.5,
+              "over": 0.3065782836362001
+            }
+          ]
+        },
+        "firstHalf": {
+          "points": {
+            "home": 7.9,
+            "away": 12.8,
+            "total": 20.7
+          },
+          "note": "proportional split of the full-game projection, not measured half data"
+        },
+        "keyNumbers": [
+          {
+            "margin": 3,
+            "probability": 0.045153551355813115
+          },
+          {
+            "margin": 7,
+            "probability": 0.04278145261912347
+          },
+          {
+            "margin": 10,
+            "probability": 0.039817403123851236
+          },
+          {
+            "margin": 14,
+            "probability": 0.03450618059225791
+          },
+          {
+            "margin": 6,
+            "probability": 0.043548757881574085
+          },
+          {
+            "margin": 4,
+            "probability": 0.04473626500061301
+          }
+        ],
+        "ratings": {
+          "home": {
+            "played": 14,
+            "rank": 29,
+            "pointsFor": 19.308240476807462,
+            "pointsAgainst": 25.42588753563099,
+            "offence": 0.8488371430687119,
+            "defence": 1.117783765002079,
+            "pointDifferential": -6.117647058823529
+          },
+          "away": {
+            "played": 15,
+            "rank": 7,
+            "pointsFor": 23.680004894762604,
+            "pointsAgainst": 17.56889378365149,
+            "offence": 1.041030524084654,
+            "defence": 0.772371238285831,
+            "pointDifferential": 6.111111111111114
+          }
+        },
+        "strengthGap": 12.2
+      },
+      "linesAtProbability": {
+        "probability": 0.7,
+        "totalOver": 33.5,
+        "totalUnder": 49.5,
+        "spread": {
+          "side": "Kansas City Chiefs",
+          "where": "A",
+          "line": -2.5
+        },
+        "moneylineCovers": true
+      },
+      "form": {
+        "home": {
+          "streak": "WLWLL",
+          "played": 5,
+          "pointsFor": 106,
+          "pointsAgainst": 124,
+          "winRate": 0.4,
+          "pointsForAvg": 21.2,
+          "pointsAgainstAvg": 24.8
+        },
+        "away": {
+          "streak": "WLLWL",
+          "played": 5,
+          "pointsFor": 87,
+          "pointsAgainst": 85,
+          "winRate": 0.4,
+          "pointsForAvg": 17.4,
+          "pointsAgainstAvg": 17
+        }
+      },
+      "headToHead": [
+        {
+          "ts": 1792355100,
+          "home": "Kansas City Chiefs",
+          "away": "Los Angeles Chargers",
+          "homePoints": 22,
+          "awayPoints": 6,
+          "total": 28,
+          "winner": "Kansas City Chiefs"
+        }
+      ],
+      "headToHeadSummary": {
+        "played": 1,
+        "aWins": 0,
+        "bWins": 1,
+        "ties": 0,
+        "averageTotal": 28
+      }
+    }
+  ]
+}
