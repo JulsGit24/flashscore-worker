@@ -1,0 +1,3461 @@
+{
+  "date": "2027-01-02",
+  "region": "europe",
+  "timezone": "America/New_York",
+  "generatedAt": "2027-01-02T13:26:08.012Z",
+  "stats": {
+    "totalFixtures": 599,
+    "inScope": 43,
+    "tablesLoaded": 728,
+    "daysCached": 152,
+    "daysFetched": 1,
+    "daysFailed": 0,
+    "outOfRegion": [
+      "algeria",
+      "australia",
+      "bangladesh",
+      "cambodia",
+      "cameroon",
+      "chad",
+      "ethiopia",
+      "gabon",
+      "ghana",
+      "hong-kong",
+      "india",
+      "ivory-coast",
+      "libya",
+      "malawi",
+      "malaysia",
+      "mali",
+      "morocco",
+      "myanmar",
+      "qatar",
+      "saudi-arabia",
+      "senegal",
+      "sierra-leone",
+      "syria",
+      "taiwan",
+      "tanzania",
+      "togo",
+      "tunisia",
+      "uganda",
+      "united-arab-emirates",
+      "vietnam",
+      "world",
+      "zambia"
+    ],
+    "otherDays": 265,
+    "errors": []
+  },
+  "strongPickThreshold": 0.7,
+  "minConfidenceForPicks": "low",
+  "strongPicks": [
+    {
+      "kickoff": "2027-01-02T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "scotland",
+      "league": "Premiership",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Hearts",
+      "away": "Kilmarnock",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TWLWW",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 4,
+          "points": 10,
+          "ppg": 2
+        },
+        "away": {
+          "streak": "WLLWW",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 7,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "homeTrend": "steady",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 3,
+      "awayRank": 8,
+      "goalsIndex": 100,
+      "mismatchIndex": 60,
+      "rankScore": 115,
+      "projected": {
+        "home": 3.31,
+        "away": 1.03,
+        "total": 4.34
+      },
+      "probabilities": {
+        "home": 0.8072515256186539,
+        "draw": 0.1133051988331949,
+        "away": 0.07944327554815117,
+        "btts": 0.6194980335877526,
+        "over15": 0.9303394103509384,
+        "over25": 0.8074836985163071,
+        "over35": 0.6297524353955405,
+        "under15": 0.06966058964906163,
+        "under25": 0.19251630148369292
+      },
+      "pick": {
+        "side": "Hearts",
+        "where": "H",
+        "probability": 0.8072515256186539
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH"
+      ]
+    },
+    {
+      "kickoff": "2027-01-02T12:30:00.000Z",
+      "kickoffLocal": "07:30",
+      "country": "england",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Brighton",
+      "away": "Manchester Utd",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TWWWT",
+          "played": 5,
+          "goalsFor": 11,
+          "goalsAgainst": 2,
+          "points": 11,
+          "ppg": 2.2
+        },
+        "away": {
+          "streak": "WWLLW",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 6,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "homeTrend": "steady",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 3,
+      "awayRank": 15,
+      "goalsIndex": 66.6,
+      "mismatchIndex": 67.6,
+      "rankScore": 84.3,
+      "projected": {
+        "home": 2.79,
+        "away": 0.71,
+        "total": 3.5
+      },
+      "probabilities": {
+        "home": 0.8044778981273099,
+        "draw": 0.12705388854825744,
+        "away": 0.06846821332443276,
+        "btts": 0.4771270117904694,
+        "over15": 0.8640901877962898,
+        "over25": 0.679101832296795,
+        "over35": 0.4632820842140513,
+        "under15": 0.13590981220371023,
+        "under25": 0.320898167703205
+      },
+      "pick": {
+        "side": "Brighton",
+        "where": "H",
+        "probability": 0.8044778981273099
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH",
+        "ATK_VS_LEAKY",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "england",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Arsenal",
+      "away": "Ipswich",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTWWT",
+          "played": 5,
+          "goalsFor": 11,
+          "goalsAgainst": 6,
+          "points": 11,
+          "ppg": 2.2
+        },
+        "away": {
+          "streak": "LTLLL",
+          "played": 5,
+          "goalsFor": 1,
+          "goalsAgainst": 13,
+          "points": 1,
+          "ppg": 0.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 1,
+      "awayRank": 20,
+      "goalsIndex": 57.3,
+      "mismatchIndex": 93,
+      "rankScore": 107.3,
+      "projected": {
+        "home": 2.63,
+        "away": 0.67,
+        "total": 3.3
+      },
+      "probabilities": {
+        "home": 0.7916336605967634,
+        "draw": 0.1367872265019559,
+        "away": 0.07157911290128101,
+        "btts": 0.4530927566356546,
+        "over15": 0.8413871912174833,
+        "over25": 0.6405391112591569,
+        "over35": 0.4196062233049977,
+        "under15": 0.1586128087825167,
+        "under25": 0.35946088874084314
+      },
+      "pick": {
+        "side": "Arsenal",
+        "where": "H",
+        "probability": 0.7916336605967634
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "MISMATCH",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "england",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTLWT",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 6,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "away": {
+          "streak": "LTTWT",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 9,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 6,
+      "awayRank": 19,
+      "goalsIndex": 76.9,
+      "mismatchIndex": 67.7,
+      "rankScore": 93.8,
+      "projected": {
+        "home": 2.82,
+        "away": 0.89,
+        "total": 3.71
+      },
+      "probabilities": {
+        "home": 0.7723478674294084,
+        "draw": 0.13709885457001939,
+        "away": 0.09055327800057215,
+        "btts": 0.5542097161058241,
+        "over15": 0.884690810734012,
+        "over25": 0.7162059686983446,
+        "over35": 0.5078463807142362,
+        "under15": 0.11530918926598799,
+        "under25": 0.28379403130165537
+      },
+      "pick": {
+        "side": "Brentford",
+        "where": "H",
+        "probability": 0.7723478674294084
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "england",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Liverpool",
+      "away": "Coventry",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTWTL",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 7,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "away": {
+          "streak": "LLTLL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 16,
+          "points": 1,
+          "ppg": 0.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 5,
+      "awayRank": 17,
+      "goalsIndex": 59.1,
+      "mismatchIndex": 63.8,
+      "rankScore": 78.5,
+      "projected": {
+        "home": 2.54,
+        "away": 0.8,
+        "total": 3.34
+      },
+      "probabilities": {
+        "home": 0.7506001248069643,
+        "draw": 0.15343384263957313,
+        "away": 0.09596603255346288,
+        "btts": 0.5072385187534294,
+        "over15": 0.846192715156226,
+        "over25": 0.6485184586120771,
+        "over35": 0.4284411196595909,
+        "under15": 0.15380728484377404,
+        "under25": 0.35148154138792287
+      },
+      "pick": {
+        "side": "Liverpool",
+        "where": "H",
+        "probability": 0.7506001248069643
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "MISMATCH",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2027-01-02T14:00:00.000Z",
+      "kickoffLocal": "09:00",
+      "country": "italy",
+      "league": "Serie A",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLWLL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 9,
+          "points": 3,
+          "ppg": 0.6
+        },
+        "away": {
+          "streak": "WWTWW",
+          "played": 5,
+          "goalsFor": 15,
+          "goalsAgainst": 6,
+          "points": 13,
+          "ppg": 2.6
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 17,
+      "awayRank": 1,
+      "goalsIndex": 76.6,
+      "mismatchIndex": 80.7,
+      "rankScore": 99.9,
+      "projected": {
+        "home": 1.02,
+        "away": 2.69,
+        "total": 3.71
+      },
+      "probabilities": {
+        "home": 0.1187469489089843,
+        "draw": 0.15446553044214606,
+        "away": 0.7267875206488699,
+        "btts": 0.5959965915950733,
+        "over15": 0.8846974553420965,
+        "over25": 0.716222322122792,
+        "over35": 0.5078747407082518,
+        "under15": 0.11530254465790346,
+        "under25": 0.283777677877208
+      },
+      "pick": {
+        "side": "Lazio",
+        "where": "A",
+        "probability": 0.7267875206488699
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH",
+        "ATK_VS_LEAKY",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2027-01-02T17:00:00.000Z",
+      "kickoffLocal": "12:00",
+      "country": "italy",
+      "league": "Serie A",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "AS Roma",
+      "away": "Frosinone",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLLWW",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 7,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "LWTWL",
+          "played": 5,
+          "goalsFor": 13,
+          "goalsAgainst": 17,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "descending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 4,
+      "awayRank": 7,
+      "goalsIndex": 100,
+      "mismatchIndex": 32.8,
+      "rankScore": 108.2,
+      "projected": {
+        "home": 3.19,
+        "away": 1.45,
+        "total": 4.64
+      },
+      "probabilities": {
+        "home": 0.7165835726747442,
+        "draw": 0.14190054478446124,
+        "away": 0.14151588254079484,
+        "btts": 0.7339001682790757,
+        "over15": 0.945504152077972,
+        "over25": 0.8414905166682116,
+        "over35": 0.6806160939011159,
+        "under15": 0.054495847922027996,
+        "under25": 0.15850948333178838
+      },
+      "pick": {
+        "side": "AS Roma",
+        "where": "H",
+        "probability": 0.7165835726747442
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    }
+  ],
+  "games": [
+    {
+      "kickoff": "2027-01-02T11:30:00.000Z",
+      "kickoffLocal": "06:30",
+      "country": "italy",
+      "league": "Serie A",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Cagliari",
+      "away": "Genoa",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LTLLL",
+          "played": 5,
+          "goalsFor": 1,
+          "goalsAgainst": 7,
+          "points": 1,
+          "ppg": 0.2
+        },
+        "away": {
+          "streak": "LLTLW",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 11,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "homeTrend": "descending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 13,
+      "awayRank": 14,
+      "goalsIndex": 0,
+      "mismatchIndex": 2.1,
+      "rankScore": 2.1,
+      "projected": {
+        "home": 1.01,
+        "away": 0.87,
+        "total": 1.88
+      },
+      "probabilities": {
+        "home": 0.3779808460354943,
+        "draw": 0.31916459735581537,
+        "away": 0.30285455660869026,
+        "btts": 0.3694195739357217,
+        "over15": 0.56054048946419,
+        "over25": 0.2908832509159674,
+        "over35": 0.12189804809241393,
+        "under15": 0.43945951053581,
+        "under25": 0.7091167490840327
+      },
+      "pick": {
+        "side": "Cagliari",
+        "where": "H",
+        "probability": 0.3779808460354943
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T12:30:00.000Z",
+      "kickoffLocal": "07:30",
+      "country": "england",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Brighton",
+      "away": "Manchester Utd",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TWWWT",
+          "played": 5,
+          "goalsFor": 11,
+          "goalsAgainst": 2,
+          "points": 11,
+          "ppg": 2.2
+        },
+        "away": {
+          "streak": "WWLLW",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 6,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "homeTrend": "steady",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 3,
+      "awayRank": 15,
+      "goalsIndex": 66.6,
+      "mismatchIndex": 67.6,
+      "rankScore": 84.3,
+      "projected": {
+        "home": 2.79,
+        "away": 0.71,
+        "total": 3.5
+      },
+      "probabilities": {
+        "home": 0.8044778981273099,
+        "draw": 0.12705388854825744,
+        "away": 0.06846821332443276,
+        "btts": 0.4771270117904694,
+        "over15": 0.8640901877962898,
+        "over25": 0.679101832296795,
+        "over35": 0.4632820842140513,
+        "under15": 0.13590981220371023,
+        "under25": 0.320898167703205
+      },
+      "pick": {
+        "side": "Brighton",
+        "where": "H",
+        "probability": 0.8044778981273099
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH",
+        "ATK_VS_LEAKY",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2027-01-02T12:30:00.000Z",
+      "kickoffLocal": "07:30",
+      "country": "scotland",
+      "league": "Premiership",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Dundee FC",
+      "away": "Dundee Utd",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LWLLW",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 10,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "LWWLW",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 5,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 6,
+      "awayRank": 4,
+      "goalsIndex": 43.5,
+      "mismatchIndex": 13.7,
+      "rankScore": 46.9,
+      "projected": {
+        "home": 1.45,
+        "away": 1.57,
+        "total": 3.01
+      },
+      "probabilities": {
+        "home": 0.35289642154392775,
+        "draw": 0.24161448677986525,
+        "away": 0.4054890916762069,
+        "btts": 0.6061855378556116,
+        "over15": 0.8038188564001465,
+        "over25": 0.5812752616130689,
+        "over35": 0.35724804286074435,
+        "under15": 0.1961811435998535,
+        "under25": 0.41872473838693114
+      },
+      "pick": {
+        "side": "Dundee Utd",
+        "where": "A",
+        "probability": 0.4054890916762069
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T13:00:00.000Z",
+      "kickoffLocal": "08:00",
+      "country": "spain",
+      "league": "LaLiga",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Rayo Vallecano",
+      "away": "Atl. Madrid",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLLWW",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 10,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "away": {
+          "streak": "WTLLW",
+          "played": 5,
+          "goalsFor": 13,
+          "goalsAgainst": 12,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "descending"
+      },
+      "homeRank": 10,
+      "awayRank": 3,
+      "goalsIndex": 54.5,
+      "mismatchIndex": 34.1,
+      "rankScore": 63,
+      "projected": {
+        "home": 1.14,
+        "away": 2.11,
+        "total": 3.24
+      },
+      "probabilities": {
+        "home": 0.19843044394665615,
+        "draw": 0.20560652420290546,
+        "away": 0.5959630318504384,
+        "btts": 0.5977160911363919,
+        "over15": 0.8352073765358569,
+        "over25": 0.6304283076723257,
+        "over35": 0.40858431640349985,
+        "under15": 0.16479262346414314,
+        "under25": 0.3695716923276743
+      },
+      "pick": {
+        "side": "Atl. Madrid",
+        "where": "A",
+        "probability": 0.5959630318504384
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T13:00:00.000Z",
+      "kickoffLocal": "08:00",
+      "country": "spain",
+      "league": "LaLiga 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Eibar",
+      "away": "Real Sociedad B",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTLTW",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 2,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "away": {
+          "streak": "TLWLL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 10,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 4,
+      "awayRank": 19,
+      "goalsIndex": 39,
+      "mismatchIndex": 52,
+      "rankScore": 61.7,
+      "projected": {
+        "home": 2.04,
+        "away": 0.88,
+        "total": 2.92
+      },
+      "probabilities": {
+        "home": 0.6429294313119356,
+        "draw": 0.20392456987143384,
+        "away": 0.15314599881663019,
+        "btts": 0.5091213055553898,
+        "over15": 0.7885778386598781,
+        "over25": 0.558645451357529,
+        "over35": 0.334844594383242,
+        "under15": 0.21142216134012193,
+        "under25": 0.44135454864247103
+      },
+      "pick": {
+        "side": "Eibar",
+        "where": "H",
+        "probability": 0.6429294313119356
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2027-01-02T14:00:00.000Z",
+      "kickoffLocal": "09:00",
+      "country": "italy",
+      "league": "Serie A",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Fiorentina",
+      "away": "Lazio",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLWLL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 9,
+          "points": 3,
+          "ppg": 0.6
+        },
+        "away": {
+          "streak": "WWTWW",
+          "played": 5,
+          "goalsFor": 15,
+          "goalsAgainst": 6,
+          "points": 13,
+          "ppg": 2.6
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 17,
+      "awayRank": 1,
+      "goalsIndex": 76.6,
+      "mismatchIndex": 80.7,
+      "rankScore": 99.9,
+      "projected": {
+        "home": 1.02,
+        "away": 2.69,
+        "total": 3.71
+      },
+      "probabilities": {
+        "home": 0.1187469489089843,
+        "draw": 0.15446553044214606,
+        "away": 0.7267875206488699,
+        "btts": 0.5959965915950733,
+        "over15": 0.8846974553420965,
+        "over25": 0.716222322122792,
+        "over35": 0.5078747407082518,
+        "under15": 0.11530254465790346,
+        "under25": 0.283777677877208
+      },
+      "pick": {
+        "side": "Lazio",
+        "where": "A",
+        "probability": 0.7267875206488699
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH",
+        "ATK_VS_LEAKY",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2027-01-02T14:00:00.000Z",
+      "kickoffLocal": "09:00",
+      "country": "italy",
+      "league": "Serie A",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Torino",
+      "away": "Venezia",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTTLL",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 8,
+          "points": 5,
+          "ppg": 1
+        },
+        "away": {
+          "streak": "LTWTL",
+          "played": 5,
+          "goalsFor": 3,
+          "goalsAgainst": 7,
+          "points": 5,
+          "ppg": 1
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 11,
+      "awayRank": 19,
+      "goalsIndex": 18.3,
+      "mismatchIndex": 32.8,
+      "rankScore": 37.4,
+      "projected": {
+        "home": 1.71,
+        "away": 0.78,
+        "total": 2.48
+      },
+      "probabilities": {
+        "home": 0.595676208633711,
+        "draw": 0.2363160272551371,
+        "away": 0.1680077641111514,
+        "btts": 0.4436379735204646,
+        "over15": 0.7106436586211808,
+        "over25": 0.4536181210591725,
+        "over35": 0.2402869248827058,
+        "under15": 0.28935634137881916,
+        "under25": 0.5463818789408275
+      },
+      "pick": {
+        "side": "Torino",
+        "where": "H",
+        "probability": 0.595676208633711
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "england",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Arsenal",
+      "away": "Ipswich",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTWWT",
+          "played": 5,
+          "goalsFor": 11,
+          "goalsAgainst": 6,
+          "points": 11,
+          "ppg": 2.2
+        },
+        "away": {
+          "streak": "LTLLL",
+          "played": 5,
+          "goalsFor": 1,
+          "goalsAgainst": 13,
+          "points": 1,
+          "ppg": 0.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 1,
+      "awayRank": 20,
+      "goalsIndex": 57.3,
+      "mismatchIndex": 93,
+      "rankScore": 107.3,
+      "projected": {
+        "home": 2.63,
+        "away": 0.67,
+        "total": 3.3
+      },
+      "probabilities": {
+        "home": 0.7916336605967634,
+        "draw": 0.1367872265019559,
+        "away": 0.07157911290128101,
+        "btts": 0.4530927566356546,
+        "over15": 0.8413871912174833,
+        "over25": 0.6405391112591569,
+        "over35": 0.4196062233049977,
+        "under15": 0.1586128087825167,
+        "under25": 0.35946088874084314
+      },
+      "pick": {
+        "side": "Arsenal",
+        "where": "H",
+        "probability": 0.7916336605967634
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "MISMATCH",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "england",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Brentford",
+      "away": "Crystal Palace",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTLWT",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 6,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "away": {
+          "streak": "LTTWT",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 9,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 6,
+      "awayRank": 19,
+      "goalsIndex": 76.9,
+      "mismatchIndex": 67.7,
+      "rankScore": 93.8,
+      "projected": {
+        "home": 2.82,
+        "away": 0.89,
+        "total": 3.71
+      },
+      "probabilities": {
+        "home": 0.7723478674294084,
+        "draw": 0.13709885457001939,
+        "away": 0.09055327800057215,
+        "btts": 0.5542097161058241,
+        "over15": 0.884690810734012,
+        "over25": 0.7162059686983446,
+        "over35": 0.5078463807142362,
+        "under15": 0.11530918926598799,
+        "under25": 0.28379403130165537
+      },
+      "pick": {
+        "side": "Brentford",
+        "where": "H",
+        "probability": 0.7723478674294084
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "england",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Liverpool",
+      "away": "Coventry",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTWTL",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 7,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "away": {
+          "streak": "LLTLL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 16,
+          "points": 1,
+          "ppg": 0.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 5,
+      "awayRank": 17,
+      "goalsIndex": 59.1,
+      "mismatchIndex": 63.8,
+      "rankScore": 78.5,
+      "projected": {
+        "home": 2.54,
+        "away": 0.8,
+        "total": 3.34
+      },
+      "probabilities": {
+        "home": 0.7506001248069643,
+        "draw": 0.15343384263957313,
+        "away": 0.09596603255346288,
+        "btts": 0.5072385187534294,
+        "over15": 0.846192715156226,
+        "over25": 0.6485184586120771,
+        "over35": 0.4284411196595909,
+        "under15": 0.15380728484377404,
+        "under25": 0.35148154138792287
+      },
+      "pick": {
+        "side": "Liverpool",
+        "where": "H",
+        "probability": 0.7506001248069643
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "MISMATCH",
+        "TOP_VS_BOTTOM",
+        "WIDE_TABLE_GAP"
+      ]
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "england",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Nottingham",
+      "away": "Fulham",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TLWTT",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 7,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "LLLLT",
+          "played": 5,
+          "goalsFor": 3,
+          "goalsAgainst": 13,
+          "points": 1,
+          "ppg": 0.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 13,
+      "awayRank": 18,
+      "goalsIndex": 7,
+      "mismatchIndex": 18.9,
+      "rankScore": 20.7,
+      "projected": {
+        "home": 1.37,
+        "away": 0.87,
+        "total": 2.25
+      },
+      "probabilities": {
+        "home": 0.48518491214179166,
+        "draw": 0.2765545006556163,
+        "away": 0.23826058720259274,
+        "btts": 0.4333999609982965,
+        "over15": 0.6550743659681447,
+        "over25": 0.38799120835730594,
+        "over35": 0.18856911734121246,
+        "under15": 0.3449256340318553,
+        "under25": 0.6120087916426941
+      },
+      "pick": {
+        "side": "Nottingham",
+        "where": "H",
+        "probability": 0.48518491214179166
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "england",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Sunderland",
+      "away": "Hull",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LWTTW",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 6,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "away": {
+          "streak": "LTLWW",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 8,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 16,
+      "awayRank": 11,
+      "goalsIndex": 4.4,
+      "mismatchIndex": 18.7,
+      "rankScore": 19.8,
+      "projected": {
+        "home": 0.96,
+        "away": 1.23,
+        "total": 2.19
+      },
+      "probabilities": {
+        "home": 0.28784516406488386,
+        "draw": 0.2885935517819664,
+        "away": 0.4235612841531491,
+        "btts": 0.43673126882603513,
+        "over15": 0.642985541167023,
+        "over25": 0.37460355903397563,
+        "over35": 0.17868471207685138,
+        "under15": 0.357014458832977,
+        "under25": 0.6253964409660244
+      },
+      "pick": {
+        "side": "Hull",
+        "where": "A",
+        "probability": 0.4235612841531491
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "northern-ireland",
+      "league": "NIFL Championship",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Annagh",
+      "away": "Dundela",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LTTLT",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 9,
+          "points": 3,
+          "ppg": 0.6
+        },
+        "away": {
+          "streak": "LWWLW",
+          "played": 5,
+          "goalsFor": 14,
+          "goalsAgainst": 13,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "homeTrend": "descending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 4,
+      "awayRank": 11,
+      "goalsIndex": 100,
+      "mismatchIndex": 44.8,
+      "rankScore": 111.2,
+      "projected": {
+        "home": 2.89,
+        "away": 1.4,
+        "total": 4.29
+      },
+      "probabilities": {
+        "home": 0.6812245656986586,
+        "draw": 0.15802552944427609,
+        "away": 0.16074990485706525,
+        "btts": 0.7115227244432977,
+        "over15": 0.9274854133783452,
+        "over25": 0.8013449877031473,
+        "over35": 0.6209641789876142,
+        "under15": 0.07251458662165478,
+        "under25": 0.19865501229685267
+      },
+      "pick": {
+        "side": "Annagh",
+        "where": "H",
+        "probability": 0.6812245656986586
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "ATK_VS_LEAKY"
+      ]
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "northern-ireland",
+      "league": "NIFL Championship",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Moyola",
+      "away": "Institute",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLLTT",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 8,
+          "points": 5,
+          "ppg": 1
+        },
+        "away": {
+          "streak": "WLTWW",
+          "played": 5,
+          "goalsFor": 13,
+          "goalsAgainst": 4,
+          "points": 10,
+          "ppg": 2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 13,
+      "awayRank": 5,
+      "goalsIndex": 47.3,
+      "mismatchIndex": 37.5,
+      "rankScore": 56.7,
+      "projected": {
+        "home": 1.16,
+        "away": 1.94,
+        "total": 3.09
+      },
+      "probabilities": {
+        "home": 0.22487640536191522,
+        "draw": 0.2199246985290953,
+        "away": 0.5551988961089894,
+        "btts": 0.5878584408396283,
+        "over15": 0.8152971031548156,
+        "over25": 0.5988343179496668,
+        "over35": 0.37515610657101356,
+        "under15": 0.18470289684518437,
+        "under25": 0.4011656820503332
+      },
+      "pick": {
+        "side": "Institute",
+        "where": "A",
+        "probability": 0.5551988961089894
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "scotland",
+      "league": "Premiership",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Falkirk",
+      "away": "Hibernian",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLTTL",
+          "played": 5,
+          "goalsFor": 3,
+          "goalsAgainst": 6,
+          "points": 2,
+          "ppg": 0.4
+        },
+        "away": {
+          "streak": "WLTLW",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 6,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "descending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 5,
+      "awayRank": 7,
+      "goalsIndex": 12.5,
+      "mismatchIndex": 16.3,
+      "rankScore": 19.4,
+      "projected": {
+        "home": 1.52,
+        "away": 0.84,
+        "total": 2.36
+      },
+      "probabilities": {
+        "home": 0.5330291326697935,
+        "draw": 0.2593754523252102,
+        "away": 0.20759541500499604,
+        "btts": 0.4439977343304046,
+        "over15": 0.682747850658563,
+        "over25": 0.41980624783533826,
+        "over35": 0.2129588536144017,
+        "under15": 0.317252149341437,
+        "under25": 0.5801937521646617
+      },
+      "pick": {
+        "side": "Falkirk",
+        "where": "H",
+        "probability": 0.5330291326697935
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "scotland",
+      "league": "Premiership",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Hearts",
+      "away": "Kilmarnock",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TWLWW",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 4,
+          "points": 10,
+          "ppg": 2
+        },
+        "away": {
+          "streak": "WLLWW",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 7,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "homeTrend": "steady",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 3,
+      "awayRank": 8,
+      "goalsIndex": 100,
+      "mismatchIndex": 60,
+      "rankScore": 115,
+      "projected": {
+        "home": 3.31,
+        "away": 1.03,
+        "total": 4.34
+      },
+      "probabilities": {
+        "home": 0.8072515256186539,
+        "draw": 0.1133051988331949,
+        "away": 0.07944327554815117,
+        "btts": 0.6194980335877526,
+        "over15": 0.9303394103509384,
+        "over25": 0.8074836985163071,
+        "over35": 0.6297524353955405,
+        "under15": 0.06966058964906163,
+        "under25": 0.19251630148369292
+      },
+      "pick": {
+        "side": "Hearts",
+        "where": "H",
+        "probability": 0.8072515256186539
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS",
+        "MISMATCH"
+      ]
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "scotland",
+      "league": "Premiership",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Motherwell",
+      "away": "St Johnstone",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TTWLL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 6,
+          "points": 5,
+          "ppg": 1
+        },
+        "away": {
+          "streak": "TLTLL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 14,
+          "points": 2,
+          "ppg": 0.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 9,
+      "awayRank": 10,
+      "goalsIndex": 31,
+      "mismatchIndex": 4.5,
+      "rankScore": 32.1,
+      "projected": {
+        "home": 1.51,
+        "away": 1.24,
+        "total": 2.75
+      },
+      "probabilities": {
+        "home": 0.4351396633699863,
+        "draw": 0.25278619583876305,
+        "away": 0.3120741407912508,
+        "btts": 0.5536335535592598,
+        "over15": 0.760270358822531,
+        "over25": 0.5185429706352496,
+        "over35": 0.2969595314635751,
+        "under15": 0.23972964117746898,
+        "under25": 0.48145702936475043
+      },
+      "pick": {
+        "side": "Motherwell",
+        "where": "H",
+        "probability": 0.4351396633699863
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "scotland",
+      "league": "Championship",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Inverness",
+      "away": "Dunfermline",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLWWT",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 3,
+          "points": 10,
+          "ppg": 2
+        },
+        "away": {
+          "streak": "WWWWT",
+          "played": 5,
+          "goalsFor": 11,
+          "goalsAgainst": 1,
+          "points": 13,
+          "ppg": 2.6
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 5,
+      "awayRank": 2,
+      "goalsIndex": 0,
+      "mismatchIndex": 25.8,
+      "rankScore": 25.8,
+      "projected": {
+        "home": 0.7,
+        "away": 1.23,
+        "total": 1.93
+      },
+      "probabilities": {
+        "home": 0.21125234396956383,
+        "draw": 0.2997380103916476,
+        "away": 0.4890096456387882,
+        "btts": 0.3562703052271065,
+        "over15": 0.5747157445377443,
+        "over25": 0.3043844607201065,
+        "over35": 0.1304713347974264,
+        "under15": 0.4252842554622557,
+        "under25": 0.6956155392798935
+      },
+      "pick": {
+        "side": "Dunfermline",
+        "where": "A",
+        "probability": 0.4890096456387882
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "scotland",
+      "league": "Championship",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Morton",
+      "away": "Livingston",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLLWL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 7,
+          "points": 3,
+          "ppg": 0.6
+        },
+        "away": {
+          "streak": "WLLWW",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 8,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 9,
+      "awayRank": 4,
+      "goalsIndex": 36.3,
+      "mismatchIndex": 38.4,
+      "rankScore": 47.5,
+      "projected": {
+        "home": 1.1,
+        "away": 1.76,
+        "total": 2.86
+      },
+      "probabilities": {
+        "home": 0.23686816291454438,
+        "draw": 0.23485818054900615,
+        "away": 0.5282736565364495,
+        "btts": 0.5523525151808846,
+        "over15": 0.7789420203788654,
+        "over25": 0.5447236460124106,
+        "over35": 0.3214354624497233,
+        "under15": 0.2210579796211346,
+        "under25": 0.45527635398758937
+      },
+      "pick": {
+        "side": "Livingston",
+        "where": "A",
+        "probability": 0.5282736565364495
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "scotland",
+      "league": "Championship",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Queen's Park",
+      "away": "Ayr",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LTLLL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 14,
+          "points": 1,
+          "ppg": 0.2
+        },
+        "away": {
+          "streak": "WLWLT",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 3,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 10,
+      "awayRank": 8,
+      "goalsIndex": 7.5,
+      "mismatchIndex": 26.7,
+      "rankScore": 28.6,
+      "projected": {
+        "home": 0.81,
+        "away": 1.45,
+        "total": 2.26
+      },
+      "probabilities": {
+        "home": 0.2097256223377134,
+        "draw": 0.267954530492946,
+        "away": 0.5223198471693409,
+        "btts": 0.42492207825702416,
+        "over15": 0.6598172840295663,
+        "over25": 0.39332690978254364,
+        "over35": 0.192570827849787,
+        "under15": 0.3401827159704337,
+        "under25": 0.6066730902174564
+      },
+      "pick": {
+        "side": "Ayr",
+        "where": "A",
+        "probability": 0.5223198471693409
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "scotland",
+      "league": "Championship",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Raith",
+      "away": "Arbroath",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LTLLL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 10,
+          "points": 1,
+          "ppg": 0.2
+        },
+        "away": {
+          "streak": "LWLWL",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 7,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "descending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 6,
+      "awayRank": 7,
+      "goalsIndex": 18.2,
+      "mismatchIndex": 13.6,
+      "rankScore": 21.6,
+      "projected": {
+        "home": 1.66,
+        "away": 0.82,
+        "total": 2.48
+      },
+      "probabilities": {
+        "home": 0.5733405320130637,
+        "draw": 0.24292041353238147,
+        "away": 0.18373905445455507,
+        "btts": 0.45317243567371907,
+        "over15": 0.7085731504448329,
+        "over25": 0.45104560798734705,
+        "over35": 0.23815617288915913,
+        "under15": 0.29142684955516707,
+        "under25": 0.548954392012653
+      },
+      "pick": {
+        "side": "Raith",
+        "where": "H",
+        "probability": 0.5733405320130637
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T15:00:00.000Z",
+      "kickoffLocal": "10:00",
+      "country": "scotland",
+      "league": "Championship",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Stenhousemuir",
+      "away": "Partick Thistle",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LWLWL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 12,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "WWWTW",
+          "played": 5,
+          "goalsFor": 12,
+          "goalsAgainst": 4,
+          "points": 13,
+          "ppg": 2.6
+        },
+        "homeTrend": "descending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 3,
+      "awayRank": 1,
+      "goalsIndex": 18,
+      "mismatchIndex": 24.2,
+      "rankScore": 28.7,
+      "projected": {
+        "home": 0.85,
+        "away": 1.63,
+        "total": 2.48
+      },
+      "probabilities": {
+        "home": 0.19499289323831243,
+        "draw": 0.2467117709141874,
+        "away": 0.5582953358474997,
+        "btts": 0.4603985815879854,
+        "over15": 0.7085732178012913,
+        "over25": 0.4510457348652364,
+        "over35": 0.23815634897143131,
+        "under15": 0.29142678219870866,
+        "under25": 0.5489542651347636
+      },
+      "pick": {
+        "side": "Partick Thistle",
+        "where": "A",
+        "probability": 0.5582953358474997
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T15:15:00.000Z",
+      "kickoffLocal": "10:15",
+      "country": "spain",
+      "league": "LaLiga",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Levante",
+      "away": "Valencia",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LTLLT",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 10,
+          "points": 2,
+          "ppg": 0.4
+        },
+        "away": {
+          "streak": "LTWTW",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 5,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "homeTrend": "descending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 18,
+      "awayRank": 15,
+      "goalsIndex": 18.4,
+      "mismatchIndex": 9.5,
+      "rankScore": 20.8,
+      "projected": {
+        "home": 1.44,
+        "away": 1.05,
+        "total": 2.49
+      },
+      "probabilities": {
+        "home": 0.4602806063274916,
+        "draw": 0.264416593623615,
+        "away": 0.27530280004889296,
+        "btts": 0.4960443971255569,
+        "over15": 0.7106441043041515,
+        "over25": 0.45361896262738477,
+        "over35": 0.2402880950356686,
+        "under15": 0.2893558956958485,
+        "under25": 0.5463810373726152
+      },
+      "pick": {
+        "side": "Levante",
+        "where": "H",
+        "probability": 0.4602806063274916
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T15:15:00.000Z",
+      "kickoffLocal": "10:15",
+      "country": "spain",
+      "league": "LaLiga 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Girona",
+      "away": "Sabadell",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LTWLW",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 7,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "away": {
+          "streak": "WTTTT",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 4,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 7,
+      "awayRank": 13,
+      "goalsIndex": 0,
+      "mismatchIndex": 18.8,
+      "rankScore": 18.8,
+      "projected": {
+        "home": 1.26,
+        "away": 0.72,
+        "total": 1.98
+      },
+      "probabilities": {
+        "home": 0.4925965946949429,
+        "draw": 0.2947657813378186,
+        "away": 0.2126376239672385,
+        "btts": 0.36766294005493444,
+        "over15": 0.5885536311976778,
+        "over25": 0.31791028484656614,
+        "over35": 0.13928567625483243,
+        "under15": 0.4114463688023222,
+        "under25": 0.6820897151534339
+      },
+      "pick": {
+        "side": "Girona",
+        "where": "H",
+        "probability": 0.4925965946949429
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T16:00:00.000Z",
+      "kickoffLocal": "11:00",
+      "country": "france",
+      "league": "Ligue 1",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Brest",
+      "away": "Marseille",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLWWW",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 5,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "away": {
+          "streak": "WWWLW",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 5,
+          "points": 12,
+          "ppg": 2.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 9,
+      "awayRank": 2,
+      "goalsIndex": 48.2,
+      "mismatchIndex": 22.5,
+      "rankScore": 53.8,
+      "projected": {
+        "home": 1.6,
+        "away": 1.51,
+        "total": 3.11
+      },
+      "probabilities": {
+        "home": 0.40055650866504994,
+        "draw": 0.23782456015476722,
+        "away": 0.36161893118018257,
+        "btts": 0.6217941944617417,
+        "over15": 0.8166897778462822,
+        "over25": 0.6009969798301055,
+        "over35": 0.37739544588666923,
+        "under15": 0.18331022215371784,
+        "under25": 0.39900302016989453
+      },
+      "pick": {
+        "side": "Brest",
+        "where": "H",
+        "probability": 0.40055650866504994
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T17:00:00.000Z",
+      "kickoffLocal": "12:00",
+      "country": "italy",
+      "league": "Serie A",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "AS Roma",
+      "away": "Frosinone",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLLWW",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 7,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "LWTWL",
+          "played": 5,
+          "goalsFor": 13,
+          "goalsAgainst": 17,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "descending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 4,
+      "awayRank": 7,
+      "goalsIndex": 100,
+      "mismatchIndex": 32.8,
+      "rankScore": 108.2,
+      "projected": {
+        "home": 3.19,
+        "away": 1.45,
+        "total": 4.64
+      },
+      "probabilities": {
+        "home": 0.7165835726747442,
+        "draw": 0.14190054478446124,
+        "away": 0.14151588254079484,
+        "btts": 0.7339001682790757,
+        "over15": 0.945504152077972,
+        "over25": 0.8414905166682116,
+        "over35": 0.6806160939011159,
+        "under15": 0.054495847922027996,
+        "under25": 0.15850948333178838
+      },
+      "pick": {
+        "side": "AS Roma",
+        "where": "H",
+        "probability": 0.7165835726747442
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2027-01-02T17:30:00.000Z",
+      "kickoffLocal": "12:30",
+      "country": "england",
+      "league": "Premier League",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Bournemouth",
+      "away": "Aston Villa",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLTLL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 8,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "away": {
+          "streak": "LWWWT",
+          "played": 5,
+          "goalsFor": 15,
+          "goalsAgainst": 8,
+          "points": 10,
+          "ppg": 2
+        },
+        "homeTrend": "descending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 10,
+      "awayRank": 8,
+      "goalsIndex": 45.7,
+      "mismatchIndex": 6.3,
+      "rankScore": 47.3,
+      "projected": {
+        "home": 1.6,
+        "away": 1.46,
+        "total": 3.06
+      },
+      "probabilities": {
+        "home": 0.41066686398208757,
+        "draw": 0.23965146475598004,
+        "away": 0.3496816712619328,
+        "btts": 0.6127546648536438,
+        "over15": 0.8096356813973408,
+        "over25": 0.5901165516352885,
+        "over35": 0.3662070392779956,
+        "under15": 0.19036431860265923,
+        "under25": 0.40988344836471147
+      },
+      "pick": {
+        "side": "Bournemouth",
+        "where": "H",
+        "probability": 0.41066686398208757
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T17:30:00.000Z",
+      "kickoffLocal": "12:30",
+      "country": "spain",
+      "league": "LaLiga",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Real Sociedad",
+      "away": "Osasuna",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LWLLL",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 14,
+          "points": 3,
+          "ppg": 0.6
+        },
+        "away": {
+          "streak": "LLWTW",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 9,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "descending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 8,
+      "awayRank": 14,
+      "goalsIndex": 57.8,
+      "mismatchIndex": 21.9,
+      "rankScore": 63.3,
+      "projected": {
+        "home": 2.04,
+        "away": 1.28,
+        "total": 3.31
+      },
+      "probabilities": {
+        "home": 0.5496961773445065,
+        "draw": 0.21330883823603894,
+        "away": 0.23699498441945427,
+        "btts": 0.6280858565940016,
+        "over15": 0.8438181922948272,
+        "over25": 0.644570697242802,
+        "over35": 0.4240701360518941,
+        "under15": 0.15618180770517276,
+        "under25": 0.355429302757198
+      },
+      "pick": {
+        "side": "Real Sociedad",
+        "where": "H",
+        "probability": 0.5496961773445065
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T17:30:00.000Z",
+      "kickoffLocal": "12:30",
+      "country": "spain",
+      "league": "LaLiga 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Valladolid",
+      "away": "Burgos CF",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWLWT",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 6,
+          "points": 10,
+          "ppg": 2
+        },
+        "away": {
+          "streak": "WLWLW",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 8,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 9,
+      "awayRank": 3,
+      "goalsIndex": 47,
+      "mismatchIndex": 15.1,
+      "rankScore": 50.8,
+      "projected": {
+        "home": 1.72,
+        "away": 1.37,
+        "total": 3.09
+      },
+      "probabilities": {
+        "home": 0.4580477557960148,
+        "draw": 0.23510568135536666,
+        "away": 0.306846562848619,
+        "btts": 0.6123285271054658,
+        "over15": 0.8138965847874973,
+        "over25": 0.5966674871358472,
+        "over35": 0.3729215165546477,
+        "under15": 0.18610341521250273,
+        "under25": 0.40333251286415284
+      },
+      "pick": {
+        "side": "Valladolid",
+        "where": "H",
+        "probability": 0.4580477557960148
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T18:00:00.000Z",
+      "kickoffLocal": "13:00",
+      "country": "france",
+      "league": "Ligue 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Clermont",
+      "away": "Pau FC",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TLLWT",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 9,
+          "points": 5,
+          "ppg": 1
+        },
+        "away": {
+          "streak": "TLLLW",
+          "played": 5,
+          "goalsFor": 10,
+          "goalsAgainst": 12,
+          "points": 4,
+          "ppg": 0.8
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 17,
+      "awayRank": 9,
+      "goalsIndex": 27.2,
+      "mismatchIndex": 30.1,
+      "rankScore": 36.9,
+      "projected": {
+        "home": 1.19,
+        "away": 1.48,
+        "total": 2.67
+      },
+      "probabilities": {
+        "home": 0.3047435423791249,
+        "draw": 0.2566727554918792,
+        "away": 0.43858370212899656,
+        "btts": 0.5373931826254575,
+        "over15": 0.7458441953597005,
+        "over25": 0.4989979670626668,
+        "over35": 0.27930482387830624,
+        "under15": 0.2541558046402995,
+        "under25": 0.5010020329373333
+      },
+      "pick": {
+        "side": "Pau FC",
+        "where": "A",
+        "probability": 0.43858370212899656
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T18:00:00.000Z",
+      "kickoffLocal": "13:00",
+      "country": "france",
+      "league": "Ligue 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Dijon",
+      "away": "Nantes",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTLWW",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 2,
+          "points": 10,
+          "ppg": 2
+        },
+        "away": {
+          "streak": "TTWWT",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 4,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 8,
+      "awayRank": 12,
+      "goalsIndex": 29.1,
+      "mismatchIndex": 18.4,
+      "rankScore": 33.7,
+      "projected": {
+        "home": 1.62,
+        "away": 1.09,
+        "total": 2.71
+      },
+      "probabilities": {
+        "home": 0.49688415271878944,
+        "draw": 0.24727664539811472,
+        "away": 0.25583920188309556,
+        "btts": 0.5324214559068101,
+        "over15": 0.7531481563537342,
+        "over25": 0.5088213874962486,
+        "over35": 0.2881128729616536,
+        "under15": 0.24685184364626578,
+        "under25": 0.4911786125037514
+      },
+      "pick": {
+        "side": "Dijon",
+        "where": "H",
+        "probability": 0.49688415271878944
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T18:00:00.000Z",
+      "kickoffLocal": "13:00",
+      "country": "france",
+      "league": "Ligue 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Dunkerque",
+      "away": "Boulogne",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWWWL",
+          "played": 5,
+          "goalsFor": 13,
+          "goalsAgainst": 7,
+          "points": 12,
+          "ppg": 2.4
+        },
+        "away": {
+          "streak": "WWLWL",
+          "played": 5,
+          "goalsFor": 11,
+          "goalsAgainst": 8,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "ascending"
+      },
+      "homeRank": 5,
+      "awayRank": 11,
+      "goalsIndex": 28.6,
+      "mismatchIndex": 20.4,
+      "rankScore": 33.7,
+      "projected": {
+        "home": 1.48,
+        "away": 1.22,
+        "total": 2.7
+      },
+      "probabilities": {
+        "home": 0.4319202535544794,
+        "draw": 0.2556512254703704,
+        "away": 0.31242852097515,
+        "btts": 0.5443375629513112,
+        "over15": 0.7513394641029114,
+        "over25": 0.5063752334691574,
+        "over35": 0.28590742589877893,
+        "under15": 0.24866053589708859,
+        "under25": 0.49362476653084264
+      },
+      "pick": {
+        "side": "Dunkerque",
+        "where": "H",
+        "probability": 0.4319202535544794
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T18:00:00.000Z",
+      "kickoffLocal": "13:00",
+      "country": "france",
+      "league": "Ligue 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Grenoble",
+      "away": "Sochaux",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLLWL",
+          "played": 5,
+          "goalsFor": 5,
+          "goalsAgainst": 9,
+          "points": 3,
+          "ppg": 0.6
+        },
+        "away": {
+          "streak": "TTLLL",
+          "played": 5,
+          "goalsFor": 2,
+          "goalsAgainst": 6,
+          "points": 2,
+          "ppg": 0.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "descending"
+      },
+      "homeRank": 18,
+      "awayRank": 15,
+      "goalsIndex": 0,
+      "mismatchIndex": 9.6,
+      "rankScore": 9.6,
+      "projected": {
+        "home": 1.02,
+        "away": 0.89,
+        "total": 1.91
+      },
+      "probabilities": {
+        "home": 0.37652505754186755,
+        "draw": 0.31627442836510516,
+        "away": 0.3072005140930271,
+        "btts": 0.3768296902536406,
+        "over15": 0.5690860683926778,
+        "over25": 0.2989800350770987,
+        "over35": 0.12701252719951323,
+        "under15": 0.43091393160732216,
+        "under25": 0.7010199649229013
+      },
+      "pick": {
+        "side": "Grenoble",
+        "where": "H",
+        "probability": 0.37652505754186755
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T18:00:00.000Z",
+      "kickoffLocal": "13:00",
+      "country": "france",
+      "league": "Ligue 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Montpellier",
+      "away": "Guingamp",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TTLLW",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 5,
+          "points": 5,
+          "ppg": 1
+        },
+        "away": {
+          "streak": "LWLLW",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 8,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "descending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 4,
+      "awayRank": 13,
+      "goalsIndex": 8.9,
+      "mismatchIndex": 39.6,
+      "rankScore": 41.8,
+      "projected": {
+        "home": 1.55,
+        "away": 0.73,
+        "total": 2.29
+      },
+      "probabilities": {
+        "home": 0.5695617692858491,
+        "draw": 0.25517801827576175,
+        "away": 0.17526021243838893,
+        "btts": 0.4081271594790959,
+        "over15": 0.6645075481024414,
+        "over25": 0.3986502368304491,
+        "over35": 0.19659868026373487,
+        "under15": 0.3354924518975586,
+        "under25": 0.6013497631695509
+      },
+      "pick": {
+        "side": "Montpellier",
+        "where": "H",
+        "probability": 0.5695617692858491
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T18:00:00.000Z",
+      "kickoffLocal": "13:00",
+      "country": "france",
+      "league": "Ligue 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Rodez",
+      "away": "Red Star",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LLWLW",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 6,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "WLWLL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 9,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 14,
+      "awayRank": 7,
+      "goalsIndex": 48.3,
+      "mismatchIndex": 25.3,
+      "rankScore": 54.6,
+      "projected": {
+        "home": 1.62,
+        "away": 1.49,
+        "total": 3.11
+      },
+      "probabilities": {
+        "home": 0.40933744289497187,
+        "draw": 0.23754943479326282,
+        "away": 0.35311312231176545,
+        "btts": 0.6213293303199134,
+        "over15": 0.8166897672106365,
+        "over25": 0.600996956679979,
+        "over35": 0.37739540976319735,
+        "under15": 0.18331023278936354,
+        "under25": 0.399003043320021
+      },
+      "pick": {
+        "side": "Rodez",
+        "where": "H",
+        "probability": 0.40933744289497187
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T19:45:00.000Z",
+      "kickoffLocal": "14:45",
+      "country": "italy",
+      "league": "Serie A",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Monza",
+      "away": "AC Milan",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWWLW",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 6,
+          "points": 12,
+          "ppg": 2.4
+        },
+        "away": {
+          "streak": "TTWWW",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 3,
+          "points": 11,
+          "ppg": 2.2
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 12,
+      "awayRank": 3,
+      "goalsIndex": 58.2,
+      "mismatchIndex": 40.1,
+      "rankScore": 68.3,
+      "projected": {
+        "home": 1.27,
+        "away": 2.06,
+        "total": 3.32
+      },
+      "probabilities": {
+        "home": 0.23210165831375054,
+        "draw": 0.21172666958167763,
+        "away": 0.5561716721045719,
+        "btts": 0.6275064881391134,
+        "over15": 0.8450141497678446,
+        "over25": 0.6465588847979429,
+        "over35": 0.4262735406813522,
+        "under15": 0.1549858502321554,
+        "under25": 0.3534411152020571
+      },
+      "pick": {
+        "side": "AC Milan",
+        "where": "A",
+        "probability": 0.5561716721045719
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T20:00:00.000Z",
+      "kickoffLocal": "15:00",
+      "country": "france",
+      "league": "Ligue 1",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Lorient",
+      "away": "Auxerre",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WWLTW",
+          "played": 5,
+          "goalsFor": 7,
+          "goalsAgainst": 3,
+          "points": 10,
+          "ppg": 2
+        },
+        "away": {
+          "streak": "TTLTL",
+          "played": 5,
+          "goalsFor": 3,
+          "goalsAgainst": 6,
+          "points": 3,
+          "ppg": 0.6
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 8,
+      "awayRank": 16,
+      "goalsIndex": 9.9,
+      "mismatchIndex": 36.3,
+      "rankScore": 38.8,
+      "projected": {
+        "home": 1.61,
+        "away": 0.7,
+        "total": 2.31
+      },
+      "probabilities": {
+        "home": 0.5926566746401671,
+        "draw": 0.24688537363112412,
+        "away": 0.16045795172870828,
+        "btts": 0.40278822413655985,
+        "over15": 0.6714448998779602,
+        "over25": 0.4066106295212811,
+        "over35": 0.20268824134663838,
+        "under15": 0.3285551001220398,
+        "under25": 0.593389370478719
+      },
+      "pick": {
+        "side": "Lorient",
+        "where": "H",
+        "probability": 0.5926566746401671
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T20:00:00.000Z",
+      "kickoffLocal": "15:00",
+      "country": "france",
+      "league": "Ligue 1",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Monaco",
+      "away": "Nice",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LWWTT",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 8,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "away": {
+          "streak": "LLWLW",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 7,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 5,
+      "awayRank": 11,
+      "goalsIndex": 33.9,
+      "mismatchIndex": 17.1,
+      "rankScore": 38.2,
+      "projected": {
+        "home": 1.55,
+        "away": 1.26,
+        "total": 2.81
+      },
+      "probabilities": {
+        "home": 0.4407869815418038,
+        "draw": 0.24929794332800623,
+        "away": 0.30991507513019007,
+        "btts": 0.5643028545518791,
+        "over15": 0.7706187823817789,
+        "over25": 0.5329262584401467,
+        "over35": 0.3102875943481514,
+        "under15": 0.22938121761822106,
+        "under25": 0.46707374155985326
+      },
+      "pick": {
+        "side": "Monaco",
+        "where": "H",
+        "probability": 0.4407869815418038
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T20:00:00.000Z",
+      "kickoffLocal": "15:00",
+      "country": "france",
+      "league": "Ligue 1",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Toulouse",
+      "away": "Angers",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "TLWTW",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 7,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "away": {
+          "streak": "WLLLL",
+          "played": 5,
+          "goalsFor": 4,
+          "goalsAgainst": 13,
+          "points": 3,
+          "ppg": 0.6
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 12,
+      "awayRank": 17,
+      "goalsIndex": 46.6,
+      "mismatchIndex": 32.1,
+      "rankScore": 54.7,
+      "projected": {
+        "home": 2.15,
+        "away": 0.93,
+        "total": 3.08
+      },
+      "probabilities": {
+        "home": 0.6528886002301855,
+        "draw": 0.19538300039247314,
+        "away": 0.15172839937734095,
+        "btts": 0.5349202530182561,
+        "over15": 0.8124832173715235,
+        "over25": 0.5944857655667714,
+        "over35": 0.37067504838055965,
+        "under15": 0.18751678262847649,
+        "under25": 0.40551423443322865
+      },
+      "pick": {
+        "side": "Toulouse",
+        "where": "H",
+        "probability": 0.6528886002301855
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T20:00:00.000Z",
+      "kickoffLocal": "15:00",
+      "country": "france",
+      "league": "Ligue 1",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Troyes",
+      "away": "Rennes",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WLLWL",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 8,
+          "points": 6,
+          "ppg": 1.2
+        },
+        "away": {
+          "streak": "WWLTL",
+          "played": 5,
+          "goalsFor": 12,
+          "goalsAgainst": 11,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 14,
+      "awayRank": 6,
+      "goalsIndex": 77,
+      "mismatchIndex": 31.4,
+      "rankScore": 84.9,
+      "projected": {
+        "home": 1.57,
+        "away": 2.15,
+        "total": 3.72
+      },
+      "probabilities": {
+        "home": 0.2820106751072289,
+        "draw": 0.207233645298281,
+        "away": 0.5107556795944908,
+        "btts": 0.699702987443096,
+        "over15": 0.8856137350255802,
+        "over25": 0.7179312255740955,
+        "over35": 0.5100049138542547,
+        "under15": 0.11438626497441984,
+        "under25": 0.2820687744259045
+      },
+      "pick": {
+        "side": "Rennes",
+        "where": "A",
+        "probability": 0.5107556795944908
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": [
+        "HIGH_GOALS"
+      ]
+    },
+    {
+      "kickoff": "2027-01-02T20:00:00.000Z",
+      "kickoffLocal": "15:00",
+      "country": "spain",
+      "league": "LaLiga",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Espanyol",
+      "away": "Barcelona",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "WTTTW",
+          "played": 5,
+          "goalsFor": 6,
+          "goalsAgainst": 3,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "away": {
+          "streak": "WWWWW",
+          "played": 5,
+          "goalsFor": 20,
+          "goalsAgainst": 3,
+          "points": 15,
+          "ppg": 3
+        },
+        "homeTrend": "ascending",
+        "awayTrend": "steady"
+      },
+      "homeRank": 11,
+      "awayRank": 1,
+      "goalsIndex": 54,
+      "mismatchIndex": 54,
+      "rankScore": 67.5,
+      "projected": {
+        "home": 0.95,
+        "away": 2.29,
+        "total": 3.23
+      },
+      "probabilities": {
+        "home": 0.14168826946058805,
+        "draw": 0.18357388651581985,
+        "away": 0.674737844023592,
+        "btts": 0.5511546463275003,
+        "over15": 0.8339403740543241,
+        "over25": 0.6283710899355348,
+        "over35": 0.40635626308724276,
+        "under15": 0.16605962594567591,
+        "under25": 0.3716289100644652
+      },
+      "pick": {
+        "side": "Barcelona",
+        "where": "A",
+        "probability": 0.674737844023592
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T20:00:00.000Z",
+      "kickoffLocal": "15:00",
+      "country": "spain",
+      "league": "LaLiga 2",
+      "tier": 2,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Granada CF",
+      "away": "Almeria",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LTLTW",
+          "played": 5,
+          "goalsFor": 3,
+          "goalsAgainst": 4,
+          "points": 5,
+          "ppg": 1
+        },
+        "away": {
+          "streak": "LTLWW",
+          "played": 5,
+          "goalsFor": 8,
+          "goalsAgainst": 10,
+          "points": 7,
+          "ppg": 1.4
+        },
+        "homeTrend": "descending",
+        "awayTrend": "descending"
+      },
+      "homeRank": 6,
+      "awayRank": 2,
+      "goalsIndex": 17.3,
+      "mismatchIndex": 12.8,
+      "rankScore": 20.5,
+      "projected": {
+        "home": 1.24,
+        "away": 1.22,
+        "total": 2.46
+      },
+      "probabilities": {
+        "home": 0.3684975792225459,
+        "draw": 0.2726040487123343,
+        "away": 0.35889837206512026,
+        "btts": 0.5008205331702154,
+        "over15": 0.7043950225394203,
+        "over25": 0.4458859067012064,
+        "over35": 0.23390843171387052,
+        "under15": 0.2956049774605797,
+        "under25": 0.5541140932987936
+      },
+      "pick": {
+        "side": "Granada CF",
+        "where": "H",
+        "probability": 0.3684975792225459
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    },
+    {
+      "kickoff": "2027-01-02T20:30:00.000Z",
+      "kickoffLocal": "15:30",
+      "country": "portugal",
+      "league": "Liga Portugal",
+      "tier": 1,
+      "kind": "domestic",
+      "gender": "M",
+      "home": "Sporting CP",
+      "away": "Santa Clara",
+      "tableFromPreviousSeason": false,
+      "movement": {
+        "home": "unknown",
+        "away": "unknown"
+      },
+      "form": {
+        "home": {
+          "streak": "LWWWL",
+          "played": 5,
+          "goalsFor": 11,
+          "goalsAgainst": 8,
+          "points": 9,
+          "ppg": 1.8
+        },
+        "away": {
+          "streak": "WTLTW",
+          "played": 5,
+          "goalsFor": 9,
+          "goalsAgainst": 5,
+          "points": 8,
+          "ppg": 1.6
+        },
+        "homeTrend": "steady",
+        "awayTrend": "steady"
+      },
+      "homeRank": 3,
+      "awayRank": 4,
+      "goalsIndex": 27.8,
+      "mismatchIndex": 5.3,
+      "rankScore": 29.2,
+      "projected": {
+        "home": 1.48,
+        "away": 1.21,
+        "total": 2.68
+      },
+      "probabilities": {
+        "home": 0.43413222480539954,
+        "draw": 0.25599749864076443,
+        "away": 0.3098702765538361,
+        "btts": 0.5420458785573671,
+        "over15": 0.749519195378534,
+        "over25": 0.5039224270423025,
+        "over35": 0.2837039914341478,
+        "under15": 0.25048080462146605,
+        "under25": 0.4960775729576975
+      },
+      "pick": {
+        "side": "Sporting CP",
+        "where": "H",
+        "probability": 0.43413222480539954
+      },
+      "confidence": "high",
+      "basis": "league table",
+      "tags": []
+    }
+  ],
+  "needsReview": [
+    {
+      "country": "cyprus",
+      "slug": "cyprus-league",
+      "name": "CYPRUS: Cyprus League"
+    },
+    {
+      "country": "israel",
+      "slug": "ligat-ha-al",
+      "name": "ISRAEL: Ligat ha'Al"
+    },
+    {
+      "country": "israel",
+      "slug": "liga-alef-north",
+      "name": "ISRAEL: Liga Alef North"
+    },
+    {
+      "country": "israel",
+      "slug": "liga-alef-south",
+      "name": "ISRAEL: Liga Alef South"
+    },
+    {
+      "country": "northern-ireland",
+      "slug": "nifl-premiership",
+      "name": "NORTHERN IRELAND: NIFL Premiership"
+    },
+    {
+      "country": "scotland",
+      "slug": "highland-league",
+      "name": "SCOTLAND: Highland League"
+    },
+    {
+      "country": "scotland",
+      "slug": "lowland-league",
+      "name": "SCOTLAND: Lowland League"
+    },
+    {
+      "country": "spain",
+      "slug": "primera-rfef-group-1",
+      "name": "SPAIN: Primera RFEF - Group 1"
+    },
+    {
+      "country": "spain",
+      "slug": "primera-rfef-group-2",
+      "name": "SPAIN: Primera RFEF - Group 2"
+    },
+    {
+      "country": "wales",
+      "slug": "cymru-south",
+      "name": "WALES: Cymru South"
+    },
+    {
+      "country": "wales",
+      "slug": "cymru-north",
+      "name": "WALES: Cymru North"
+    }
+  ],
+  "outOfRegionCountries": [
+    "algeria",
+    "australia",
+    "bangladesh",
+    "cambodia",
+    "cameroon",
+    "chad",
+    "ethiopia",
+    "gabon",
+    "ghana",
+    "hong-kong",
+    "india",
+    "ivory-coast",
+    "libya",
+    "malawi",
+    "malaysia",
+    "mali",
+    "morocco",
+    "myanmar",
+    "qatar",
+    "saudi-arabia",
+    "senegal",
+    "sierra-leone",
+    "syria",
+    "taiwan",
+    "tanzania",
+    "togo",
+    "tunisia",
+    "uganda",
+    "united-arab-emirates",
+    "vietnam",
+    "world",
+    "zambia"
+  ]
+}
